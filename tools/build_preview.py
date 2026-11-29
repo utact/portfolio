@@ -27,7 +27,7 @@ def main():
         url = "../web/" + name if attribute == "data-full-src" or path.suffix == ".mp4" else embedded(path)
         return f'{attribute}="{url}"'
 
-    page = re.sub(r'\b(src|href|poster|data-src|data-full-src)="(assets/[^"]+|favicon\.ico)"', resource, page)
+    page = re.sub(r'\b(src|srcset|href|poster|data-src|data-full-src)="(assets/[^"]+|favicon\.ico)"', resource, page)
 
     def stylesheet(match):
         path = WEB / urlsplit(match[1]).path

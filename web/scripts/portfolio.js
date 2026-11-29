@@ -262,13 +262,12 @@ function renderPixelEdge(canvas) {
   const ctx = canvas.getContext('2d', { alpha: false });
   if (!ctx) return;
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  const dark = matchMedia('(prefers-color-scheme: dark)');
   const phase = Math.random() * Math.PI * 2;
-  const ink = getComputedStyle(canvas).getPropertyValue('--ink').trim();
-  const paper = getComputedStyle(canvas).getPropertyValue('--paper').trim();
   const base = document.createElement('canvas');
   const background = base.getContext('2d');
   const cells = [];
-  let width, height, scale, pitch;
+  let width, height, scale, pitch, paper, shore;
   let timer, visible = false, time = 0, last = 0;
 
   function paintCell(context, x, y, size) {
@@ -284,9 +283,7 @@ function renderPixelEdge(canvas) {
     canvas.height = base.height = Math.round(height * scale);
     pitch = width < 600 ? 5 : 7;
     cells.length = 0;
-    background.fillStyle = paper;
-    background.fillRect(0, 0, base.width, base.height);
-    background.fillStyle = ink;
+    background.fillStyle = shore;
     const spread = height * .19;
     for (let x = 0; x < width + pitch; x += pitch) {
       const u = x / width;
@@ -311,9 +308,25 @@ function renderPixelEdge(canvas) {
     }
     draw();
   }
+  function readColors() {
+    const style = getComputedStyle(canvas);
+    paper = style.backgroundColor;
+    shore = style.getPropertyValue('--section-bg').trim();
+  }
+  function recolor() {
+    readColors();
+    // Repaint the existing wave silhouette without regenerating the animated cells.
+    background.globalCompositeOperation = 'source-in';
+    background.fillStyle = shore;
+    background.fillRect(0, 0, base.width, base.height);
+    background.globalCompositeOperation = 'source-over';
+    draw();
+  }
   function draw() {
+    ctx.fillStyle = paper;
+    ctx.fillRect(0, 0, canvas.width, canvas.height);
     ctx.drawImage(base, 0, 0);
-    ctx.fillStyle = ink;
+    ctx.fillStyle = shore;
     for (const cell of cells) {
       let t = (time - cell.start) / cell.duration;
       if (t >= 1) {
@@ -341,11 +354,13 @@ function renderPixelEdge(canvas) {
     last = performance.now();
     if (visible && !reduced.matches && !document.hidden) tick();
   }
+  readColors();
   setup();
   new ResizeObserver(setup).observe(canvas);
   new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; sync(); }).observe(canvas);
   document.addEventListener('visibilitychange', sync);
   reduced.addEventListener('change', sync);
+  dark.addEventListener('change', recolor);
 }
 renderPixelEdge(document.querySelector('.pixel-shore'));
 
