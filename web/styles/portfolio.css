@@ -133,6 +133,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 
 .section-layout { display:grid; grid-template-columns:36% minmax(0,1fr); gap:5% }
+#career { --career-copy:#e1e6e3; --career-accent:#c7dbcd; --career-panel-line:#66786c }
 .career-layout { padding:56px 0 78px }
 h2 { font-size:clamp(38px,4.6vw,64px); line-height:1.15; letter-spacing:-.045em; font-weight:700 }
 .meta,small,.tech,time { font-size:13px; letter-spacing:.01em; font-variant-numeric:tabular-nums }
@@ -149,7 +150,7 @@ h2 { font-size:clamp(38px,4.6vw,64px); line-height:1.15; letter-spacing:-.045em;
 .plugin-overview { display:grid; grid-template-columns:1fr 1fr; align-items:start; gap:clamp(20px,6vw,80px); padding-block:14px 12px }
 .career-entry .career-feature h4 { font-size:clamp(30px,3.7vw,50px); font-weight:780; line-height:1.18; letter-spacing:-.05em; text-wrap:balance }
 #plugin-title span { display:inline-block; max-width:100%; word-break:keep-all }
-.plugin-overview p { color:#c8cecb; font-size:15px; line-height:1.75 }
+.plugin-overview p { color:var(--career-copy); font-size:15px; line-height:1.75 }
 .plugin-overview .plugin-status { display:flex; gap:8px; align-items:center; margin-top:14px; font-size:13px }
 .plugin-status::before { content:""; width:6px; height:6px; border-radius:50%; background:#81d6a3; flex:none }
 .plugin-demo { margin:0 }
@@ -159,10 +160,10 @@ h2 { font-size:clamp(38px,4.6vw,64px); line-height:1.15; letter-spacing:-.045em;
 .career-story h5 svg { flex:none; width:.9em; height:.9em; fill:none; stroke:#a6c7b4; stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round }
 .story-columns { display:grid; grid-template-columns:minmax(0,1.08fr) minmax(0,1fr); gap:clamp(32px,5vw,68px); align-items:start }
 .career-plugin :is(p,dd,li) { overflow-wrap:break-word; text-wrap:pretty }
-.story-copy p,.notice-impact p,.decision-list dd,.engineering-decisions li { color:#c8cecb; font-size:15px; line-height:1.75 }
+.story-copy p,.notice-impact p,.decision-list dd,.engineering-decisions li { color:var(--career-copy); font-size:15px; line-height:1.75 }
 .story-copy strong {color:#f4f6f5}
 .story-copy p+p { margin-top:12px }
-.story-evidence { padding:clamp(16px,1.8vw,24px); background:#181b19; border-radius:6px }
+.story-evidence { padding:clamp(16px,1.8vw,24px); background:#181b19; border-radius:6px; outline:1px solid var(--career-panel-line); outline-offset:-1px }
 .story-evidence h6 { font-size:15px; font-weight:650; line-height:1.45; margin:0 0 12px; letter-spacing:-.015em; color:#e1e5e2 }
 .spec-example,.decision-list { margin:0 }
 .spec-example>div,.decision-list>div { display:grid; grid-template-columns:max-content minmax(0,1fr); gap:12px; align-items:baseline; padding:5px 0 }
@@ -170,11 +171,11 @@ h2 { font-size:clamp(38px,4.6vw,64px); line-height:1.15; letter-spacing:-.045em;
 .import-steps { margin:0; padding-inline-start:1.6em }
 .import-steps li { padding-inline-start:.25em }
 .import-steps li+li { margin-top:.3em }
-.import-steps li::marker { color:#a9c4b3; font-weight:650; font-variant-numeric:tabular-nums }
+.import-steps li::marker { color:var(--career-accent); font-weight:650; font-variant-numeric:tabular-nums }
 @container (max-width:335px) {
   .spec-example>div,.decision-list>div { grid-template-columns:1fr; gap:2px }
 }
-.spec-example dt,.decision-list dt { width:4.6em; font-size:13px; color:#a9c4b3; font-weight:650 }
+.spec-example dt,.decision-list dt { width:4.6em; font-size:13px; color:var(--career-accent); font-weight:650 }
 .spec-example dd,.decision-list dd { margin:0; font-size:14px; line-height:1.65 }
 .engineering-decisions { list-style:none; display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,248px),1fr)); column-gap:clamp(20px,3vw,38px); row-gap:12px; margin:20px 0 0; padding:16px 0 0; border-top:1px solid #323a35 }
 .engineering-decisions b { display:block; color:#eee; font-size:14px; margin-bottom:3px }
@@ -224,7 +225,7 @@ h2 { font-size:clamp(38px,4.6vw,64px); line-height:1.15; letter-spacing:-.045em;
   .notice-total { display:flex; flex-wrap:wrap; align-items:baseline; gap:2px 10px; text-align:start }
 }
 .career-entry :is(.project-coaching,.technical-session) { margin-top:clamp(48px,6vw,84px); padding-top:clamp(28px,4vw,48px) }
-:is(.project-coaching,.technical-session) p { margin:0; color:#c8cecb; font-size:15px; line-height:1.75; word-break:keep-all; overflow-wrap:break-word; text-wrap:pretty }
+:is(.project-coaching,.technical-session) p { margin:0; color:var(--career-copy); font-size:15px; line-height:1.75; word-break:keep-all; overflow-wrap:break-word; text-wrap:pretty }
 .career-entry .career-feature h4 { margin:0 }
 .career-entry .career-feature .feature-scope {
   margin:8px 0 0;
@@ -254,7 +255,7 @@ h2 { font-size:clamp(38px,4.6vw,64px); line-height:1.15; letter-spacing:-.045em;
 .session-copy h5 { margin:0 0 5px; color:#edf1ee; font-size:18px; line-height:1.45; letter-spacing:-.03em; word-break:keep-all; text-wrap:balance }
 .technical-session { container-type:inline-size }
 .session-layout { display:grid; grid-template-columns:minmax(0,1.5fr) minmax(0,1fr); align-items:start; gap:clamp(24px,4vw,64px) }
-.semantic-flow { container:query-flow / inline-size; margin:0; padding:clamp(16px,2vw,26px); background:#181d1a; border:1px solid #39423c; border-radius:8px; color:#edf3ee; word-break:keep-all; overflow-wrap:anywhere }
+.semantic-flow { container:query-flow / inline-size; margin:0; padding:clamp(16px,2vw,26px); background:#181d1a; border:1px solid var(--career-panel-line); border-radius:8px; color:#edf3ee; word-break:keep-all; overflow-wrap:anywhere }
 .semantic-flow figcaption { margin-bottom:14px }
 .semantic-flow figcaption small,.semantic-flow figcaption strong { display:block }
 .semantic-flow figcaption small { font-size:12px; color:#b5c3b9; margin-bottom:3px }
@@ -316,7 +317,9 @@ summary strong { font-size:clamp(22px,2.25vw,31px); letter-spacing:-.055em; line
 .records time,.records em { color:var(--text-muted,#656565); font-size:13px }
 .records em { display:block; font-style:normal }
 footer { position:relative }
-.pixel-shore { display:block; width:100%; height:clamp(100px,11vw,176px); background:var(--paper) linear-gradient(to bottom,transparent 55%,var(--section-bg) 55%) }
+.pixel-shore { height:clamp(100px,11vw,176px) }
+footer:not([data-pixel-edge]) .pixel-shore::before { content:""; display:block; height:55%; background:var(--paper) }
+footer[data-pixel-edge] { -webkit-mask:url(#pixel-shore-mask) no-repeat; mask:url(#pixel-shore-mask) no-repeat }
 .foot { min-height:116px; gap:25px; font-size:14px }
 .foot .signature { margin-right:auto }
 @media(max-width:700px) {

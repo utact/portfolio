@@ -258,75 +258,72 @@ function showVideoSource() {
 demo.addEventListener('error', showVideoSource);
 if (demo.error) showVideoSource();
 
-function renderPixelEdge(canvas) {
-  const ctx = canvas.getContext('2d', { alpha: false });
-  if (!ctx) return;
+function renderPixelEdge(shore) {
+  const maskUrl = 'url(#pixel-shore-mask)';
+  if (!CSS.supports('mask-image', maskUrl) && !CSS.supports('-webkit-mask-image', maskUrl)) return;
+  const footer = shore.parentElement;
+  const mask = document.querySelector('#pixel-shore-mask');
+  const [footerArea, silhouette, particles] = mask.children;
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-  const dark = matchMedia('(prefers-color-scheme: dark)');
   const phase = Math.random() * Math.PI * 2;
-  const base = document.createElement('canvas');
-  const background = base.getContext('2d');
   const cells = [];
-  let width, height, scale, pitch, paper, shore;
   let timer, visible = false, time = 0, last = 0;
 
-  function paintCell(context, x, y, size) {
-    const side = Math.round(size * scale);
-    if (side < 1) return;
-    context.fillRect(Math.round(x * scale - side / 2), Math.round(y * scale - side / 2), side, side);
+  function rectangle(x, y, width, height) {
+    return `M${x} ${y}h${width}v${height}H${x}Z`;
   }
   function setup() {
-    width = canvas.clientWidth;
-    height = canvas.clientHeight;
-    scale = Math.min(window.devicePixelRatio || 1, 2);
-    canvas.width = base.width = Math.round(width * scale);
-    canvas.height = base.height = Math.round(height * scale);
-    pitch = width < 600 ? 5 : 7;
-    cells.length = 0;
-    background.fillStyle = shore;
+    const {width, height} = shore.getBoundingClientRect();
+    if (!width || !height) return;
+    const footerHeight = footer.getBoundingClientRect().height;
+    const scale = Math.min(window.devicePixelRatio || 1, 2);
+    const pitch = width < 600 ? 5 : 7;
     const spread = height * .19;
-    for (let x = 0; x < width + pitch; x += pitch) {
+    const path = [];
+    const dots = document.createDocumentFragment();
+    cells.length = 0;
+    for (let x = 0; x < width; x += pitch) {
       const u = x / width;
       const contour = height * (.50 + .13 * Math.sin(u * 12 + phase)
         + .095 * Math.sin(u * 21 - phase) + .036 * Math.sin(x / 29 + phase));
       const solid = Math.min(Math.ceil((contour + spread) / pitch) * pitch, height);
-      const left = Math.round(x * scale);
-      background.fillRect(left, Math.round(solid * scale), Math.round((x + pitch) * scale) - left, base.height);
+      if (solid < height) path.push(rectangle(x, solid, pitch, height - solid + 1));
       for (let y = Math.max(0, solid - Math.ceil(2.75 * spread / pitch) * pitch); y < solid; y += pitch) {
         const depth = (y + pitch / 2 - contour) / spread;
         const density = Math.max(0, Math.min(1, (depth + 1.55) / 2.55));
         if (Math.random() > density ** 1.25) continue;
         const edgeSize = Math.min(pitch, pitch * (.12 + density ** 1.6 * (1 + Math.random() * .55)));
-        const cx = x + pitch / 2, cy = y + pitch / 2;
+        const pixels = Math.round(edgeSize * scale);
+        if (pixels < 1) continue;
+        const size = pixels / scale;
+        const left = Math.round((x + pitch / 2) * scale - pixels / 2) / scale;
+        const top = Math.round((y + pitch / 2) * scale - pixels / 2) / scale;
         if (density > .85 || Math.random() > .46) {
-          paintCell(background, cx, cy, edgeSize);
+          path.push(rectangle(left, top, size, size));
         } else {
-          cells.push({x:cx, y:cy, size:edgeSize, from:Math.random(), to:Math.random(),
+          const node = document.createElementNS(mask.namespaceURI, 'rect');
+          node.setAttribute('x', left);
+          node.setAttribute('y', top);
+          node.setAttribute('width', size);
+          node.setAttribute('height', size);
+          dots.append(node);
+          cells.push({node, from:Math.random(), to:Math.random(),
             start:-Math.random() * 2, duration:2 + Math.random() * 3});
         }
       }
     }
+    // The mask only defines geometry. The body and footer supply the visible colors.
+    mask.setAttribute('width', width);
+    mask.setAttribute('height', footerHeight);
+    footerArea.setAttribute('y', height);
+    footerArea.setAttribute('width', width);
+    footerArea.setAttribute('height', footerHeight - height);
+    silhouette.setAttribute('d', path.join(''));
+    particles.replaceChildren(dots);
     draw();
-  }
-  function readColors() {
-    const style = getComputedStyle(canvas);
-    paper = style.backgroundColor;
-    shore = style.getPropertyValue('--section-bg').trim();
-  }
-  function recolor() {
-    readColors();
-    // Repaint the existing wave silhouette without regenerating the animated cells.
-    background.globalCompositeOperation = 'source-in';
-    background.fillStyle = shore;
-    background.fillRect(0, 0, base.width, base.height);
-    background.globalCompositeOperation = 'source-over';
-    draw();
+    footer.dataset.pixelEdge = '';
   }
   function draw() {
-    ctx.fillStyle = paper;
-    ctx.fillRect(0, 0, canvas.width, canvas.height);
-    ctx.drawImage(base, 0, 0);
-    ctx.fillStyle = shore;
     for (const cell of cells) {
       let t = (time - cell.start) / cell.duration;
       if (t >= 1) {
@@ -337,10 +334,8 @@ function renderPixelEdge(canvas) {
         t = 0;
       }
       const blend = t * t * (3 - 2 * t);
-      ctx.globalAlpha = cell.from + (cell.to - cell.from) * blend;
-      paintCell(ctx, cell.x, cell.y, cell.size);
+      cell.node.setAttribute('opacity', cell.from + (cell.to - cell.from) * blend);
     }
-    ctx.globalAlpha = 1;
   }
   function tick() {
     const now = performance.now();
@@ -354,13 +349,11 @@ function renderPixelEdge(canvas) {
     last = performance.now();
     if (visible && !reduced.matches && !document.hidden) tick();
   }
-  readColors();
   setup();
-  new ResizeObserver(setup).observe(canvas);
-  new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; sync(); }).observe(canvas);
+  new ResizeObserver(setup).observe(footer);
+  new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; sync(); }).observe(shore);
   document.addEventListener('visibilitychange', sync);
   reduced.addEventListener('change', sync);
-  dark.addEventListener('change', recolor);
 }
 renderPixelEdge(document.querySelector('.pixel-shore'));
 
