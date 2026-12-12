@@ -128,7 +128,6 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 .bio+.bio { margin-top:.42em }
 .links { gap:26px; margin-top:30px; font-size:14px; font-weight:600 }
 .links a,.inline { border-bottom:1px solid currentColor }
-.links span { margin-left:8px }
 .dark,footer { background:var(--section-bg); color:var(--section-ink) }
 
 .section-layout { display:grid; grid-template-columns:36% minmax(0,1fr); gap:5% }
@@ -1222,12 +1221,15 @@ footer .foot { display:grid; grid-template-columns:1fr auto 1fr; align-items:cen
 @media(min-width:761px){
  #plugin-title span {display:block}
 }
-@media(max-width:380px),(min-width:701px) and (max-width:850px) {
- .intro-copy .links {font-size:13px;column-gap:10px;justify-content:space-between;max-width:340px}
- .intro-copy .links a {gap:.32em}
+@media (max-width:850px) {
+ .intro-copy .links { max-width:344px; justify-content:space-between; align-items:center; column-gap:8px; line-height:1.4 }
+ .intro-copy .links a { gap:.4em; min-height:44px }
+ .links span { text-box:trim-both cap alphabetic }
+ .links .link-icon { width:.94em; height:.94em }
+ .links a[href^="mailto:"] .link-icon { width:1.12em; height:1.12em }
 }
-@media(max-width:340px),(min-width:701px) and (max-width:740px) {
- .intro-copy .links {column-gap:6px}
+@media (max-width:370px), (min-width:701px) and (max-width:760px) {
+ .intro-copy .links { font-size:13px; column-gap:6px }
 }
 .principle p a {
  color:#c1dec9;text-decoration:underline;text-decoration-color:#7c9e88;
