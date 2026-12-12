@@ -17,18 +17,28 @@ function animateIntroLead() {
 }
 animateIntroLead();
 
+const mobileLayout = matchMedia('(max-width: 760px)');
+
 function initNavigation() {
   const menu = document.getElementById('main-menu');
-  const toggle = document.querySelector('.compact button');
+  const toggle = document.querySelector('.menu-toggle');
+  const projectHeading = document.querySelector('.project-heading');
+  const projectIndex = projectHeading.querySelector('.project-index');
   function setOpen(open) {
     menu.classList.toggle('expanded', open);
     toggle.setAttribute('aria-expanded', String(open));
     toggle.querySelector('span').textContent = open ? '−' : '+';
   }
-  toggle.addEventListener('click', () => {
+  function placeProjectLinks() {
+    setOpen(false);
+    (mobileLayout.matches ? menu : projectHeading).append(projectIndex);
+  }
+  placeProjectLinks();
+  mobileLayout.addEventListener('change', placeProjectLinks);
+  toggle.addEventListener('click', event => {
     const open = !menu.classList.contains('expanded');
     setOpen(open);
-    if (open) menu.querySelector('a').focus({preventScroll:true});
+    if (open && event.detail === 0) menu.querySelector('a').focus({preventScroll:true});
   });
   document.addEventListener('click', event => {
     if (!toggle.contains(event.target)) setOpen(false);
@@ -102,7 +112,7 @@ function initCaseLinks() {
 }
 
 function initReadingProgress() {
-  const menu = [...document.querySelectorAll('.mast-inner nav a')];
+  const menu = [...document.querySelectorAll('#main-menu > a')];
   const sections = menu.map(link => document.getElementById(link.hash.slice(1)));
   const ruler = document.querySelector('.section-ruler');
   const bar = document.querySelector('.reading-progress');
@@ -600,10 +610,13 @@ function initProjectStacks() {
   }
   document.querySelectorAll('.tech-group').forEach(group => {
     group.querySelectorAll('.tech-chip').forEach(button => {
+      group.append(document.getElementById(button.getAttribute('aria-controls')));
       button.addEventListener('pointerenter', event => {
-        if (event.pointerType === 'mouse') show(button);
+        if (!mobileLayout.matches && event.pointerType === 'mouse') show(button);
       });
-      button.addEventListener('focus', () => show(button));
+      button.addEventListener('focus', () => {
+        if (!mobileLayout.matches) show(button);
+      });
       button.addEventListener('click', () => {
         if (active === button && pinned) return close();
         show(button);
@@ -614,10 +627,11 @@ function initProjectStacks() {
       if (group.contains(active) && !pinned && document.activeElement !== active) close();
     });
     group.addEventListener('focusout', event => {
-      if (group.contains(active) && !group.contains(event.relatedTarget)) close();
+      if (!mobileLayout.matches && group.contains(active) && !group.contains(event.relatedTarget)) close();
     });
   });
-  document.addEventListener('pointerdown', event => {
+  mobileLayout.addEventListener('change', close);
+  document.addEventListener('click', event => {
     if (active && !event.target.closest('.tech-group')) close();
   });
   document.addEventListener('keydown', event => {

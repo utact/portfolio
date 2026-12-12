@@ -1038,7 +1038,7 @@ footer .foot { display:grid; grid-template-columns:1fr auto 1fr; align-items:cen
   @keyframes project-fade { from { opacity:0 } to { opacity:1 } }
 }
 @media (max-width:760px) {
-  .project-heading { padding-bottom:15px }
+  .project-heading { padding-bottom:0 }
   .project-columns { grid-template-columns:minmax(0,1fr); grid-template-areas:"intro" "exhibit" "tech" "details"; row-gap:18px }
   .project-text-column,.project-media-column { display:contents }
   .project-intro { grid-area:intro }
@@ -1051,7 +1051,6 @@ footer .foot { display:grid; grid-template-columns:1fr auto 1fr; align-items:cen
 }
 @media (max-width:420px) {
   .project-heading { display:block }
-  .project-index { margin-top:10px }
   .gallery-caption { gap:6px; padding-inline:8px; font-size:12px }
   .gallery-tools button { min-width:29px }
   footer .foot { width:94%; grid-template-columns:1fr auto 1fr; column-gap:5px }
@@ -1111,28 +1110,46 @@ footer .foot { display:grid; grid-template-columns:1fr auto 1fr; align-items:cen
 .gauge .sample b {display:inline;color:inherit;font-size:12px;margin-bottom:0}
 
 /* Navigation and case links */
-.compact {display:none}
+.menu-toggle {display:none}
 #approach {background:var(--section-bg)}
 #approach .wrap {padding-block:clamp(38px,4.6vw,68px) clamp(38px,4.3vw,62px)}
 .case-target {scroll-margin-top:25px;outline:none}
 .case-target:focus-visible {outline:1px solid currentColor;outline-offset:6px}
 
-@media(max-width:1000px){
-.mast-inner>nav {display:none}
-.mast-inner>nav.expanded {position:absolute;top:100%;inset-inline:0;display:grid;grid-template-columns:1fr 1fr;background:var(--paper);padding:14px 6% 18px;gap:4px 25px;border-block:1px solid var(--line);box-shadow:0 10px 20px #0001;font-size:14px}
-.compact {display:flex;gap:clamp(14px,4vw,30px);align-items:center;font-size:13px}
-.compact button {color:inherit;font:600 13px var(--font);padding:10px 0;border:0;background:none;cursor:pointer}
-.compact span {margin-left:3px}
+.mast-inner nav {margin-left:auto;gap:clamp(17px,2vw,32px)}
+@media (max-width:1000px) {
+  .mast-inner>nav { display:none }
+  .mast-inner>nav.expanded {
+    position:absolute; top:100%; inset-inline:0; display:grid; grid-template-columns:repeat(2,minmax(0,1fr));
+    max-height:calc(100dvh - 80px); overflow:auto; overscroll-behavior:contain;
+    background:var(--paper); padding:10px 5% 16px; gap:0 20px;
+    border-block:1px solid var(--line); box-shadow:0 10px 20px #0001; font-size:15px
+  }
+  .mast-inner nav a { display:flex; align-items:center; min-height:44px; white-space:normal }
+  .mast-inner nav a[aria-current] { color:var(--accent,#23553e); font-weight:700 }
+  .mast-inner nav a[aria-current]::after { display:none }
+  .menu-toggle { display:flex; align-items:center; gap:8px; min-height:44px; margin-left:auto; padding:0; background:none; color:inherit; font:600 14px var(--font); border:0; cursor:pointer }
+  .menu-toggle span { font:18px/1 var(--font) }
+  .mast-inner .project-index { grid-column:1 / -1; display:grid; grid-template-columns:inherit; gap:0 20px; padding-top:8px; margin-top:8px; border-top:1px solid var(--line); font-size:14px }
+  .mast-inner .project-index span { display:none }
+  .mast-inner .project-index a::after { content:'↘'; margin-left:6px; color:var(--text-muted,#65786a); font-size:12px }
+}
+@media (max-width:760px) {
+  #nookeep .project-kicker { display:none }
+  #nookeep .project-columns { margin-top:0 }
+  .project-tech h4 { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; margin:0 }
+  .project-stack-label { font-size:13px }
+  .tech-note { position:static; display:block; width:100%; margin-top:8px; box-shadow:none }
+  .project-case { padding-block:30px }
+  .project-facts { gap:2px 12px }
+  .project-detail .detail-preview { line-height:1.5 }
 }
 @media(max-width:700px){
 .gauge .presets button {font-size:11px;padding:9px 6px}
 }
-@media(max-width:370px){.compact,.compact button{font-size:12px}.compact{gap:10px}.gauge .presets{gap:4px}.gauge .presets button{padding:8px 4px}.gauge .sample span,.gauge .sample b{font-size:11px}.gauge .sample b{margin-left:0}}
+@media(max-width:370px){.gauge .presets{gap:4px}.gauge .presets button{padding:8px 4px}.gauge .sample span,.gauge .sample b{font-size:11px}.gauge .sample b{margin-left:0}}
 #approach {scroll-margin-top:-13px}
 @media(max-width:700px){#approach {scroll-margin-top:-11px}}
-
-.mast-inner nav {margin-left:auto;gap:clamp(17px,2vw,32px)}
-@media(max-width:1000px){.compact{margin-left:auto}.mast-inner nav.expanded{gap:4px 25px}}
 
 /* Timeline controls */
 .range-options {display:flex;gap:4px;padding:3px;border:1px solid #494e4a;border-radius:99px}
