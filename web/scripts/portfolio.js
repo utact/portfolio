@@ -353,6 +353,11 @@ function renderPixelEdge(shore) {
 renderPixelEdge(document.querySelector('.pixel-shore'));
 
 if ('IntersectionObserver' in window) {
+  // Match the overscroll background without changing the surface behind the pixel mask.
+  new IntersectionObserver(([entry]) => {
+    document.documentElement.classList.toggle('footer-visible', entry.isIntersecting);
+  }).observe(document.querySelector('footer'));
+
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
   const duration = 650;
   const observer = new IntersectionObserver(entries => {
