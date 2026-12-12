@@ -17,6 +17,90 @@ function animateIntroLead() {
 }
 animateIntroLead();
 
+function initNavigation() {
+  const menu = document.getElementById('main-menu');
+  const toggle = document.querySelector('.compact button');
+  function setOpen(open) {
+    menu.classList.toggle('expanded', open);
+    toggle.setAttribute('aria-expanded', String(open));
+    toggle.querySelector('span').textContent = open ? '−' : '+';
+  }
+  toggle.addEventListener('click', () => {
+    const open = !menu.classList.contains('expanded');
+    setOpen(open);
+    if (open) menu.querySelector('a').focus({preventScroll:true});
+  });
+  document.addEventListener('click', event => {
+    if (!toggle.contains(event.target)) setOpen(false);
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && menu.classList.contains('expanded')) {
+      setOpen(false);
+      toggle.focus();
+    }
+  });
+  menu.addEventListener('focusout', event => {
+    if (event.relatedTarget && !menu.contains(event.relatedTarget) && event.relatedTarget !== toggle) setOpen(false);
+  });
+}
+initNavigation();
+
+function initCaseLinks() {
+  const topics = document.querySelector('#approach .topics');
+  const links = new Map([...topics.querySelectorAll('a')].map(link => [link.hash, link]));
+  for (const hash of links.keys()) {
+    document.getElementById(hash.slice(1))?.classList.add('case-target');
+  }
+  const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+  let arrival;
+
+  function reveal(hash, focus = false) {
+    const target = document.getElementById(hash.slice(1));
+    if (!target) return;
+    const detail = target.closest('details');
+    if (detail) detail.open = true;
+    if (!links.has(hash)) return;
+
+    if (focus) {
+      const destination = target.matches('details') ? target.querySelector('summary') : target;
+      if (destination === target) destination.tabIndex = -1;
+      destination.focus({preventScroll:true});
+    }
+    // Keep the parent heading visible when the expanded case fits on screen.
+    const room = innerHeight - document.querySelector('.mast-inner').offsetHeight - 40;
+    const start = detail && detail.offsetHeight <= room ? detail : target;
+    start.scrollIntoView({block:'start', behavior:'instant'});
+
+    if (reducedMotion.matches) return;
+    const heading = target.querySelector(':scope > b, :scope > h5, :scope > summary h5') || target;
+    const dark = target.closest('.dark') || matchMedia('(prefers-color-scheme: dark)').matches;
+    const accent = dark ? '#9ad6ac' : '#347454';
+    arrival?.cancel();
+    arrival = heading.animate([
+      {color:accent}, {color:accent, offset:.22}, {color:getComputedStyle(heading).color}
+    ], {duration:1050, easing:'ease-out'});
+  }
+
+  topics.addEventListener('click', event => {
+    const link = event.target.closest('a');
+    if (!link || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    history.replaceState({caseLink:link.hash, readingY:scrollY}, '', '#approach');
+    history.pushState(null, '', link.hash);
+    reveal(link.hash, true);
+  });
+  window.addEventListener('hashchange', () => {
+    const state = history.state;
+    if (location.hash === '#approach' && Number.isFinite(state?.readingY)) {
+      links.get(state.caseLink)?.focus({preventScroll:true});
+      scrollTo({top:state.readingY, behavior:'instant'});
+    } else {
+      reveal(location.hash);
+    }
+  });
+  if (location.hash) reveal(location.hash);
+}
+
 function initReadingProgress() {
   const menu = [...document.querySelectorAll('.mast-inner nav a')];
   const sections = menu.map(link => document.getElementById(link.hash.slice(1)));
@@ -73,10 +157,10 @@ function monthIndex(date) {
   return year * 12 + month - 1;
 }
 
-function addChart(panel) {
-  const origin = monthIndex(panel.dataset.origin);
+function addChart(panel, main) {
+  const origin = monthIndex(main ? panel.dataset.mainOrigin : panel.dataset.origin);
   const limit = monthIndex(panel.dataset.end) + 1;
-  const recentStart = limit - 24;
+  const recentStart = main ? monthIndex(panel.dataset.mainSplit) : limit - 24;
   function position(month, earlyShare) {
     if (month < recentStart) return earlyShare * (month - origin) / (recentStart - origin);
     return earlyShare + (100 - earlyShare) * (month - recentStart) / (limit - recentStart);
@@ -96,21 +180,20 @@ function addChart(panel) {
   chapter.append(heading, chart);
   panel.insertBefore(chapter, panel.querySelector('ol'));
 
-  const fullContrast = monthIndex(panel.querySelector('.tone-degree').dataset.start);
+  const fullContrast = main ? recentStart : monthIndex(panel.querySelector('.tone-degree').dataset.start);
   const age = month => Math.max(0, Math.min(1, (month-origin)/(fullContrast-origin)));
   const bounds = [];
   const entries = [];
-  for (const item of panel.querySelectorAll('ol > li')) {
+  for (const item of panel.querySelectorAll('ol > li:not([hidden])')) {
     const start = Math.max(origin, monthIndex(item.dataset.start));
     const ongoing = item.hasAttribute('data-ongoing');
     const end = ongoing ? limit : Math.min(limit, monthIndex(item.dataset.end || item.dataset.start) + 1);
     if (end <= start) continue;
-    const point = !ongoing && !item.dataset.end;
     let lane = bounds.findIndex(value => value <= start);
     if (lane < 0) lane = bounds.length;
     bounds[lane] = end;
     const mark = document.createElement('span');
-    mark.className = 'chart-mark ' + item.className + (point ? ' point-mark' : '');
+    mark.className = 'chart-mark ' + item.className;
     const label = item.querySelector('.row-name').cloneNode(true);
     label.className = 'chart-label ' + item.className;
     if (ongoing) label.classList.add('ongoing');
@@ -132,7 +215,7 @@ function addChart(panel) {
     entry.className = 'chart-entry';
     entry.append(leader, mark, label);
     chart.append(entry);
-    entries.push({start, end, point, lane, mark, label, leader});
+    entries.push({start, end, lane, mark, label, leader});
   }
   const axis = document.createElement('div');
   axis.className = 'chart-axis';
@@ -141,7 +224,9 @@ function addChart(panel) {
   function layout() {
     const width = chart.clientWidth;
     if (!width) return;
-    const earlyShare = Math.min(40, Math.max(29, 34000 / width));
+    const earlyShare = main
+      ? Math.min(20, Math.max(13, 15000 / width))
+      : Math.min(40, Math.max(29, 34000 / width));
     chapter.style.setProperty('--early-share', earlyShare + '%');
     const sides = [[], []];
     const rows = [];
@@ -150,7 +235,7 @@ function addChart(panel) {
     for (const [index, entry] of entries.entries()) {
       const x = position(entry.start, earlyShare);
       entry.mark.style.left = entry.leader.style.left = x + '%';
-      if (!entry.point) entry.mark.style.width = (position(entry.end, earlyShare) - x) + '%';
+      entry.mark.style.width = (position(entry.end, earlyShare) - x) + '%';
       const anchor = width * x / 100;
       const w = entry.label.offsetWidth;
       const left = Math.min(width - w, Math.max(0, anchor - 8));
@@ -178,13 +263,79 @@ function addChart(panel) {
       Object.assign(leader.style, {top:Math.min(tip,y) + 'px', height:Math.abs(y-tip) + 'px'});
     });
   }
-  new ResizeObserver(layout).observe(chapter);
+  const observer = new ResizeObserver(layout);
+  observer.observe(chapter);
   document.fonts.ready.then(layout);
   layout();
+  return () => {
+    observer.disconnect();
+    chapter.remove();
+  };
 }
 
-addChart(document.getElementById('all-range'));
-document.getElementById('timeline').classList.add('plotted');
+function initTimeline() {
+  const timeline = document.getElementById('timeline');
+  const panel = document.getElementById('all-range');
+  const options = timeline.querySelector('.range-options');
+  const buttons = options.querySelectorAll('button');
+  let removeChart;
+
+  function showRange(range) {
+    if (panel.dataset.range === range) return;
+    removeChart?.();
+    panel.dataset.range = range;
+    for (const item of panel.querySelectorAll('[data-full-only]')) item.hidden = range === 'main';
+    for (const button of buttons) {
+      button.setAttribute('aria-pressed', String(button.dataset.range === range));
+    }
+    removeChart = addChart(panel, range === 'main');
+  }
+
+  for (const button of buttons) button.addEventListener('click', () => showRange(button.dataset.range));
+  options.hidden = false;
+  showRange(location.hash === '#all-range' ? 'full' : 'main');
+  timeline.classList.add('plotted');
+}
+initTimeline();
+
+function initMappingThreshold() {
+  const gauge = document.querySelector('.gauge');
+  const slider = gauge.querySelector('input');
+  const output = gauge.querySelector('output');
+  const explanation = gauge.querySelector('#explain');
+  const samples = gauge.querySelectorAll('[data-score]');
+  const presets = gauge.querySelectorAll('[data-cut]');
+  const min = Number(slider.min);
+  const span = Number(slider.max) - min;
+  const position = value => (value - min) / span * 100 + '%';
+  for (const sample of samples) sample.style.setProperty('--point', position(sample.dataset.score));
+
+  function update() {
+    const value = slider.valueAsNumber;
+    gauge.style.setProperty('--x', position(value));
+    output.value = (value / 10000).toFixed(4);
+    slider.setAttribute('aria-valuetext', output.value);
+    for (const sample of samples) sample.classList.toggle('off', value > Number(sample.dataset.score));
+    for (const preset of presets) preset.setAttribute('aria-pressed', String(preset.dataset.cut === slider.value));
+    if (!gauge.querySelector('.good.off')) {
+      explanation.textContent = '두 항목 모두 자동으로 연결됩니다. 잘못된 연결도 통과합니다.';
+    } else if (!gauge.querySelector('.bad.off')) {
+      explanation.textContent = '올바른 연결만 탈락했습니다. 잘못된 연결은 여전히 통과합니다.';
+    } else {
+      explanation.textContent = '오류를 걸렀지만 올바른 연결까지 보류됩니다.';
+    }
+  }
+  slider.addEventListener('input', update);
+  for (const preset of presets) {
+    preset.addEventListener('click', () => {
+      slider.value = preset.dataset.cut;
+      update();
+    });
+  }
+  update();
+}
+initMappingThreshold();
+initCaseLinks();
 
 function initPostCarousel() {
   const strip = document.getElementById('post-strip');
