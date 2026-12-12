@@ -88,14 +88,11 @@ function addChart(panel) {
   heading.setAttribute('aria-label', '시간축');
   const chart = document.createElement('div');
   chart.className = 'chron-chart';
-  const boundary = document.createElement('span');
   for (const month of [origin, recentStart, limit - 1]) {
     const tick = document.createElement('span');
     tick.textContent = Math.floor(month / 12) + '.' + String(month % 12 + 1).padStart(2, '0');
     heading.append(tick);
   }
-  boundary.className = 'scale-break';
-  chart.append(boundary);
   chapter.append(heading, chart);
   panel.insertBefore(chapter, panel.querySelector('ol'));
 
@@ -168,8 +165,6 @@ function addChart(panel) {
     }
     const axisY = sides[0].length * step + 14;
     const trackHeight = Math.max(1, bounds.length) * 8;
-    boundary.style.top = axisY - 8 + 'px';
-    boundary.style.height = trackHeight + 16 + 'px';
     axis.style.top = axisY + 'px';
     axis.style.height = trackHeight + 'px';
     chart.style.height = axisY + trackHeight + 14 + sides[1].length * step + 'px';
