@@ -6,9 +6,9 @@
   <link rel="icon" href="favicon.ico" type="image/x-icon">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#1e221f" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#191919" media="(prefers-color-scheme: dark)">
   <title>유승준 — 소프트웨어 엔지니어</title>
-  <meta name="description" content="기지국 시험 데이터 통합과 AI 에이전트를 활용한 Mattermost 플러그인 개발 경험을 소개합니다.">
+  <meta name="description" content="소프트웨어 엔지니어 유승준의 포트폴리오. 기지국 RF 시험 데이터 통합, 대시허브 개발·운영, 멀티캠퍼스 AI 실습코치 경험을 소개합니다.">
   <link rel="canonical" href="https://utact.github.io/portfolio/web/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ko_KR">
@@ -23,9 +23,8 @@
   <meta name="twitter:title" content="유승준 — 소프트웨어 엔지니어">
   <meta name="twitter:image" content="https://utact.github.io/portfolio/web/assets/profile/utact-share.png">
   <meta name="twitter:image:alt" content="흰 배경에 나란히 놓인 u. 아이콘과 검은색 utact. 로고">
-  <link rel="stylesheet" href="styles/portfolio.css?v=b4870cea23">
-  <script defer src="vendor/splitting.min.js"></script>
-  <script defer src="scripts/portfolio.js?v=6fddd2c84e"></script>
+  <link rel="stylesheet" href="styles/portfolio.css?v=6b43524f5b">
+  <script defer src="scripts/portfolio.js?v=5bb26d0011"></script>
 </head>
 <body>
   <svg class="icon-bank" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
@@ -33,487 +32,1203 @@
     <symbol id="icon-graph" viewBox="0 0 24 24"><rect x="16" y="16" width="6" height="6" rx="1" /><rect x="2" y="16" width="6" height="6" rx="1" /><rect x="9" y="2" width="6" height="6" rx="1" /><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3" /><path d="M12 12V8" /></symbol>
     <symbol id="icon-wiki" viewBox="0 0 24 24"><path d="M12 5v16" /><path d="M16 13h2" /><path d="M16 9h2" /><path d="M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z" /><path d="M6 13h2" /><path d="M6 9h2" /></symbol>
     <symbol id="icon-linkedin" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></symbol><symbol id="icon-tistory" viewBox="0 0 24 24"><path d="M0 3a3 3 0 1 0 6 0 3 3 0 0 0-6 0m9 18a3 3 0 1 0 6 0 3 3 0 0 0-6 0m0-9a3 3 0 1 0 6 0 3 3 0 0 0-6 0m0-9a3 3 0 1 0 6 0 3 3 0 0 0-6 0m9 0a3 3 0 1 0 6 0 3 3 0 0 0-6 0"/></symbol><symbol id="icon-github" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></symbol><symbol id="icon-gmail" viewBox="0 0 24 24"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></symbol><symbol id="icon-up" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7M12 5v15" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol></defs></svg>
+  <a class="skip" href="#experience">프로젝트로 건너뛰기</a>
   <header class="mast"><div class="mast-inner">
     <a class="signature" href="#intro" aria-label="유승준 소개">utact<span>.</span></a>
-    <nav aria-label="주 메뉴" id="main-menu"><a href="#intro" aria-current="location">소개</a><a href="#approach">일하는 방식</a><a href="#experience">프로젝트</a><a href="#career">경력</a><a href="#writing">포스트</a><a href="#timeline">타임라인</a><a href="#background">이력</a><a href="#credentials">수상</a></nav>
-    <button type="button" class="menu-toggle" aria-controls="main-menu" aria-expanded="false">목차 <span aria-hidden="true">+</span></button>
+    <nav aria-label="주 메뉴" id="main-menu">
+      <a href="#approach" lang="en" aria-current="location">How I Work</a>
+      <a href="#experience" lang="en">Team Projects</a>
+      <a href="#career" lang="en">Experience</a>
+      <a href="#solo" lang="en">Solo Projects</a>
+      <a href="#background" lang="en">Education &amp; Activities</a>
+      <a href="#credentials" lang="en">Awards</a>
+      <a href="#writing" lang="en">Writing</a>
+      <a href="#timeline" lang="en">Timeline</a>
+    </nav>
+    <button type="button" class="menu-toggle" lang="en" aria-controls="main-menu" aria-expanded="false">Menu <span aria-hidden="true">+</span></button>
   </div><div class="section-ruler" role="navigation" aria-label="섹션 바로가기" hidden></div><div class="reading-progress" role="progressbar" aria-label="페이지 스크롤 위치" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" hidden></div></header>
   <main>
-    <section id="intro" class="paper" aria-labelledby="name"><div class="wrap hero">
-      <div class="portrait-window"><img id="portrait" src="assets/profile/portrait.webp" width="879" height="1100" alt="소개글을 향해 손을 편 유승준" fetchpriority="high"></div>
-      <div class="intro-copy">
-        <p class="role" lang="en">Software Engineer</p>
-        <h1 id="name">유승준</h1>
-        <p class="lead">세 부서의 기지국 시험 기록을<br>제품별 이력으로 연결했습니다.</p>
-        <p class="bio">삼성전자 엔지니어들과 부서별 시험 절차를 확인하고, 엑셀 파서를 개발해 기존 Spring Boot 서비스에 연동했습니다. 시험 항목명을 3GPP 표준에 맞추고 제품 식별자를 기준으로 시험 조건과 측정값을 묶었습니다.</p>
-        <p class="bio">알고리즘 스터디 플랫폼 대시허브를 직접 기획하고 개발을 이끌었습니다. 스터디원별 풀이 이력을 분석해 팀이 함께 연습할 문제를 추천하는 서비스입니다. 홈&nbsp;서버에서 운영한 넉 달 동안 하루&nbsp;평균&nbsp;93명이 이용했습니다.</p>
-        <div class="links"><a href="https://www.linkedin.com/in/utact" target="_blank" rel="noopener noreferrer"><svg class="link-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-linkedin"></use></svg><span>LinkedIn</span></a><a href="https://funczun.tistory.com/" target="_blank" rel="noopener noreferrer"><svg class="link-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-tistory"></use></svg><span>기술 블로그</span></a><a href="https://github.com/utact" target="_blank" rel="noopener noreferrer"><svg class="link-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-github"></use></svg><span>GitHub</span></a><a href="mailto:dev.utact@gmail.com"><svg class="link-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-gmail"></use></svg><span>이메일</span></a></div>
-      </div>
-    </div></section>
-    <section id="approach" class="dark" aria-labelledby="approach-title"><div class="wrap"><h2 id="approach-title">일하는 방식</h2>
-      <div class="topics">
-        <section class="principle"><h3><span aria-hidden="true">01</span>시연을 통해 현업과 요구사항을 구체화합니다.</h3><div><p>엔지니어가 측정값을 다시 입력하지 않도록 기지국 시험 기록은 기존 엑셀 파일과 부서 서버에서 수집했습니다. 기록을 제공한 엔지니어도 결과를 활용할 수 있도록 <a href="#rf-request">비교 대시보드</a>를 제안했습니다.</p><p>부서 간 측정값 차이와 시점별 추이를 시연하자 같은 제품의 시험 이력을 모아 보고 싶다는 요청이 나왔습니다. 시험 기록에 제품 식별자를 연결해 비교할 제품을 선택할 수 있게 했습니다.</p></div></section>
-        <section class="principle"><h3><span aria-hidden="true">02</span>자동화에 앞서 무엇이 얼마나 반복되는지 확인합니다.</h3><div><p>Mattermost 정기 게시 기능을 요청받고 <a href="#notice-research">한 채널의 공지와 댓글 499건</a>을 직접 추출해 분류했습니다. 같은 내용을 다시 알린 글은 61건, 회차마다 새로 쓴 안내는 166건이었습니다.</p><p>재안내는 정기 게시로 자동화했습니다. 매달 새로 쓰는 서명 안내에는 회차와 기한만 바꿔 초안을 만드는 템플릿을 구상했습니다.</p></div></section>
-        <section class="principle"><h3><span aria-hidden="true">03</span>운영 비용과 절차까지 고려해 설계합니다.</h3><div><p>알고리즘 학습용 AI 튜터는 대화마다 맥락이 달라 답변을 재사용하기 어려웠습니다. 호출 비용을 관리하기 위해 문제를 맞히면 질문에 쓸 수 있는 도토리를 지급했습니다. 풀이에 막힌 팀원도 도움을 받을 수 있도록 도토리는 <a href="#dash-acorns">스터디 공용 재화</a>로 설계했습니다.</p><p>Mattermost에서는 기존 공지를 덤프해 플러그인을 처음 설치할 때만 불러오는 방안을 검토했습니다. 하지만 플러그인을 꺼 둔 동안에도 새 공지는 올라옵니다. 재가동 후에도 운영자가 필요한 글을 골라 등록할 수 있도록 <a href="#notice-import">공지 이관 기능</a>을 만들었습니다.</p></div></section>
-        <section class="principle"><h3><span aria-hidden="true">04</span>AI의 한계를 확인하고 설계에 반영합니다.</h3><div><p>엑셀 양식에 제약을 두지 않으려고 <a href="#rf-vision">VLM</a>을 검토했습니다. 보안상 로컬에서 실행해야 했고, VRAM이 모델 크기를 제한했습니다. 기지국 시험표를 입력 한도에 맞춰 리사이징하면 측정값을 잘못 읽고, 타일링하면 머리글과 값이 분리됐습니다. 정확도를 우선해 엑셀 양식을 제한하고 셀을 직접 읽었습니다.</p><p>시험 항목명을 표준화할 때 오매핑 사례의 <a href="#rf-mismatch">임베딩 유사도</a>가 정상 매핑 사례보다 높았습니다. 오매핑을 걸러낼 만큼 임계값을 높이면 정상 매핑까지 제외됐습니다.</p><p>SQL 실행의 안전성과 챗봇의 답변 품질은 별개입니다. <a href="#nl2sql-session">NL2SQL 기술 세션</a>에서는 사용자가 챗봇의 해석을 확인할 수 있도록 조회 대상과 조건을 결과보다 먼저 보여 주는 예제를 소개했습니다.</p></div></section>
-        <section class="principle"><h3><span aria-hidden="true">05</span>AI가 읽는 문서도 코드와 함께 검증합니다.</h3><div><p>처음 쓰는 Go로 Mattermost 플러그인을 개발하며 ‘게시 중인 공지는 중복 등록할 수 없다’처럼 기대 동작을 <a href="#plugin-team">검증 시나리오</a>로 정리했습니다. AI 에이전트에 구현을 요청할 때와 팀이 코드를 검토할 때 같은 기준을 썼습니다.</p><p>코드를 바꾼 뒤에도 에이전트가 참고하는 문서에 예전 값이 남았습니다. Go AST에서 상숫값을 읽어 <a href="#agent-check">문서와 대조하는 검사</a>를 CI에 추가했습니다. 두 값이 다르면 PR 검사가 실패합니다.</p></div></section>
-        </div></div></section>
-    <section id="experience" class="paper content" aria-labelledby="work-title"><div class="wrap">
-    <div class="project-heading"><h2 id="work-title">프로젝트</h2>
-      <ul class="project-index" aria-label="프로젝트 바로가기"><li><a href="#rf">기지국 RF<span> 시험 데이터 중앙화</span></a></li><li><a href="#dash">대시허브</a></li><li><a href="#nookeep">누킵</a></li><li><a href="#consult">실업급여 상담 AI</a></li></ul></div>
-    <article class="project-case" id="rf" aria-labelledby="rf-title">
-     <p class="project-kicker">삼성전자 연계 프로젝트 · SSAFY</p>
-     <div class="project-columns"><div class="project-text-column"><header class="project-intro"><h3 id="rf-title">기지국 RU의 RF 시험 데이터 중앙화</h3>
-         <p class="project-lead">통신 장비를 처음 다룬 프로젝트였습니다. 기지국 무선장치(RU)의 RF 시험 결과를 차트로 옮길 때, 시험표만으로는 각 측정값이 어느 주파수에 해당하는지 알 수 없었습니다. 엔지니어와 계측기를 보며 측정 순서를 확인하고, 차트에서 각 측정값을 해당 주파수의 규격 한계값과 비교할 수 있게 했습니다.</p><dl class="project-facts"><div><dt>기간</dt><dd>2026.02 — 2026.05</dd></div><div><dt>참여</dt><dd>6인 팀 · 현장 상주</dd></div><div><dt>역할</dt><dd>팀장 · 백엔드 · AI</dd></div></dl></header><div class="project-tech"><div><div class="project-stack-list"><h4>사용 기술</h4><div class="tech-group"><p class="project-stack-label" id="rf-stack-existing">사내 웹</p><ul aria-labelledby="rf-stack-existing"><li><button type="button" class="tech-chip" aria-expanded="false" aria-controls="rf-tech-0"><img loading="lazy" src="assets/stack/java.svg" width="16" height="16" alt="">Java 8</button><span class="tech-note" id="rf-tech-0" hidden><strong>Java 8</strong>사내 웹의 Java 8 실행 환경에 맞췄습니다.</span></li><li><button type="button" class="tech-chip" aria-expanded="false" aria-controls="rf-tech-1"><img loading="lazy" src="assets/stack/spring-boot.svg" width="16" height="16" alt="">Spring Boot</button><span class="tech-note" id="rf-tech-1" hidden><strong>Spring Boot</strong>사내 웹의 파일 등록 기능을 재사용해 RF 시험 기록에도 같은 파일 ID를 연결했습니다.</span></li><li><button type="button" class="tech-chip" aria-expanded="false" aria-controls="rf-tech-4"><img loading="lazy" src="assets/stack/postgresql.svg" width="16" height="16" alt="">PostgreSQL</button><span class="tech-note" id="rf-tech-4" hidden><strong>PostgreSQL</strong>사내 웹에서 쓰던 DB에 시험 조건과 측정 결과를 저장했습니다.</span></li></ul></div><div class="tech-group"><p class="project-stack-label" id="rf-stack-added">RF 시험 데이터 처리</p><ul aria-labelledby="rf-stack-added"><li><button type="button" class="tech-chip" aria-expanded="false" aria-controls="rf-tech-3"><img loading="lazy" src="assets/stack/fastapi.svg" width="16" height="16" alt="">FastAPI</button><span class="tech-note" id="rf-tech-3" hidden><strong>FastAPI</strong>엑셀 파서와 임베딩 모델을 Python에서 실행하고 Spring에서 호출할 수 있도록 API로 제공했습니다.</span></li><li><button type="button" class="tech-chip" aria-expanded="false" aria-controls="rf-tech-6"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/pandas-dark.svg"><img loading="lazy" src="assets/stack/pandas-light.svg" width="16" height="16" alt=""></picture>pandas · calamine</button><span class="tech-note" id="rf-tech-6" hidden><strong>pandas · calamine</strong>calamine으로 엑셀을 열고 pandas로 시험 조건과 측정값을 행 단위로 변환했습니다.</span></li><li><button type="button" class="tech-chip" aria-expanded="false" aria-controls="rf-tech-5"><svg class="tech-icon" aria-hidden="true"><use href="#icon-embedding"></use></svg>multilingual-e5</button><span class="tech-note" id="rf-tech-5" hidden><strong>multilingual-e5</strong>사전에 없는 항목명도 비교할 수 있도록 입력과 사전의 동의어를 임베딩해 유사도를 구했습니다.</span></li><li><button type="button" class="tech-chip" aria-expanded="false" aria-controls="rf-tech-2"><img loading="lazy" src="assets/stack/spring.svg" width="16" height="16" alt="">WebClient</button><span class="tech-note" id="rf-tech-2" hidden><strong>WebClient</strong>Spring에서 파서의 NDJSON 응답을 스트림으로 받아 결과가 도착하는 대로 저장했습니다.</span></li></ul></div></div></div></div></div>
-     <div class="project-media-column"><div class="project-exhibit"><figure class="rf-plate rf-thread" aria-labelledby="rf-thread-title"><h4 id="rf-thread-title"><span>부서별 시험 기록을</span> <span>하나의 제품 이력으로</span></h4>
-          <ol><li><b>수집</b><span>기존 엑셀 · API</span></li>
-          <li><b>표준화</b><span>3GPP TS 38.104 기준으로 항목명 통일</span></li>
-          <li><b>이력 연결</b><span>제품별 시험 조건과 측정값 연결</span></li>
-          <li><b>현업 활용</b><span>부서·시점별 비교 차트 · 엑셀 내보내기</span></li></ol></figure></div><div class="project-details">
-        <details class="project-detail"><summary><span>요구사항과 설계</span><span class="detail-preview">입력 부담을 줄인 수집 방식과 대시보드 프로토타입 시연</span></summary>
-          <div class="detail-copy"><ul class="case-list"><li><b>부서별 업무 방식에 맞춘 데이터 수집</b>엔지니어들과 검증 절차를 확인하고 수집 대상을 RU의 주요 RF 시험으로 좁혔습니다. 새 양식에 측정값을 다시 입력할 필요가 없도록 기존 엑셀 파일을 그대로 받고, 시스템에 저장된 결과는 API로 수집했습니다. 대시보드에서 비교한 결과도 엑셀로 내려받을 수 있게 했습니다.</li>
-<li id="rf-request"><b>대시보드 제안에서 제품별 비교 요청까지</b>처음 시연한 화면에서는 부서 간 측정값 차이와 한 부서의 시점별 추이를 보여줬습니다. 엔지니어들은 여러 부서에서 같은 제품을 시험한 결과를 모아 보고 싶어 했습니다. 시험 기록에 제품 식별자를 연결해 제품을 선택하면 부서별·시점별 측정값을 비교할 수 있게 했습니다.</li></ul></div></details>
-        <details class="project-detail"><summary><span>구현 과정</span><span class="detail-preview">Spring Boot 파일 업로드와 FastAPI 엑셀 파서 통합</span></summary>
-          <div class="detail-copy"><ul class="case-list"><li id="rf-vision"><b>입력 양식의 자유도 vs. 수치 판독의 정확도</b><p>한 셀에서 공백으로 열을 나누거나 표를 이미지로 붙인 파일까지 처리하려고 비전 언어 모델(VLM)을 검토했습니다. 보안상 로컬에서 실행해야 했기 때문에 GPU 메모리(VRAM)에 올릴 수 있는 크기의 오픈소스 VLM을 선택했습니다. 이 모델은 큰 시험표 이미지를 원본 해상도로 한 번에 입력할 수 없었습니다. 입력 한도에 맞춰 이미지를 축소하자 해상도가 낮아져 측정값을 잘못 읽었습니다. 원본 해상도를 유지하는 타일링도 시도했지만, 분할 경계가 표 중간을 지나면 머리글과 측정값의 대응 관계가 끊겼습니다. 검증 수치의 정확도를 우선해 지원 양식을 제한하고 엑셀 셀을 직접 읽기로 했습니다.</p><p>시트를 장비·시험 정보, 시험 조건, 측정 결과로 나눴습니다. 포트 목록의 머리글이 나오면 시험 조건이 시작되고, 시험 항목 목록의 머리글이 나오면 측정 결과가 시작됩니다. 한 시트에 표가 여러 개 있으면 다음 표가 시작되기 전까지만 해당 시험의 결과로 읽었습니다.</p></li>
-<li><b>RF 시험 데이터의 통합 기준 선정</b>같은 시험도 부서마다 다른 이름으로 기록해 측정값을 바로 비교하기 어려웠습니다. 현업 전문가의 자문을 받아 3GPP TS 38.104를 공통 기준으로 정했습니다. DB에는 원본 항목명과 표준 항목명을 함께 보존하고, 엑셀에서 추출한 측정값을 시험 조건·시험 기록·원본 파일에 연결했습니다.</li>
-<li><b>키워드 매칭 → 임베딩 비교 → LLM 폴백</b>제공받은 시험 기록에서 같은 항목을 다르게 표기한 사례를 모아 표준 항목 15종과 동의어 30개로 첫 매핑 사전을 만들었습니다. 사전에 있는 이름은 정규화 후 바로 매핑했습니다. 새 표기까지 포괄할 수 있도록 사전에 없는 이름은 multilingual-e5 임베딩의 코사인 유사도로 비교했습니다. 그래도 확정하기 어려운 항목은 관련 3GPP 문서 구절을 검색해 LLM에 판단을 맡기고, 표준 목록에 있는 답만 채택하도록 했습니다. 첫 업로드가 모델 로딩을 기다리지 않도록 서버 시작 시 모델과 동의어 임베딩을 메모리에 준비해 요청 간에 재사용했습니다.</li>
-<li id="rf-instrument"><b>계측기에서 확인한 ACLR·OBUE 측정 위치</b>시험 기록에는 같은 항목에 측정값이 여러 개 있었지만, 각각 어느 주파수에서 측정한 값인지는 표시돼 있지 않았습니다. 담당자와 계측기를 보며 이 시험에서 ACLR은 운용 채널의 낮은 쪽과 높은 쪽 각각 두 위치, OBUE는 각각 세 구간에 대응한다는 점을 확인했습니다. 파서에 기록된 순번을 차트의 주파수 축에 대응시켜 각 측정값을 해당 규격 한계값과 비교할 수 있게 했습니다.</li>
-<li><b>기존 파일 등록 기능과 RF 파서 연동</b>FastAPI 서버에 엑셀 파싱과 시험 항목 매핑을 맡겼습니다. 통합 과정에서 파일 등록 로직이 겹치는 부분을 정리해, RF 처리에서도 기존 업로드가 발급한 파일 ID를 사용하도록 했습니다. Spring Boot는 이 ID를 시험 기록에 연결하고 FastAPI가 반환한 측정 결과를 일괄 적재합니다.</li></ul></div></details>
-        <details class="project-detail"><summary><span>성능 개선</span><span class="detail-preview">전송 단위 변경과 일괄 처리 <span class="rf-measurement"><span>25.7초 → 7.0초</span> <span>(엑셀 1개 기준, 단계별 1회 측정)</span></span></span></summary>
-          <div class="detail-copy"><section class="rf-issue" aria-labelledby="rf-speed"><h4 id="rf-speed">엑셀 파일 한 건을 처리할 때의 병목</h4>
-          <figure class="rf-latency" aria-labelledby="rf-latency-caption"><figcaption id="rf-latency-caption">서버 처리 시간 <strong>25.7초 → 7.0초</strong> <small>약 73% 단축</small></figcaption>
-          <table aria-label="변경 단계별 서버 처리 시간"><thead><tr><th scope="col" class="rf-area">영역</th><th scope="col">누적 적용한 변경</th><th scope="col" class="rf-time">전체 시간</th><th scope="col" class="rf-time">직전 대비</th></tr></thead>
-          <tbody><tr><td class="rf-area"></td><th scope="row">변경 전</th><td class="rf-time">25.7초</td><td class="rf-time"></td></tr><tr><td class="rf-step-note" colspan="4"><i aria-hidden="true" style="--length:100.00%"></i></td></tr></tbody>
-          <tbody><tr><td class="rf-area"><span>결과 전송</span></td><th scope="row">1건 → 100건씩</th><td class="rf-time">14.3초</td><td class="rf-time">−11.4초</td></tr><tr><td class="rf-step-note" colspan="4"><small>NDJSON 메시지 약 3만 개 → 약 300개. 500건 묶음은 WebClient 버퍼 한도(256 KB) 초과.</small><i aria-hidden="true" style="--length:55.64%"></i></td></tr></tbody>
-          <tbody><tr><td class="rf-area"><span>DB 저장</span></td><th scope="row">개별 → 500건씩</th><td class="rf-time">12.8초</td><td class="rf-time">−1.5초</td></tr><tr><td class="rf-step-note" colspan="4"><small>JDBC 배치로 INSERT 일괄 전송. DB 커밋 시간은 별도 미측정.</small><i aria-hidden="true" style="--length:49.81%"></i></td></tr></tbody>
-          <tbody><tr><td class="rf-area"><span>임베딩</span></td><th scope="row">항목별 → 세션별 일괄 처리</th><td class="rf-time">8.8초</td><td class="rf-time">−4.0초</td></tr><tr><td class="rf-step-note" colspan="4"><small>세션별 고유 항목명 일괄 인코딩. 사전과의 유사도는 행렬 곱 한 번으로 계산.</small><i aria-hidden="true" style="--length:34.24%"></i></td></tr></tbody>
-          <tbody><tr><td class="rf-area"><span>엑셀 읽기</span></td><th scope="row">openpyxl → calamine</th><td class="rf-time">7.0초</td><td class="rf-time">−1.8초</td></tr><tr><td class="rf-step-note" colspan="4"><small>pandas 읽기 엔진 교체로 통합문서 열기 0.87초 → 0.12초.</small><i aria-hidden="true" style="--length:27.24%"></i></td></tr></tbody></table>
-          <p>엑셀 파일 1개(327.5 KiB) · 측정 결과 30,368건 · 동일 환경에서 단계별 1회</p></figure>
-        </section>
-        </div></details>
-        <details class="project-detail"><summary><span>시험 항목 매핑</span><span class="detail-preview">유사도 기준에 따른 매핑 결과 비교와 자동 확정 보류 조건</span></summary>
-          <div class="detail-copy"><section class="rf-issue" aria-labelledby="rf-mismatch"><h4 id="rf-mismatch">임계값을 높이면 올바른 연결이 먼저 탈락했습니다</h4>
-          <p>실제 시험 항목명을 입력해 매핑 결과를 확인하고, 유사도가 0.88 이상이면 해당 표준 항목으로 자동 연결하도록 했습니다.</p>
-          <p>적재 데이터를 점검하니 서로 다른 송신 전력 시험이 같은 표준 항목에 연결돼 있었습니다. 잘못 연결된 사례의 유사도는 0.8980, 올바르게 연결된 다른 사례는 0.8809였습니다. 전자를 걸러낼 만큼 기준을 올리면 후자까지 탈락합니다.</p>
-
-          <div class="gauge"><figure class="threshold">
-            <figcaption><label for="cut">자동 연결 기준</label><output for="cut" id="cut-value">0.8800</output></figcaption>
-            <div class="scale"><div class="ticks"><span>0.870</span><span>0.880</span><span>0.890</span><span>0.900</span><span>0.910</span></div>
-            <div class="plot">
-            <div class="accept"></div>
-            <div class="sample good" data-score="8809"><span>올바른 연결 <b>0.8809</b></span><i></i></div>
-            <div class="sample bad" data-score="8980"><span>잘못된 연결 <b>0.8980</b></span><i></i></div>
-            <div class="needle"></div></div>
-            <input type="range" id="cut" min="8700" max="9100" step="1" value="8800" aria-describedby="explain" aria-valuetext="0.8800">
-            </div>
-            <div class="presets"><button data-cut="8800" aria-pressed="true">처음 기준</button><button data-cut="8900" aria-pressed="false">0.89로 올리기</button><button data-cut="9000" aria-pressed="false">오류 제외하기</button></div>
-            <p id="explain" aria-live="polite">두 항목 모두 자동으로 연결됩니다. 잘못된 연결도 통과합니다.</p>
-            <small>실제 매핑 두 사례 · 기준값에 따른 자동 연결 여부</small></figure></div>
-          <p>프로젝트 종료 후에는 서로 다른 표준 항목 후보의 1·2위 점수 차이도 비교하도록 매퍼를 수정했습니다. 두 후보의 점수가 가까우면 자동 확정을 보류합니다.</p>
-        </section></div></details></div></div></div>
-    </article>
-    <article class="project-case" id="dash" aria-labelledby="dash-title">
-     <p class="project-kicker">알고리즘 스터디 플랫폼</p>
-     <div class="project-columns"><div class="project-text-column"><header class="project-intro"><h3 id="dash-title">대시허브</h3>
-         <p class="project-lead">스터디원별 취약 유형을 분석해 팀의 학습 목표를 정하고, 풀이 해설로 코드 리뷰를 돕습니다. 혼자 풀다 막히면 AI 튜터에게 질문하기도 합니다. Raspberry Pi 5 홈 서버에서 운영했으며, 일평균 93명, 하루 최대 130명이 이용했습니다.</p><dl class="project-facts"><div><dt>기간</dt><dd>2025.11 — 2026.04</dd></div><div><dt>운영</dt><dd>2026.01 — 2026.04</dd></div><div><dt>참여</dt><dd>2인 개발 · 3인 운영</dd></div><div><dt>역할</dt><dd>팀장 · 백엔드 · AI</dd></div></dl></header><div class="project-tech"><div><div class="project-stack-list"><h4>사용 기술</h4><div class="tech-group"><p class="project-stack-label dash-stack-heading" id="dash-stack-0"><a href="https://github.com/dashhub-kr/dash-platform" target="_blank" rel="noopener noreferrer" aria-label="웹 서비스 GitHub 저장소" title="웹 서비스 GitHub 저장소"><svg class="link-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-github"></use></svg>웹 서비스</a></p><ul aria-labelledby="dash-stack-0"><li><button type="button" class="tech-chip" aria-expanded="false" aria-controls="dash-tech-5"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/vue-dark.svg"><img loading="lazy" src="assets/stack/vue-light.svg" width="16" height="16" alt=""></picture>Vue 3</button><span class="tech-note" id="dash-tech-5" hidden><strong>Vue 3</strong>미션 진행률과 풀이 기록을 대시보드에 표시했습니다.</span></li><li><button type="button" class="tech-chip" aria-expanded="false" aria-controls="dash-tech-0"><img loading="lazy" src="assets/stack/java.svg" width="16" height="16" alt="">Java 17</button><span class="tech-note" id="dash-tech-0" hidden><strong>Java 17</strong>풀이 기록, 미션 진행률, 스터디 보상 로직을 구현했습니다.</span></li><li><button type="button" class="tech-chip" aria-expanded="false" aria-controls="dash-tech-1"><img loading="lazy" src="assets/stack/spring-boot.svg" width="16" height="16" alt="">Spring Boot</button><span class="tech-note" id="dash-tech-1" hidden><strong>Spring Boot</strong>GitHub 로그인과 웹훅 수신을 맡고, 풀이 처리는 백그라운드 워커로 분리했습니다.</span></li><li><button type="button" class="tech-chip" aria-expanded="false" aria-controls="dash-tech-2"><img loading="lazy" src="assets/stack/mybatis.svg" width="16" height="16" alt="">MyBatis</button><span class="tech-note" id="dash-tech-2" hidden><strong>MyBatis</strong>미션 제출 내역은 일괄 조회하고, 대시보드 히트맵은 SQL로 날짜별 풀이 건수를 집계했습니다.</span></li><li><button type="button" class="tech-chip" aria-expanded="false" aria-controls="dash-tech-3"><img loading="lazy" src="assets/stack/mysql.svg" width="16" height="16" alt="">MySQL</button><span class="tech-note" id="dash-tech-3" hidden><strong>MySQL</strong>회원·스터디·풀이 기록을 저장하고 제출과 보상 데이터를 함께 관리했습니다.</span></li><li><button type="button" class="tech-chip" aria-expanded="false" aria-controls="dash-tech-6"><img loading="lazy" src="assets/stack/fastapi.svg" width="16" height="16" alt="">FastAPI</button><span class="tech-note" id="dash-tech-6" hidden><strong>FastAPI</strong>코드 리뷰와 복잡도 분석을 Python API로 제공했습니다.</span></li></ul></div><div class="tech-group"><p class="project-stack-label dash-stack-heading" id="dash-stack-1"><a href="https://github.com/dashhub-kr/dash-extension" target="_blank" rel="noopener noreferrer" aria-label="Chrome 확장 프로그램 GitHub 저장소" title="Chrome 확장 프로그램 GitHub 저장소"><svg class="link-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-github"></use></svg>Chrome 확장 프로그램</a></p><ul aria-labelledby="dash-stack-1"><li><button type="button" class="tech-chip" aria-expanded="false" aria-controls="dash-tech-7"><img loading="lazy" src="assets/stack/javascript.svg" width="16" height="16" alt="">JavaScript</button><span class="tech-note" id="dash-tech-7" hidden><strong>JavaScript</strong>백준과 SWEA의 제출 화면에서 코드와 채점 결과를 수집했습니다.</span></li><li><button type="button" class="tech-chip" aria-expanded="false" aria-controls="dash-tech-4"><img loading="lazy" src="assets/stack/chrome.svg" width="16" height="16" alt="">Manifest V3</button><span class="tech-note" id="dash-tech-4" hidden><strong>Manifest V3</strong>콘텐츠 스크립트를 채점 사이트와 대시허브에 연결하고 백그라운드 작업을 서비스 워커로 실행했습니다.</span></li></ul></div></div></div></div></div>
-     <div class="project-media-column"><div class="project-exhibit"><figure class="project-gallery gallery-dash" aria-label="대시허브 서비스 화면">
-      <div class="gallery-stage"><div class="gallery-slide" data-caption="풀이 타임라인"><img src="assets/projects/dashhub/timeline-preview.webp" data-full-src="assets/projects/dashhub/timeline-full.webp" width="1040" height="528" loading="lazy" decoding="async" alt="같은 문제에서 두 번 실패한 뒤 성공한 제출 기록"></div>
-        <div class="gallery-slide" data-caption="AI 코드 리뷰" hidden><img src="assets/projects/dashhub/code-review-preview.webp" data-full-src="assets/projects/dashhub/code-review-full.webp" width="1040" height="528" loading="lazy" decoding="async" alt="정렬 기준을 설명하는 코드 툴팁과 시간 복잡도 분석"></div>
-        <div class="gallery-slide" data-caption="스터디 미션" hidden><img src="assets/projects/dashhub/missions-preview.webp" data-full-src="assets/projects/dashhub/missions-full.webp" width="1040" height="528" loading="lazy" decoding="async" alt="주차별 미션과 팀원별 문제 풀이 진행률"></div>
-        <div class="gallery-slide" data-caption="스터디 분석" hidden><img src="assets/projects/dashhub/study-analysis-preview.webp" data-full-src="assets/projects/dashhub/study-analysis-full.webp" width="1040" height="528" loading="lazy" decoding="async" alt="팀원의 유형별 역량을 비교한 차트와 스터디의 취약 유형"></div>
-        <div class="gallery-slide" data-caption="스킬 트리 · 학습 현황" hidden><img src="assets/projects/dashhub/skill-tree-preview.webp" data-full-src="assets/projects/dashhub/skill-tree-full.webp" width="1040" height="528" loading="lazy" decoding="async" alt="알고리즘 유형별 숙련도와 학습 중인 스킬"></div>
-        <div class="gallery-slide" data-caption="스킬 트리 · 전체 지도" hidden><img src="assets/projects/dashhub/skill-map-preview.webp" data-full-src="assets/projects/dashhub/skill-map-full.webp" width="1040" height="528" loading="lazy" decoding="async" alt="알고리즘 사이의 선수 관계를 연결한 전체 지도"></div>
-        <div class="gallery-slide" data-caption="스킬 트리 · 선수 관계" hidden><img src="assets/projects/dashhub/skill-detail-preview.webp" data-full-src="assets/projects/dashhub/skill-detail-full.webp" width="1040" height="528" loading="lazy" decoding="async" alt="다이나믹 프로그래밍을 중심으로 강조한 선수 및 후속 알고리즘"></div>
-        <div class="gallery-slide" data-caption="개인 학습 로드맵" hidden><img src="assets/projects/dashhub/roadmap-preview.webp" data-full-src="assets/projects/dashhub/roadmap-full.webp" width="1040" height="528" loading="lazy" decoding="async" alt="개인의 약점 유형에 따라 추천한 단계별 목표와 복습 문제"></div>
-        <button type="button" class="gallery-expand" aria-haspopup="dialog" aria-controls="dash-image-viewer" aria-label="현재 화면 확대" title="화면 확대" hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg></button></div>
-      <figcaption class="gallery-caption"><span class="gallery-index">01 / 08</span><strong>풀이 타임라인</strong>
-      <div class="gallery-tools" hidden><button type="button" data-move="-1" aria-label="이전 화면">‹</button><button type="button" data-toggle aria-label="자동 전환 일시정지"><svg class="gallery-pause-icon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><rect x="3" y="2" width="3.5" height="12" rx=".7"/><rect x="9.5" y="2" width="3.5" height="12" rx=".7"/></svg><svg class="gallery-play-icon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M4 2.4v11.2L13 8z"/></svg></button><button type="button" data-move="1" aria-label="다음 화면">›</button></div></figcaption></figure><dialog id="dash-image-viewer" class="gallery-dialog" aria-labelledby="dash-view-title"><button type="button" data-dismiss="" aria-label="화면 축소" title="화면 축소" autofocus=""><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h5V4m6 0v5h5M4 15h5v5m6 0v-5h5"/></svg></button><div class="dash-view-frame"><img class="gallery-view-image" alt=""></div><div class="gallery-view-bar"><span class="gallery-view-count"></span><strong id="dash-view-title"></strong>
-<button type="button" data-step="-1" aria-label="이전 화면"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m14 6-6 6 6 6"/></svg></button><button type="button" data-step="1" aria-label="다음 화면"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m10 6 6 6-6 6"/></svg></button></div></dialog></div><div class="project-details">
-        <details class="project-detail"><summary><span>기획 배경</span><span class="detail-preview">문제 선정부터 막히고 코드 리뷰는 'LGTM'으로 끝난 이유</span></summary>
-          <div class="detail-copy"><ul class="case-list"><li><b>스터디는 문제를 고르는 일부터 어려웠습니다</b>다음에 풀 문제를 정할 때면 각자 solved.ac 티어부터 말했습니다. solved.ac를 쓰지 않는 팀원도 있었고, 같은 티어라도 그래프에 강한 사람과 동적 계획법에 강한 사람이 달랐습니다. 각자 어떤 유형에서 막히는지 알아야 함께 연습할 문제도 고를 수 있었습니다.</li><li><b>풀이를 공유해도 리뷰는 'LGTM'으로 끝났습니다</b>문제를 푼 뒤 코드를 커밋하고 PR을 올리는 데 시간이 들었습니다. 리뷰하는 사람도 낯선 변수명과 함수의 의도를 파악해야 해서 승인 한 줄로 끝내기 일쑤였습니다. 특히 틀린 풀이가 빠지면 어디서 막혔는지 함께 이야기할 기회도 사라졌습니다.</li></ul></div></details>
-        <details class="project-detail"><summary><span>구현 과정</span><span class="detail-preview">solved.ac Bio를 활용한 계정 인증과 풀이 이력 연동</span></summary>
-          <div class="detail-copy"><ul class="case-list"><li><b>solved.ac Bio로 계정 소유 확인</b>GitHub 로그인만으로는 입력한 solved.ac 계정의 소유자를 알 수 없습니다. 사용자가 프로필의 Bio에 자신의 GitHub 아이디가 담긴 확인 문구를 넣으면, 서버가 해당 프로필을 조회해 풀이 통계를 연결합니다.</li><li><b>개인별 취약 유형에서 스터디 커리큘럼까지</b>solved.ac 풀이 이력을 알고리즘 유형별로 분석해 개인의 강점과 약점을 보여줍니다. 스터디에서는 팀원별 기록을 모아 연습할 유형을 추천하고, 팀의 난이도와 이미 푼 문제를 고려해 다음 미션 후보를 고릅니다. 학습 로드맵에서는 선수 개념을 확인하고, 모의고사나 친구와의 1대1 배틀로 연습할 수 있습니다.</li><li id="dash-repeat"><b>틀린 풀이도 남기는 확장 프로그램</b>백준허브도 검토했지만, 스터디에서 틀린 시도까지 리뷰할 수 있도록 웹과 연동되는 확장 프로그램을 직접 만들었습니다. 백준과 SWEA에서 오답 코드도 GitHub에 남길 수 있고, 웹 서버는 푸시 웹훅을 받아 풀이 이력과 미션 진행률을 갱신합니다. 이미 받은 전송 ID는 수신 단계에서 걸러냅니다.</li><li><b>코드 한 줄에서 시작하는 리뷰</b>AI가 분석한 코드에 마우스를 올리면 해당 라인에서 쓰인 변수의 역할과 함수의 의도를 확인할 수 있습니다. 리뷰어는 복잡도 분석과 개선 제안을 참고해 의견을 남길 수 있습니다. 코드가 왜 틀렸는지 알기 어려울 때는 AI에게 반례를 요청할 수 있습니다. 더 많은 의견이 필요한 풀이는 전체 게시판에도 공유할 수 있습니다.</li><li id="dash-acorns"><b>스터디가 함께 모아 쓰는 도토리</b><p>같은 제출 기록을 다시 열면 저장된 코드 분석 결과를 보여 줍니다. AI 튜터는 같은 코드라도 질문과 앞선 대화를 바탕으로 매번 답변을 새로 생성합니다.</p><p>팀원이 문제를 맞히면 GitHub 웹훅으로 풀이 기록을 받아 스터디 공용 창고에 도토리를 적립합니다. 팀원 누구나 이 도토리로 자신의 풀이에 대해 AI 튜터에게 질문할 수 있습니다.</p><p>질문을 받으면 모델을 호출하기 전에 공용 창고에서 도토리 3개를 차감합니다. 잔액이 부족하면 모델을 호출하지 않습니다. 팀원별 적립·사용 내역은 창고에서 확인할 수 있습니다.</p></li><li><b>닉네임 효과로 남기는 개인의 성취</b>팀 단위 재화인 도토리와 별개로, 개인 재화 '로그'를 모아 상점에서 닉네임 효과를 구매할 수 있습니다. 오류를 제보하거나 서비스 개선에 기여한 사람에게는 전용 효과를 지급했습니다.</li></ul></div></details>
-        <details class="project-detail"><summary><span>트러블슈팅</span><span class="detail-preview">운영 DB 장애 진단과 바이너리 로그 기반 시점 복구</span></summary>
-          <div class="detail-copy"><ul class="case-list"><li id="dash-recovery"><b>운영 DB 테이블 37개를 삭제 직전으로 복구</b><p>배포 직후 운영 DB에서 테이블이 모두 사라졌습니다. 먼저 MySQL 컨테이너가 다른 볼륨에 연결됐는지 확인했습니다. Docker 볼륨과 마운트 경로가 그대로여서 MySQL 바이너리 로그를 추적했고, 테이블 37개를 삭제한 DROP TABLE 구문을 찾았습니다.</p><p>삭제 명령이 어디서 실행됐는지 알 수 없어 복구한 데이터가 다시 지워질 위험이 있었습니다. 백엔드를 중단한 뒤 삭제 직전까지의 변경 내역만 재생해 테이블과 데이터를 복구했습니다. 운영 환경에서 Flyway의 clean도 비활성화하고 백엔드를 다시 가동했습니다. <a class="dash-recovery-link" href="https://funczun.tistory.com/144" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="link-icon" viewBox="0 0 24 24"><use href="#icon-tistory"></use></svg><span>티스토리에서 복구 기록 읽기</span><span aria-hidden="true">↗</span></a></p></li><li><b>미션 목록의 N+1 해소 · 쿼리 100회 이상 → 약 3회</b>미션 10개에 팀원 6명이면 제출 상태를 확인하는 쿼리만 120회 이상 발생했습니다. 미션 ID를 IN 조건으로 넘겨 제출 내역을 한 번에 읽고, Java에서 미션·회원별로 묶어 진행률을 계산했습니다.</li><li><b>백준의 '채점 중'이 최종 결과로 기록된 이유</b>부분 점수를 판별하던 조건이 '점' 한 글자라서 '채점 중'도 통과했습니다. 숫자 뒤에 '점'이 붙어야 부분 점수로 인정하고, 대기 시간 안에 결과가 확정되지 않으면 업로드를 중단하도록 고쳤습니다.</li><li id="dash-setup"><b>초기 설정에서 확장 프로그램 연동 확인</b>‘설치 완료’를 누르면 넘어가던 단계를 바꿨습니다. 처음 연동할 때 웹에서 확장 프로그램이 전달한 사용자명과 저장소 연결 정보를 확인합니다. 이미 연동한 계정은 프로필에서 ‘재탐지’를 눌러 현재 브라우저의 저장소 설정을 다시 불러올 수 있습니다. <a class="implementation-link" href="https://github.com/dashhub-kr/dash-platform/commit/9b7519d17b1641b60931af42aaaaef0dd3c7b797" target="_blank" rel="noopener noreferrer">설정 검사 구현 ↗</a></li><li><b>SWEA 문제 제목에 쉼표가 있으면 누락되던 실행 시간과 메모리</b>웹 서버가 SWEA 커밋 메시지의 첫 쉼표를 제목의 끝으로 읽어 실행 시간과 메모리를 추출하지 못했습니다. 제목 뒤의 시간·메모리 표식을 기준으로 읽도록 고치고, 쉼표가 두 개 들어간 실제 제목을 회귀 테스트에 추가했습니다.</li><li><b>한국 시간 오전 9시 이전 풀이가 전날로 표시된 이유</b>화면에는 현지 날짜를 표시하면서 필터는 UTC 날짜로 비교해, 한국 시간 오전 9시 이전 기록이 전날로 분류됐습니다. 선택한 날짜와 풀이 날짜를 모두 현지 시간 기준으로 비교하도록 고쳤습니다.</li></ul></div></details></div></div></div>
-    </article>
-    <article class="project-case" id="nookeep" aria-labelledby="nookeep-title">
-     <p class="project-kicker">사진 다이어리</p>
-     <div class="project-columns"><div class="project-text-column"><header class="project-intro"><h3 id="nookeep-title">누킵 Nookeep</h3>
-         <p class="project-lead">사진 속 사물을 스티커로 모으는 사진 다이어리입니다. 오늘의 상자를 꾸며 인스타그램 스토리에 공유하고, 모아 둔 스티커로 친구에게 보낼 편지도 꾸밀 수 있습니다.</p><dl class="project-facts"><div><dt>개발 시작</dt><dd>2026.09</dd></div><div><dt>운영 시작</dt><dd>2026.11</dd></div><div><dt>참여</dt><dd>1인 개발·운영</dd></div></dl></header><div class="project-tech"><div class="project-stack-list"><h4>사용 기술</h4><div class="tech-group"><p class="project-stack-label" id="nook-platform-0">Android</p><ul aria-labelledby="nook-platform-0"><li><button type="button" class="tech-chip" aria-expanded="false" aria-controls="nookeep-tech-0-0"><img loading="lazy" src="assets/stack/kotlin.svg" width="16" height="16" alt="">Kotlin · Jetpack Compose</button><span class="tech-note" id="nookeep-tech-0-0" hidden><strong>Kotlin · Jetpack Compose</strong>촬영한 피사체 선택부터 상자 편집까지 Kotlin과 Jetpack Compose로 구현했습니다.</span></li><li><button type="button" class="tech-chip" aria-expanded="false" aria-controls="nookeep-tech-0-1"><img loading="lazy" src="assets/stack/google.svg" width="16" height="16" alt="">ML Kit</button><span class="tech-note" id="nookeep-tech-0-1" hidden><strong>ML Kit</strong>사진 속 피사체를 개별 마스크로 분리합니다.</span></li><li><button type="button" class="tech-chip" aria-expanded="false" aria-controls="nookeep-tech-0-2"><img loading="lazy" src="assets/stack/mediapipe.svg" width="16" height="16" alt="">MediaPipe MagicTouch</button><span class="tech-note" id="nookeep-tech-0-2" hidden><strong>MediaPipe MagicTouch</strong>사용자가 가리킨 부분을 기준으로 선택한 피사체의 마스크를 보정합니다.</span></li></ul></div><div class="tech-group"><p class="project-stack-label" id="nook-platform-1">iOS</p><ul aria-labelledby="nook-platform-1"><li><button type="button" class="tech-chip" aria-expanded="false" aria-controls="nookeep-tech-1-0"><img loading="lazy" src="assets/stack/swift.svg" width="16" height="16" alt="">Swift · SwiftUI</button><span class="tech-note" id="nookeep-tech-1-0" hidden><strong>Swift · SwiftUI</strong>아이폰과 아이패드의 상자 편집 화면을 네이티브로 구현했습니다.</span></li><li><button type="button" class="tech-chip" aria-expanded="false" aria-controls="nookeep-tech-1-1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/apple-mark-dark.svg"><img loading="lazy" src="assets/stack/apple-mark-light.svg" width="16" height="16" alt=""></picture>Vision</button><span class="tech-note" id="nookeep-tech-1-1" hidden><strong>Vision</strong>사진에서 전경 피사체별 마스크를 생성해 사용자가 고른 사물을 오립니다.</span></li><li><button type="button" class="tech-chip" aria-expanded="false" aria-controls="nookeep-tech-1-2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/apple-mark-dark.svg"><img loading="lazy" src="assets/stack/apple-mark-light.svg" width="16" height="16" alt=""></picture>Core Motion</button><span class="tech-note" id="nookeep-tech-1-2" hidden><strong>Core Motion</strong>기기의 중력 방향을 화면 좌표로 변환해 상자 안 스티커의 움직임에 반영합니다.</span></li></ul></div></div></div></div>
-     <div class="project-media-column"><div class="project-exhibit"><figure class="nook-strip" aria-label="누킵 Google Play 스크린샷"><div class="nook-viewport" tabindex="0" role="group" aria-label="누킵 앱 화면 4장"><div class="nook-sequence"><img src="assets/projects/nookeep/store-camera.webp" alt="소중한 순간을 찍어요. 카메라로 컵을 촬영하는 화면" width="540" height="960" loading="lazy" decoding="async"><img src="assets/projects/nookeep/store-box.webp" alt="오늘의 상자에 담아요. 사진에서 오려 낸 사물을 모은 상자" width="540" height="960" loading="lazy" decoding="async"><img src="assets/projects/nookeep/store-library.webp" alt="좋아하는 걸 모아요. 날짜별 스티커 보관함" width="540" height="960" loading="lazy" decoding="async"><img src="assets/projects/nookeep/store-export.webp" alt="꾸민 상자를 공유해요. 완성한 상자의 이미지 내보내기" width="540" height="960" loading="lazy" decoding="async"></div></div><button type="button" hidden aria-label="화면 자동 이동 일시정지"><svg class="gallery-pause-icon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><rect x="3" y="2" width="3.5" height="12" rx=".7"/><rect x="9.5" y="2" width="3.5" height="12" rx=".7"/></svg><svg class="gallery-play-icon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M4 2.4v11.2L13 8z"/></svg></button></figure></div><div class="project-details">
-        <details class="project-detail"><summary><span>제품 설계</span><span class="detail-preview">일기 쓰기가 부담스러운 사람을 위한 사진 다이어리</span></summary>
-          <div class="detail-copy"><ul class="case-list"><li><b>사물을 모아 만드는 오늘의 상자</b>사진에서 간직하고 싶은 사물을 골라 상자를 꾸밉니다. 그날의 기분도 짧게 적어 두고, 보관함에서 날짜별로 다시 열어볼 수 있습니다.</li><li><b>종이비행기로 접어 보내는 편지</b>편지지를 골라 스티커로 꾸미고 그 위에 글을 씁니다. 완성한 편지를 종이비행기로 접어 친구에게 보냅니다. 친구는 우체통에서 편지를 펼쳐 봅니다.</li></ul></div></details>
-        <details class="project-detail"><summary><span>구현 과정</span><span class="detail-preview">기울기에 반응하는 스티커와 편지 재전송 시 중복 방지</span></summary>
-          <div class="detail-copy"><ul class="case-list"><li><b>기울이면 움직이고, 고정하면 그대로 남는 상자</b>움직이기 모드에서는 기울기에 따라 스티커가 굴러갑니다. 고정하기 모드에서는 손으로 놓은 자리를 저장해, 다른 날 상자를 다시 열어도 같은 배치를 볼 수 있습니다.</li><li id="nook-repeat"><b>편지 재전송 시 중복 발송 방지</b>보내기를 누르면 완성한 편지 이미지와 수신자, 요청 키를 기기에 먼저 저장합니다. 연결이 끊겨 다시 보내더라도 같은 요청 키를 사용해 편지가 두 번 접수되는 일을 막습니다.</li></ul></div></details>
-        <details class="project-detail"><summary><span>트러블슈팅</span><span class="detail-preview">스티커 부분 편집에 MagicTouch를 도입한 이유</span></summary>
-          <div class="detail-copy"><ul class="case-list"><li id="nook-edit"><b>자동 추출은 ML Kit, 지우기와 복원은 MagicTouch</b>ML Kit의 자동 추출만으로는 원하는 부분을 지우거나 되살리기 어려웠습니다. Android 9 이상에서 편집에는 사용자의 획을 입력받는 MagicTouch를 도입했습니다. 선택한 사물의 마스크만 갱신하고, 키보드 일부를 지웠다 복원한 뒤 두 사물이 각각 저장되는지 확인했습니다.</li></ul></div></details></div><section id="nookeep-services" aria-labelledby="services-title"><h4 id="services-title">연계 웹 서비스</h4><div class="web-stories">
-          <a href="https://nookeep.com/" target="_blank" rel="noopener noreferrer"><img src="assets/projects/nookeep/kimneuk-chat.webp" alt="말해 봐. 듣고는 있어. 김늑의 얼굴과 대화 입력창" width="1007" height="530" loading="lazy"><h5>김늑과 데이트하기 <span>↗</span></h5><p>말을 걸면 김늑이 표정과 몸짓으로 답합니다. 반응 영상이 끝날 때까지 기다렸다가 마지막 메시지만 AI로 분류해, 동작을 끊지 않고 추론 호출도 줄였습니다.</p></a>
-          <a href="https://snow.nookeep.com/" target="_blank" rel="noopener noreferrer"><img src="assets/projects/nookeep/meet-my-snowman.webp" alt="눈밭에 세운 눈사람" loading="lazy"><h5>Meet My Snowman <span>↗</span></h5><p>직접 만든 눈사람을 공유하면 친구들이 눈밭에 편지를 남깁니다. 크리스마스이브가 되면 모아 둔 편지를 열어 볼 수 있습니다.</p></a>
-        </div></section></div></div>
-    </article>
-    <article class="project-case" id="consult" aria-labelledby="consult-title">
-     <p class="project-kicker">고용보험 법령 검색</p>
-     <div class="project-columns"><div class="project-text-column"><header class="project-intro"><h3 id="consult-title">실업급여 상담 AI</h3>
-         <p class="project-lead">퇴사 사유와 근무 이력을 바탕으로 실업급여 수급 자격, 예상 금액, 신청 절차를 안내합니다. 답변에는 판단의 근거가 된 법령 조문을 함께 제시합니다.</p><dl class="project-facts"><div><dt>개발 시작</dt><dd>2026.10</dd></div><div><dt>참여</dt><dd>1인 개발</dd></div></dl></header><div class="project-tech"><div><div class="tech-group"><h4>사용 기술</h4><p class="project-stack-label dash-stack-heading" id="consult-stack"><a href="https://github.com/utact/kr-employment-ontology" aria-label="고용보험 온톨로지 GitHub 저장소" target="_blank" rel="noopener noreferrer"><svg class="link-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-github"></use></svg>고용보험 온톨로지</a></p><ul aria-labelledby="consult-stack"><li><button type="button" class="tech-chip" aria-expanded="false" aria-controls="consult-tech-0"><svg class="tech-icon" aria-hidden="true"><use href="#icon-wiki"></use></svg>LinkML</button><span class="tech-note" id="consult-tech-0" hidden><strong>LinkML</strong>급여·요건·증빙과 근거 조문 사이의 관계를 스키마로 정의했습니다.</span></li><li><button type="button" class="tech-chip" aria-expanded="false" aria-controls="consult-tech-1"><svg class="tech-icon" aria-hidden="true"><use href="#icon-graph"></use></svg>RDF · SPARQL</button><span class="tech-note" id="consult-tech-1" hidden><strong>RDF · SPARQL</strong>위키의 지식과 인용을 RDF로 변환하고, SPARQL 질의로 요건과 근거 조문이 연결되는지 확인합니다.</span></li></ul></div></div></div></div>
-     <div class="project-media-column"><div class="project-exhibit"><figure class="embedded-demo"><video controls playsinline preload="none" poster="assets/projects/employment-ai/demo-poster.webp" aria-label="이직일에 따른 실업급여 상담 결과 비교" src="assets/projects/employment-ai/demo.mp4"></video><figcaption>이직일에 따른 구직급여 상한액과 근거 조문 <a class="video-fallback" hidden href="https://github.com/utact/kr-employment-ontology/blob/main/docs/assets/demo.mp4" target="_blank" rel="noopener noreferrer">영상 원본 열기 ↗</a></figcaption></figure></div><div class="project-details">
-        <details class="project-detail"><summary><span>기획 배경</span><span class="detail-preview">상한액 개정 전후로 이직일을 바꿔도 같았던 상담 AI의 답변</span></summary>
-          <div class="detail-copy"><ul class="case-list"><li id="consult-date"><b>이직일을 바꿔도 상한액 안내는 같았습니다</b>고용노동부 AI 노동법 상담에 근무 조건이 같은 두 사례를 물었습니다. 이직일에 따라 적용할 규정이 달라지는데도 두 답변은 같은 금액을 안내했습니다.</li></ul></div></details>
-        <details class="project-detail"><summary><span>구현 과정</span><span class="detail-preview">계산 규칙을 별도 에이전트로 검토해 찾은 적용 조건의 누락</span></summary>
-          <div class="detail-copy"><ul class="case-list"><li><b>요건과 계산 규칙에서 근거 조문까지</b>법령 원문은 버전별로 보관하고 수급 요건·증빙·계산 규칙을 해당 조·항·호에 연결했습니다. 이직 당시 적용되는 규정을 찾을 수 있도록 과거 시행본과 경과조치도 함께 남겼습니다.</li><li><b>작성과 검토를 분리한 계산 규칙 검증</b>숫자와 단위는 검사 스크립트로 인용 원문과 대조했습니다. 문장의 의미와 계산식은 작성 과정에 참여하지 않은 AI 에이전트가 원문과 비교하도록 했습니다. 상한과 하한이 충돌하는 경우를 미해결로 남기고도 식은 한쪽 값을 택한다는 지적이 나왔습니다. 이 경우를 식의 적용 범위에서 제외하고, 검토를 마친 관련 문서도 초안으로 돌렸습니다. 이후 모호한 예외는 적용 조건에서 명시적으로 제외하도록 작성 지침에 반영했습니다. <a class="implementation-link" href="https://github.com/utact/kr-employment-ontology/blob/b997137cc6e9234f4aa96c22307d3ded02a4f7e4/log.md#L438-L460" target="_blank" rel="noopener noreferrer">검토 기록 ↗</a></li><li><b>에이전트 검증과 사람의 검토 상태 구분</b>별도 에이전트가 원문과 대조한 자료는 검증을 통과한 상태로 기록합니다. 사람이 검토를 마친 경우에는 검토자와 날짜를 따로 남깁니다. Claude Code가 문서에 사람의 검토 완료 표시를 쓰거나 그 상태를 유지한 채 문서를 고치려 하면 편집을 차단하는 훅을 만들었습니다. 검토가 끝난 문서를 수정하려면 초안으로 되돌려야 합니다. <a class="implementation-link" href="https://github.com/utact/kr-employment-ontology/commit/e5dc65af2577cb407d98110e9a80e16433d3d86a" target="_blank" rel="noopener noreferrer">훅과 테스트 ↗</a></li><li><b>상한액 계산과 답변 생성의 분리</b>비교 화면에서는 이직일에 맞는 규칙을 골라 서버에서 상한액을 계산합니다. 모델에는 계산 결과와 해당 조문을 전달하고, 응답의 금액과 근거 ID를 확인한 뒤 표시합니다.</li></ul></div></details>
-        <details class="project-detail"><summary><span>답변 검증</span><span class="detail-preview">계산에 쓴 수치와 인용문을 검사하고, 확인할 수 없는 답변을 처리하는 방법</span></summary>
-          <div class="detail-copy"><ul class="case-list"><li><b>결과가 같아도 계산 근거가 다른 경우</b>시급이 같다면 7.5시간에 80%를 적용한 금액과 8시간에 75%를 적용한 금액은 같습니다. 질문에는 7.5시간, 인용문에는 80%가 주어졌을 때 두 번째 산식을 거부하는지 테스트했습니다. 계산에 필요한 근로시간이 빠졌다면 근거가 확인된 안내는 유지하고 시간만 다시 묻습니다. <a href="https://github.com/utact/kr-employment-ontology/blob/f7770107549a72893b84bb36cbc844dff1e3178d/tests/test_ask.py#L167-L177" target="_blank" rel="noopener noreferrer" class="implementation-link">산식 검증 테스트 ↗</a></li><li id="citation"><b>결론에 영향을 주는 근거와 부연 설명의 구분</b>첫 문단의 인용이 틀리면 답변을 보류합니다. 뒷문단의 인용이 틀리면 해당 문단을 뺀 답변을 질문과 원문에 다시 대조합니다. 결론을 바꾸는 예외나 조건이 빠지지 않고 부연 설명만 빠졌을 때 나머지 답변을 제공합니다. <a href="https://github.com/utact/kr-employment-ontology/commit/f7770107549a72893b84bb36cbc844dff1e3178d" target="_blank" rel="noopener noreferrer" class="implementation-link">구현과 테스트 ↗</a></li></ul></div></details></div></div></div>
-    </article>
-    </div></section>
-    <section id="career" class="dark" aria-labelledby="career-title"><div class="wrap career-layout">
-      <h2 id="career-title">경력</h2>
-      <article id="coach" class="career-entry">
-        <header class="coach-heading"><div class="coach-employer"><img loading="lazy" src="assets/organizations/multicampus-wordmark.webp" alt="멀티캠퍼스" width="151" height="24"><h3>AI 실습코치</h3></div><div class="coach-tenure"><p>삼성 청년 SW·AI 아카데미</p><span><time datetime="2026-06">2026.06</time> — <time datetime="2026-12-01" title="2026년 12월 1일">2026.12</time></span></div></header>
-        <section class="career-feature career-plugin" aria-labelledby="plugin-title">
-          <div class="plugin-overview">
-            <div><h4 id="plugin-title">Mattermost <span>정기 공지 플러그인</span></h4>
-              <p class="feature-scope">개발 기간&nbsp; <time datetime="2026-10-08">2026.10.08</time> — <time datetime="2026-11-26">2026.11.26</time></p>
-              <p>Go 개발 경험이 없는 팀을 이끌며 AI 에이전트를 활용해 플러그인을 개발했습니다. 7주 만에 담당자와 테스트까지 마쳤습니다.</p>
-              <p>운영자가 종료일을 지정해 공지를 등록하면 매일 정해진 시간에 유효한 공지만 모아 게시합니다. 도입 전이나 점검 중에 올라온 글도 원문과 첨부파일을 그대로 불러와 등록할 수 있습니다.</p></div>
-            <figure class="plugin-demo">
-              <video controls muted loop playsinline preload="none" width="1440" height="960" poster="assets/projects/mattermost/demo-poster.webp" src="assets/projects/mattermost/demo.mp4" aria-label="Mattermost 공지 등록과 정기 브리핑 시연"></video>
-            </figure>
+    <div id="intro" class="wrap profile-and-work">
+      <section class="hero" aria-labelledby="name">
+        <div class="portrait-window"><img id="portrait" src="assets/profile/portrait.webp" width="879" height="1100" alt="유승준" fetchpriority="high"></div>
+        <div class="intro-copy">
+          <div class="identity">
+            <h1 id="name">유승준</h1>
+            <p class="role" lang="en">Software Engineer</p>
           </div>
+          <p class="intro-line">낯선 업무를 파고들어 문제를 찾고, AI에&nbsp;무엇을 맡기고 어떻게 검증할지 정합니다.</p>
+          <div class="links">
+            <a href="https://www.linkedin.com/in/utact" target="_blank" rel="noopener noreferrer"><svg class="link-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-linkedin"></use></svg><span>LinkedIn</span></a>
+            <a href="https://funczun.tistory.com/" target="_blank" rel="noopener noreferrer"><svg class="link-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-tistory"></use></svg><span>기술 블로그</span></a>
+            <a href="https://github.com/utact" target="_blank" rel="noopener noreferrer"><svg class="link-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-github"></use></svg><span>GitHub</span></a>
+            <a href="mailto:dev.utact@gmail.com"><svg class="link-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-gmail"></use></svg><span>이메일</span></a>
+          </div>
+        </div>
+      </section>
 
-          <section class="career-story notice-study" id="notice-research"><h5><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M4 3v17h17M8 16v-4m5 4V6m5 10V9"/></svg>공지 유형별 분석과 자동화 범위</h5>
-            <figure class="notice-baseline" id="notice-analysis">
-              <figcaption>
-                <div><strong>공지와 댓글의 작성 목적</strong><span>단일 공지 채널 기준</span></div>
-                <div class="notice-total"><strong>499건</strong><span>원글 459건 · 댓글 40건</span></div>
-              </figcaption>
-              <dl class="notice-types">
-                <div class="new-notice"><dt>신규 안내</dt>
-                  <dd class="notice-value"><b>49.1%</b><span class="notice-count">245건</span><i style="--share:49.1%" aria-hidden="true"></i></dd>
-                </div>
-                <div class="repeat"><dt>회차별 안내</dt>
-                  <dd class="notice-value"><b>33.3%</b><span class="notice-count">166건</span><i style="--share:33.3%" aria-hidden="true"></i></dd>
-                  <dd class="notice-use"><small>확장 구상</small><strong>회차별 작성 템플릿</strong>
-                    <p>매달 서명을 요청하는 안내는 회차와 기한이 달라 지난 공지를 그대로 쓸 수 없었습니다. 회차와 기한만 바꿔 초안을 만드는 방식을 구상했습니다.</p></dd>
-                </div>
-                <div class="remind"><dt>동일 사안 재안내</dt>
-                  <dd class="notice-value"><b>12.2%</b><span class="notice-count">61건</span><i style="--share:12.2%" aria-hidden="true"></i></dd>
-                  <dd class="notice-use"><small>구현 완료</small><strong>마감 전까지 자동 재안내</strong>
-                    <p>운영자가 원문과 종료일을 등록하면 종료일까지 매일 정기 게시에 포함됩니다. 교육생은 한 게시물에서 원문과 첨부파일을 확인할 수 있습니다.</p></dd>
-                </div>
-                <div class="follow-up"><dt>결과·변경 안내</dt>
-                  <dd class="notice-value"><b>5.4%</b><span class="notice-count">27건</span><i style="--share:5.4%" aria-hidden="true"></i></dd>
-                </div>
-              </dl>
-              <p class="notice-footnote">정기 게시 도입 전 원글과 댓글을 각각 한 건으로 집계했습니다.</p>
-            </figure>
-          </section><details class="career-fold" id="notice-import"><summary><h5><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M12 3v11m-4-4 4 4 4-4M4 13v6a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6"/></svg>기존 공지 이관</h5><span>최초 도입과 재가동에 같은 이관 절차를 쓰는 이유</span></summary>
-            <section class="career-story">
-            <div class="story-columns"><div class="story-copy">
-              <p>처음 도입할 때와 점검 후 다시 가동할 때 모두 채널에 이미 올라온 글 중 정기 게시에 포함할 공지를 골라야 합니다. 두 경우에 같은 등록 절차를 쓰도록 설계했습니다.</p><p>운영자는 Mattermost API로 불러온 글의 원문과 첨부파일을 확인한 뒤 종료일을 지정해 개별 등록합니다.</p>
-              <p>여러 공지를 옮길 때 운영자가 확인할 글을 줄이려고 기존 공지에서 기한이 적힌 위치를 살폈습니다. 본문에 기한이 있는 글도, 첨부 이미지에만 기한이 있는 글도 있었습니다.</p>
-            <p>이를 바탕으로 <strong>본문은 정규식으로, 이미지는 OCR로 날짜를 추출해 이관 후보를 좁히는 방안</strong>을 구상했습니다. 한 포스터에 모집 마감일과 수업 일정이 함께 적힌 사례도 있어, 운영자가 종료일을 확인한 공지만 일괄 등록하는 방식입니다.</p></div><div class="story-evidence"><h6>기존 글 등록 방식</h6>
-              <dl class="decision-list"><div><dt>현재 구현</dt><dd><ol class="import-steps">
-                <li>Mattermost API로 기존 게시물 조회</li>
-                <li>운영자가 원문과 첨부 확인</li>
-                <li>표시 종료일을 지정해 개별 등록</li>
-              </ol></dd></div>
-              <div><dt>확장 구상</dt><dd><ol class="import-steps">
-                <li>본문은 정규식으로, 이미지는 OCR로 날짜 후보 추출</li>
-                <li>날짜로 후보를 좁히고 운영자가 원문과 대조</li>
-                <li>종료일을 확인한 공지만 승인해 일괄 등록</li>
-              </ol></dd></div></dl>
-            </div></div>
+      <section id="approach" aria-labelledby="approach-title">
+        <h2 id="approach-title" lang="en">How I Work</h2>
+        <div class="practices">
+          <section>
+            <h3>현장에서 배우고 시연으로 요구사항을 구체화합니다</h3>
+            <p>기지국 RF 시험 결과표에는 같은 항목이 여러 행에 반복됐습니다. 검증 엔지니어와 계측기를 보며 <a href="#rf-instrument">각 행이 어느 채널이나 구간의 측정값인지</a> 확인했습니다. 시연 때 엔지니어들이 한 제품의 전체 이력을 요청해 <a href="#rf-request">조회 기준을 부서에서 제품으로</a> 변경했습니다.</p>
           </section>
-          </details>
-          <details class="career-fold" id="plugin-team"><summary><h5><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m7 9 3 3-3 3m6 0h4"/></svg>AI 에이전트를 활용한 Go 개발</h5><span>중복 등록 시나리오와 Go AST를 활용한 PR 자동 검사</span></summary>
-            <section class="career-story">
-            <div class="story-columns"><div class="story-copy">
-              <p><strong>12개 요구사항</strong>을 구현과 코드 리뷰에 쓸 <strong>22개 검증 시나리오</strong>로 나눴습니다. 각 시나리오에는 사전 조건과 사용자 행동, 기대 결과를 명시했습니다.</p>
-              <p>게시 종료일만 지정하는 방식과 시각까지 지정하는 방식의 장단점을 담당자와 논의하고, 합의한 동작을 시나리오에 반영했습니다. 운영 환경과 같은 버전의 Mattermost로 개발 서버를 구성했습니다.</p>
-            </div><div class="story-evidence"><h6>검증 시나리오 예시 · 중복 등록</h6>
-              <dl class="spec-example">
-                <div><dt lang="en">Given</dt><dd>한 게시물이 이미 유효한 공지로 등록된 상태</dd></div>
-                <div><dt lang="en">When</dt><dd>운영자가 같은 게시물을 다시 등록</dd></div>
-                <div><dt lang="en">Then</dt><dd>중복 등록 요청 거부</dd></div>
-              </dl>
-            </div></div>
-            <ul class="engineering-decisions"><li id="agent-check"><b>문서와 코드의 불일치 검출</b>코드가 바뀐 뒤 에이전트가 참고하는 문서에 예전 값이 남았습니다. Markdown 주석에 소스 경로와 상수명을 기록하고, Go 구문 트리(AST)에서 읽은 정수 값과 대조했습니다. 값이 다르거나 파일이 사라지면 PR 검사가 실패합니다.</li>
-              <li><b>결정 근거 공유</b>팀원과 AI 에이전트가 이전 결정의 이유를 찾을 수 있도록 기여 가이드와 에이전트 지침에 기록 규칙을 정했습니다. GitHub 이슈 템플릿에는 선택지와 장단점을, PR 템플릿에는 관련 요구사항과 검증 결과를 남기도록 했습니다.</li>
-              <li><b>PR 자동 검사</b>코드는 <code>golangci-lint</code>로 검사하고, 명세는 Given–When–Then 형식을 확인하도록 GitHub Actions를 구성했습니다. PR 제목에도 커밋 규칙(Conventional Commits)을 적용했습니다.</li>
+          <section>
+            <h3>개발한 서비스를 운영하고 장애에 대응합니다</h3>
+            <p>하루 평균 93명이 이용한 알고리즘 스터디 서비스 대시허브를 개발해 넉 달간 운영했습니다. 배포 후 사라진 테이블 37개를 MySQL 로그로 <a href="#dash-recovery">삭제 직전 상태까지 복구</a>했습니다.</p>
+          </section>
+          <section>
+            <h3>AI에 맡길 일과 검증 기준을 정합니다</h3>
+            <p>기지국 시험 결과표 이미지를 축소하자 <a href="#rf-vision">AI가 측정값을 잘못 읽었습니다</a>. 숫자 한 자리로 합격 여부가 달라질 수 있어 이미지 인식을 제외하고 엑셀 셀에서 값을 직접 읽었습니다.</p>
+            <p>멀티캠퍼스 AI 실습코치로 일하며 공지 플러그인의 요구사항 12개를 <a href="#plugin-team">검증 시나리오 22개</a>로 정리했습니다. AI에 구현을 맡긴 뒤 같은 기준으로 코드를 검토했습니다.</p>
+          </section>
+          <section>
+            <h3>AI 에이전트의 참고 문서를 검증하고 권한을 제한합니다</h3>
+            <p>Mattermost 공지 플러그인의 채널당 공지 한도는 에이전트가 참고하는 운영 문서에도 적혀 있습니다. <a href="#agent-check">코드와 문서의 값이 다르면</a> CI 검사가 실패하도록 했습니다.</p>
+            <p>실업급여 상담 AI를 개발하며 자동 검사와 사람의 검토를 구분했습니다. 에이전트가 법령 문서에 ‘검토 완료’를 표시하려 하면 <a href="#consult-review-hook">Claude Code 훅이 편집을 차단합니다</a>.</p>
+          </section>
+        </div>
+      </section>
+    </div>
 
-            </ul>
-          </section>
-          </details></section>
-        <section class="career-feature project-coaching" id="project-coaching" aria-labelledby="coaching-title">
-          <header>
-            <h4 id="coaching-title"><span id="project-reviews">프로젝트 코칭</span></h4>
-            <p class="feature-scope">교육생 약 100명 대상 · 5개월간 누적 30개 프로젝트 코칭</p>
+    <section tabindex="-1" id="experience" class="paper content" aria-labelledby="work-title">
+      <div class="wrap">
+        <h2 id="work-title" class="project-heading" lang="en">Team Projects</h2>
+
+        <article class="project-case" id="rf" aria-labelledby="rf-title">
+          <p class="project-kicker">삼성전자 네트워크사업부 연계 · 교육생 6인 팀</p>
+          <div class="project-columns">
+            <div class="project-text-column">
+              <header class="project-intro">
+                <h3 id="rf-title">기지국 RF 시험 데이터 통합</h3>
+                <p class="project-lead">디지털 트윈 구축에 필요한 기지국 시험 기록이 세 부서의 엑셀 파일과 사내 시스템에 흩어져 있었습니다.</p>
+                <p class="project-lead">엔지니어의 입력 부담을 줄이기 위해 기존 엑셀 양식에 맞춰 파서를 개발하고 사내 시스템의 기록은 API로 수집했습니다. 이미지 인식 모델이 숫자를 잘못 읽어 시험 조건과 측정값을 셀에서 읽을 수 있는 양식만 지원했습니다.</p>
+                <p class="project-lead">기록을 제공한 엔지니어도 데이터를 바로 활용할 수 있도록 부서별 비교 화면을 제안했습니다. 시연 후 한 제품의 전체 이력을 보고 싶다는 요청에 따라 세 부서의 기록을 제품 ID로 연결했습니다.</p>
+                <dl class="project-facts">
+                  <div><dt>기간</dt><dd>2026.02 — 2026.05</dd></div>
+                  <div><dt>참여</dt><dd>3개월 현장 상주</dd></div>
+                  <div><dt>역할</dt><dd>팀장 · 백엔드 · AI</dd></div>
+                  <div><dt>수상</dt><dd><a href="#rf-award">삼성전자 연계 프로젝트 우수상 · 3위</a></dd></div>
+                </dl>
+              </header>
+              <details class="project-tech" open>
+                <summary>사용 기술<span>Spring Boot · FastAPI · PostgreSQL</span></summary>
+                <div>
+                  <div class="project-stack-list">
+                    <div class="tech-group">
+                      <p class="project-stack-label" id="rf-stack-existing">사내 웹</p>
+                      <ul aria-labelledby="rf-stack-existing">
+                        <li>
+                          <button type="button" class="tech-chip" aria-expanded="false" aria-controls="rf-tech-0"><img loading="lazy" src="assets/stack/java.svg" width="16" height="16" alt="">Java 8</button>
+                          <span class="tech-note" id="rf-tech-0" hidden><strong>Java 8</strong>사내 웹의 Java 8 실행 환경에 맞췄습니다.</span>
+                        </li>
+                        <li>
+                          <button type="button" class="tech-chip" aria-expanded="false" aria-controls="rf-tech-1"><img loading="lazy" src="assets/stack/spring-boot.svg" width="16" height="16" alt="">Spring Boot</button>
+                          <span class="tech-note" id="rf-tech-1" hidden><strong>Spring Boot</strong>중복 등록을 피하기 위해 사내 서비스에서 발급한 파일 ID를 재사용했습니다. 측정값에서 시험 조건을 거쳐 원본 파일까지 추적할 수 있습니다.</span>
+                        </li>
+                        <li>
+                          <button type="button" class="tech-chip" aria-expanded="false" aria-controls="rf-tech-4"><img loading="lazy" src="assets/stack/postgresql.svg" width="16" height="16" alt="">PostgreSQL</button>
+                          <span class="tech-note" id="rf-tech-4" hidden><strong>PostgreSQL</strong>사내 웹에서 쓰던 DB에 시험 조건과 측정 결과를 저장했습니다.</span>
+                        </li>
+                      </ul>
+                    </div>
+                    <div class="tech-group">
+                      <p class="project-stack-label" id="rf-stack-added">RF 시험 데이터 처리</p>
+                      <ul aria-labelledby="rf-stack-added">
+                        <li>
+                          <button type="button" class="tech-chip" aria-expanded="false" aria-controls="rf-tech-3"><img loading="lazy" src="assets/stack/fastapi.svg" width="16" height="16" alt="">FastAPI</button>
+                          <span class="tech-note" id="rf-tech-3" hidden><strong>FastAPI</strong>엑셀 파서와 임베딩 모델을 Python에서 실행하고 Spring에서 호출할 수 있도록 API로 제공했습니다.</span>
+                        </li>
+                        <li>
+                          <button type="button" class="tech-chip" aria-expanded="false" aria-controls="rf-tech-6"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/pandas-dark.svg"><img loading="lazy" src="assets/stack/pandas-light.svg" width="16" height="16" alt=""></picture>pandas · calamine</button>
+                          <span class="tech-note" id="rf-tech-6" hidden><strong>pandas · calamine</strong>calamine으로 엑셀을 열고 pandas로 시험 조건과 측정값을 행 단위로 변환했습니다.</span>
+                        </li>
+                        <li>
+                          <button type="button" class="tech-chip" aria-expanded="false" aria-controls="rf-tech-5"><svg class="tech-icon" aria-hidden="true"><use href="#icon-embedding"></use></svg>multilingual-e5</button>
+                          <span class="tech-note" id="rf-tech-5" hidden><strong>multilingual-e5</strong>시험명과 동의어의 유사도를 계산했습니다. 첫 업로드가 지연되지 않도록 서버를 시작할 때 모델과 동의어 임베딩을 미리 불러왔습니다.</span>
+                        </li>
+                        <li>
+                          <button type="button" class="tech-chip" aria-expanded="false" aria-controls="rf-tech-2"><img loading="lazy" src="assets/stack/spring.svg" width="16" height="16" alt="">WebClient</button>
+                          <span class="tech-note" id="rf-tech-2" hidden><strong>WebClient</strong>Spring에서 파서의 NDJSON 응답을 스트림으로 받아 결과가 도착하는 대로 저장했습니다.</span>
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </details>
+            </div>
+            <div class="project-media-column">
+              <div class="project-exhibit">
+                <figure class="rf-plate rf-thread" aria-labelledby="rf-thread-title">
+                  <h4 id="rf-thread-title">제품별 시험 이력 비교</h4>
+                  <ol>
+                    <li><b>수집</b><span>부서별 엑셀 파일과 사내 API</span>
+                    </li>
+                    <li><b>표준화</b><span>3GPP 규격에 맞춰 시험명 통일</span>
+                    </li>
+                    <li><b>통합</b><span>제품 ID로 시험 조건과 측정값 연결</span>
+                    </li>
+                    <li><b>비교</b><span>부서·시점별 차트 조회와 엑셀 내보내기</span>
+                    </li>
+                  </ol>
+                </figure>
+              </div>
+              <div class="project-details">
+                <h4 class="case-group">수집과 표준화</h4>
+                <details class="project-detail">
+                  <summary><span>시연</span><span class="detail-preview">부서별 비교에서 제품별 이력으로</span></summary>
+                  <div class="detail-copy">
+                    <p id="rf-request">첫 화면에서는 부서 간 측정값 차이와 부서별 추이를 따로 보여줬습니다. 엔지니어들은 한 제품이 각 부서에서 언제 어떤 시험을 거쳤는지 한눈에 보길 원했습니다.</p>
+                    <p>사내 Spring Boot 서비스에 엑셀 파서를 연동하고, 엑셀과 API로 수집한 기록을 제품별로 묶었습니다. 제품을 고르면 세 부서의 측정값을 시점별로 비교하고 결과를 엑셀로 내려받을 수 있습니다.</p>
+                  </div>
+                </details>
+                <details class="project-detail">
+                  <summary><span>엑셀 파싱</span><span class="detail-preview">지원하는 엑셀 양식을 제한한 이유</span></summary>
+                  <div class="detail-copy">
+                    <ul class="case-list">
+                      <li id="rf-vision">
+                        <p>한 셀 안에서 공백으로 열을 구분하거나 표 전체를 이미지로 붙인 파일도 있었습니다. 이런 양식까지 지원하려고 비전 언어 모델(VLM)을 시험했습니다.</p>
+                        <p>보안상 사내에서 실행해야 했기 때문에 GPU 메모리(VRAM)에 맞춰 소형 모델을 골랐습니다. 큰 표는 원본 해상도로 처리하기 어려워 이미지를 축소하거나 분할했습니다.</p>
+                        <p>축소하면 모델이 숫자를 잘못 읽었고, 분할하면 열 제목과 측정값이 서로 다른 이미지에 들어갔습니다. 숫자 한 자리로 규격 판정이 달라질 수 있어 시험 조건과 측정값을 셀에서 직접 읽을 수 있는 양식만 지원했습니다.</p>
+                      </li>
+                      <li><b>엑셀 파싱 순서</b>
+                        <ol>
+                          <li>시트에서 장비 정보와 시험 메타데이터 추출</li>
+                          <li>포트 목록의 머리글을 찾아 시험 조건 확인</li>
+                          <li>시험 항목 목록부터 다음 표 직전까지의 측정값을 한 시험으로 분류</li>
+                        </ol>
+                      </li>
+                    </ul>
+                  </div>
+                </details>
+                <details class="project-detail">
+                  <summary><span>측정 순서</span><span class="detail-preview">계측기로 확인한 반복 행의 의미</span></summary>
+                  <div class="detail-copy">
+                    <div id="rf-instrument">
+                      <p>검증 부서에서는 계측기 로그를 바탕으로 항목별 측정값과 합격 여부를 엑셀에 정리했습니다. 이 시험 결과표에는 ACLR과 OBUE가 각각 여러 행에 걸쳐 있어 시험명만으로는 각 행에 어떤 규격 한계값을 적용할지 알 수 없었습니다.</p>
+                      <p>검증 엔지니어와 계측기를 보며 해당 시험의 측정 순서를 확인했습니다.</p>
+                      <dl class="evidence">
+                        <div><dt>ACLR</dt><dd>송신 채널 양쪽에서 각각 첫 번째와 두 번째 인접 채널</dd></div>
+                        <div><dt>OBUE</dt><dd>송신 채널 양쪽에서 각각 세 구간</dd></div>
+                      </dl>
+                      <p>파서는 행 순서에 따라 측정값을 해당 채널이나 구간에 연결합니다. 차트에서는 각 측정값을 해당 위치의 3GPP 한계값과 비교할 수 있습니다.</p>
+                    </div>
+                  </div>
+                </details>
+                <details class="project-detail">
+                  <summary><span>시험명 통일</span><span class="detail-preview">동의어 사전에 없는 시험명 처리</span></summary>
+                  <div class="detail-copy">
+                    <p>검증 엔지니어의 자문을 받아 3GPP TS 38.104를 공통 기준으로 정하고, 시험 항목 15종의 동의어 30개를 모았습니다. 대부분은 사전과 임베딩으로 구분할 수 있어 LLM을 호출한 경우는 드물었습니다.</p>
+                    <dl class="evidence">
+                      <div><dt>동의어 사전</dt><dd>시험명 표기를 정규화한 뒤 사전에서 표준명을 찾습니다.</dd></div>
+                      <div><dt>임베딩</dt><dd>사전에 없는 시험명은 multilingual-e5로 임베딩해 각 동의어와의 코사인 유사도를 구합니다.</dd></div>
+                      <div><dt>LLM</dt><dd>유사도만으로 구분하기 어려울 때는 시험명과 관련 규격 발췌문을 LLM에 전달합니다. 모델이 고른 이름은 표준 목록에 있을 때만 채택합니다.</dd></div>
+                    </dl>
+                    <p>원래 시험명과 표준명을 함께 저장하고, 적재가 끝나면 사용자에게 매핑 결과를 보여줍니다.</p>
+                  </div>
+                </details>
+                <h4 class="case-group">매핑 검증과 처리 시간</h4>
+                <details class="project-detail">
+                  <summary><span>매핑 검증</span><span class="detail-preview">잘못 연결된 시험의 유사도가 더 높았던 사례</span></summary>
+                  <div class="detail-copy">
+                    <section class="rf-issue" aria-labelledby="rf-mismatch">
+                      <h4 id="rf-mismatch">임베딩 유사도는 정답 확률이 아닙니다</h4>
+                      <p>원본과 대조해 보니 서로 다른 송신 전력 시험이 같은 표준명으로 묶여 있었습니다. 유사도 기준을 0.88에서 0.89로 올리면 올바른 매핑만 탈락합니다.</p>
+                      <table class="mapping-comparison" id="cut" aria-label="유사도 기준에 따른 두 시험의 자동 매핑 여부">
+                        <thead>
+                          <tr><th scope="col">유사도 기준</th><th scope="col" id="cut-value">0.88</th><th scope="col">0.89</th><th scope="col">0.90</th></tr>
+                        </thead>
+                        <tbody>
+                          <tr><th scope="row">정상 매핑 <span>0.8809</span></th><td>통과</td><td>제외</td><td>제외</td></tr>
+                          <tr><th scope="row">오매핑 <span>0.8980</span></th><td>통과</td><td>통과</td><td>제외</td></tr>
+                        </tbody>
+                      </table>
+                      <p id="explain">상위 두 후보의 점수 차가 작을 때 자동 매핑을 보류하는 방안도 검토했습니다. 오답이 큰 차이로 앞서면 이 방법으로도 걸러낼 수 없습니다.</p>
+                    </section>
+                  </div>
+                </details>
+                <details class="project-detail">
+                  <summary><span>처리 시간</span><span class="detail-preview">25.7초 → 7.0초, 파일 1개·단계별 1회</span></summary>
+                  <div class="detail-copy">
+                    <section class="rf-issue" aria-labelledby="rf-speed">
+                      <h4 id="rf-speed">측정값을 100건씩 전송한 이유</h4>
+                      <p>한 건씩 보내면 파일 하나에 메시지가 약 3만&nbsp;개 생겼습니다. DB 저장 단위에 맞춰 500건씩 묶자 WebClient 버퍼 한도(256 KB)를 넘었습니다. 그래서 측정값은 100건씩 전송하고 DB에는 500건씩 저장합니다.</p>
+                      <figure class="rf-latency" aria-labelledby="rf-latency-caption">
+                        <figcaption id="rf-latency-caption">서버 처리 시간 <strong>25.7초 → 7.0초</strong> <small>약 73% 단축</small></figcaption>
+                        <table aria-label="변경 단계별 서버 처리 시간">
+                          <thead><tr><th scope="col" class="rf-area">영역</th><th scope="col">누적 적용한 변경</th><th scope="col" class="rf-time">전체 시간</th><th scope="col" class="rf-time">직전 대비</th></tr></thead>
+                          <tbody><tr><td class="rf-area"></td><th scope="row">변경 전</th><td class="rf-time">25.7초</td><td class="rf-time"></td></tr><tr><td class="rf-step-note" colspan="4"><i aria-hidden="true" style="--length:100.00%"></i></td></tr></tbody>
+                          <tbody><tr><td class="rf-area"><span>결과 전송</span></td><th scope="row">1건 → 100건씩</th><td class="rf-time">14.3초</td><td class="rf-time">−11.4초</td></tr><tr><td class="rf-step-note" colspan="4"><small>FastAPI → Spring Boot 전송 시 NDJSON 메시지 약 3만 개 → 약 300개.</small><i aria-hidden="true" style="--length:55.64%"></i></td></tr></tbody>
+                          <tbody><tr><td class="rf-area"><span>DB 저장</span></td><th scope="row">개별 → 500건씩</th><td class="rf-time">12.8초</td><td class="rf-time">−1.5초</td></tr><tr><td class="rf-step-note" colspan="4"><small>JDBC 배치로 INSERT 일괄 전송. DB 커밋 시간은 별도 미측정.</small><i aria-hidden="true" style="--length:49.81%"></i></td></tr></tbody>
+                          <tbody><tr><td class="rf-area"><span>임베딩</span></td><th scope="row">항목별 → 세션별 일괄 처리</th><td class="rf-time">8.8초</td><td class="rf-time">−4.0초</td></tr><tr><td class="rf-step-note" colspan="4"><small>세션별 고유 항목명 일괄 인코딩. 사전과의 유사도는 행렬 곱 한 번으로 계산.</small><i aria-hidden="true" style="--length:34.24%"></i></td></tr></tbody>
+                          <tbody><tr><td class="rf-area"><span>엑셀 읽기</span></td><th scope="row">openpyxl → calamine</th><td class="rf-time">7.0초</td><td class="rf-time">−1.8초</td></tr><tr><td class="rf-step-note" colspan="4"><small>pandas 읽기 엔진 교체로 통합문서 열기 0.87초 → 0.12초.</small><i aria-hidden="true" style="--length:27.24%"></i></td></tr></tbody>
+                        </table>
+                        <p>PoC · 엑셀 파일 1개(327.5 KiB) · 측정 결과 30,368건 · 동일 환경에서 단계별 1회</p>
+                      </figure>
+                    </section>
+                  </div>
+                </details>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-case" id="dash" aria-labelledby="dash-title">
+          <p class="project-kicker">알고리즘 스터디 플랫폼</p>
+          <div class="project-columns">
+            <div class="project-text-column">
+              <header class="project-intro">
+                <h3 id="dash-title">대시허브</h3>
+                <p class="project-lead">정답만 공유하면 팀원이 어디서 막혔는지 알기 어렵습니다. 제출할 때마다 오답까지 모아 리뷰하고, 풀이 이력으로 함께 풀 문제를 추천하는 서비스를 만들었습니다.</p>
+                <p class="project-lead">넉 달간 <strong>하루 평균 93명</strong>, 최대 130명이 이용했습니다. 배포 직후 운영 DB에서 테이블 37개가 사라졌을 때는 MySQL 로그를 재생해 <a href="#dash-recovery">첫 삭제 직전 상태로 복구</a>했습니다.</p>
+                <dl class="project-facts">
+                  <div><dt>개발</dt><dd>2025.11 — 2026.04</dd></div>
+                  <div><dt>운영</dt><dd>2026.01 — 2026.04 · Raspberry Pi 5 홈 서버</dd></div>
+                  <div><dt>참여</dt><dd>개발 2명 · 운영 3명</dd></div>
+                  <div><dt>역할</dt><dd>팀장 · 기획 · 백엔드 · AI</dd></div>
+                  <div><dt>수상</dt><dd><a href="#dash-award">프로젝트 최우수상 · 대전 3반 1위</a></dd></div>
+                </dl>
+                <div class="source-links">
+                  <a href="https://github.com/dashhub-kr/dash-platform" target="_blank" rel="noopener noreferrer" aria-label="웹 서비스 GitHub 저장소" title="웹 서비스 GitHub 저장소"><svg class="link-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-github"></use></svg>웹 서비스</a>
+                  <a href="https://github.com/dashhub-kr/dash-extension" target="_blank" rel="noopener noreferrer" aria-label="Chrome 확장 프로그램 GitHub 저장소" title="Chrome 확장 프로그램 GitHub 저장소"><svg class="link-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-github"></use></svg>Chrome 확장 프로그램</a>
+                </div>
+              </header>
+              <details class="project-tech" open>
+                <summary>사용 기술<span>Spring Boot · Vue · MySQL</span></summary>
+                <div>
+                  <div class="project-stack-list">
+                    <div class="tech-group">
+                      <p class="project-stack-label" id="dash-stack-0">웹 서비스</p>
+                      <ul aria-labelledby="dash-stack-0">
+                        <li>
+                          <button type="button" class="tech-chip" aria-expanded="false" aria-controls="dash-tech-5"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/vue-dark.svg"><img loading="lazy" src="assets/stack/vue-light.svg" width="16" height="16" alt=""></picture>Vue 3</button>
+                          <span class="tech-note" id="dash-tech-5" hidden><strong>Vue 3</strong>미션 진행률과 풀이 기록을 대시보드에 표시했습니다.</span>
+                        </li>
+                        <li>
+                          <button type="button" class="tech-chip" aria-expanded="false" aria-controls="dash-tech-0"><img loading="lazy" src="assets/stack/java.svg" width="16" height="16" alt="">Java 17</button>
+                          <span class="tech-note" id="dash-tech-0" hidden><strong>Java 17</strong>풀이 기록, 미션 진행률, 스터디 보상 로직을 구현했습니다.</span>
+                        </li>
+                        <li>
+                          <button type="button" class="tech-chip" aria-expanded="false" aria-controls="dash-tech-1"><img loading="lazy" src="assets/stack/spring-boot.svg" width="16" height="16" alt="">Spring Boot</button>
+                          <span class="tech-note" id="dash-tech-1" hidden><strong>Spring Boot</strong>GitHub 로그인과 웹훅 수신을 맡고, 풀이 처리는 백그라운드 워커로 분리했습니다.</span>
+                        </li>
+                        <li>
+                          <button type="button" class="tech-chip" aria-expanded="false" aria-controls="dash-tech-2"><img loading="lazy" src="assets/stack/mybatis.svg" width="16" height="16" alt="">MyBatis</button>
+                          <span class="tech-note" id="dash-tech-2" hidden><strong>MyBatis</strong>미션 제출 내역은 일괄 조회하고, 대시보드 히트맵은 SQL로 날짜별 풀이 건수를 집계했습니다.</span>
+                        </li>
+                        <li>
+                          <button type="button" class="tech-chip" aria-expanded="false" aria-controls="dash-tech-3"><img loading="lazy" src="assets/stack/mysql.svg" width="16" height="16" alt="">MySQL</button>
+                          <span class="tech-note" id="dash-tech-3" hidden><strong>MySQL</strong>회원·스터디·풀이 기록을 저장하고 제출과 보상 데이터를 함께 관리했습니다.</span>
+                        </li>
+                        <li>
+                          <button type="button" class="tech-chip" aria-expanded="false" aria-controls="dash-tech-6"><img loading="lazy" src="assets/stack/fastapi.svg" width="16" height="16" alt="">FastAPI</button>
+                          <span class="tech-note" id="dash-tech-6" hidden><strong>FastAPI</strong>코드 리뷰와 복잡도 분석을 Python API로 제공했습니다.</span>
+                        </li>
+                      </ul>
+                    </div>
+                    <div class="tech-group">
+                      <p class="project-stack-label" id="dash-stack-1">Chrome 확장 프로그램</p>
+                      <ul aria-labelledby="dash-stack-1">
+                        <li>
+                          <button type="button" class="tech-chip" aria-expanded="false" aria-controls="dash-tech-7"><img loading="lazy" src="assets/stack/javascript.svg" width="16" height="16" alt="">JavaScript</button>
+                          <span class="tech-note" id="dash-tech-7" hidden><strong>JavaScript</strong>백준과 SWEA의 제출 화면에서 코드와 채점 결과를 수집했습니다.</span>
+                        </li>
+                        <li>
+                          <button type="button" class="tech-chip" aria-expanded="false" aria-controls="dash-tech-4"><img loading="lazy" src="assets/stack/chrome.svg" width="16" height="16" alt="">Manifest V3</button>
+                          <span class="tech-note" id="dash-tech-4" hidden><strong>Manifest V3</strong>콘텐츠 스크립트를 채점 사이트와 대시허브에 연결하고 백그라운드 작업을 서비스 워커로 실행했습니다.</span>
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </details>
+            </div>
+            <div class="project-media-column">
+              <div class="project-exhibit">
+                <figure class="project-gallery gallery-dash" aria-label="대시허브 서비스 화면">
+                  <div class="gallery-stage">
+                    <div class="gallery-slide" data-caption="풀이 타임라인"><img src="assets/projects/dashhub/timeline-preview.webp" data-full-src="assets/projects/dashhub/timeline-full.webp" width="1040" height="528" loading="lazy" decoding="async" alt="같은 문제에서 두 번 실패한 뒤 성공한 제출 기록"></div>
+                    <div class="gallery-slide" data-caption="AI 코드 리뷰" hidden><img src="assets/projects/dashhub/code-review-preview.webp" data-full-src="assets/projects/dashhub/code-review-full.webp" width="1040" height="528" loading="lazy" decoding="async" alt="정렬 기준을 설명하는 코드 툴팁과 시간 복잡도 분석"></div>
+                    <div class="gallery-slide" data-caption="스터디 미션" hidden><img src="assets/projects/dashhub/missions-preview.webp" data-full-src="assets/projects/dashhub/missions-full.webp" width="1040" height="528" loading="lazy" decoding="async" alt="주차별 미션과 팀원별 문제 풀이 진행률"></div>
+                    <div class="gallery-slide" data-caption="스터디 분석" hidden><img src="assets/projects/dashhub/study-analysis-preview.webp" data-full-src="assets/projects/dashhub/study-analysis-full.webp" width="1040" height="528" loading="lazy" decoding="async" alt="팀원의 유형별 역량을 비교한 차트와 스터디의 취약 유형"></div>
+                    <div class="gallery-slide" data-caption="스킬 트리 · 학습 현황" hidden><img src="assets/projects/dashhub/skill-tree-preview.webp" data-full-src="assets/projects/dashhub/skill-tree-full.webp" width="1040" height="528" loading="lazy" decoding="async" alt="알고리즘 유형별 숙련도와 학습 중인 스킬"></div>
+                    <div class="gallery-slide" data-caption="스킬 트리 · 전체 지도" hidden><img src="assets/projects/dashhub/skill-map-preview.webp" data-full-src="assets/projects/dashhub/skill-map-full.webp" width="1040" height="528" loading="lazy" decoding="async" alt="알고리즘 사이의 선수 관계를 연결한 전체 지도"></div>
+                    <div class="gallery-slide" data-caption="스킬 트리 · 선수 관계" hidden><img src="assets/projects/dashhub/skill-detail-preview.webp" data-full-src="assets/projects/dashhub/skill-detail-full.webp" width="1040" height="528" loading="lazy" decoding="async" alt="다이나믹 프로그래밍을 중심으로 강조한 선수 및 후속 알고리즘"></div>
+                    <div class="gallery-slide" data-caption="개인 학습 로드맵" hidden><img src="assets/projects/dashhub/roadmap-preview.webp" data-full-src="assets/projects/dashhub/roadmap-full.webp" width="1040" height="528" loading="lazy" decoding="async" alt="개인의 약점 유형에 따라 추천한 단계별 목표와 복습 문제"></div>
+                    <button type="button" class="gallery-expand" aria-haspopup="dialog" aria-controls="dash-image-viewer" aria-label="현재 화면 확대" title="화면 확대" hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg></button>
+                  </div>
+                  <figcaption class="gallery-caption"><span class="gallery-index">01 / 08</span><strong>풀이 타임라인</strong>
+                    <div class="gallery-tools" hidden><button type="button" data-move="-1" aria-label="이전 화면">‹</button><button type="button" data-toggle aria-label="자동 전환 일시정지"><svg class="gallery-pause-icon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><rect x="3" y="2" width="3.5" height="12" rx=".7"/><rect x="9.5" y="2" width="3.5" height="12" rx=".7"/></svg><svg class="gallery-play-icon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M4 2.4v11.2L13 8z"/></svg></button><button type="button" data-move="1" aria-label="다음 화면">›</button>
+                  </div></figcaption>
+                </figure>
+                <dialog id="dash-image-viewer" class="gallery-dialog" aria-labelledby="dash-view-title"><button type="button" data-dismiss="" aria-label="닫기" title="닫기" autofocus=""><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h5V4m6 0v5h5M4 15h5v5m6 0v-5h5"/></svg></button>
+                  <div class="dash-view-frame" tabindex="0" role="group" aria-label="대시허브 화면"><img class="gallery-view-image" alt=""></div>
+                  <div class="gallery-view-bar"><span class="gallery-view-count"></span><strong id="dash-view-title"></strong>
+                    <button type="button" class="gallery-zoom" aria-pressed="false">확대</button>
+                    <button type="button" data-step="-1" aria-label="이전 화면"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m14 6-6 6 6 6"/></svg></button><button type="button" data-step="1" aria-label="다음 화면"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m10 6 6 6-6 6"/></svg></button>
+                  </div>
+                </dialog>
+              </div>
+              <div class="project-details">
+                <h4 class="case-group">운영 중 문제 해결</h4>
+                <details class="project-detail">
+                  <summary><span>DB 복구</span><span class="detail-preview">삭제 직전까지 로그를 재생한 과정</span></summary>
+                  <div class="detail-copy">
+                    <ul class="case-list">
+                      <li id="dash-recovery">
+                        <dl class="evidence">
+                          <div><dt>추적</dt><dd>Docker 볼륨과 마운트 경로가 그대로여서 MySQL 바이너리 로그를 확인했습니다. 로그에서 테이블 37개를 지운 <code>DROP TABLE</code> 명령을 찾았습니다. 누가 어떤 경로로 실행했는지는 확인하지 못했습니다.</dd></div>
+                          <div><dt>복구</dt><dd>재삭제를 막기 위해 백엔드를 중단하고 첫 삭제 명령 직전까지 로그를 재생해 테이블과 데이터를 복구했습니다.</dd></div>
+                          <div><dt>예방</dt><dd>운영 환경에서 Flyway의 <code>clean</code>을 비활성화하고 백엔드를 다시 가동했습니다.</dd></div>
+                        </dl>
+                        <a class="dash-recovery-link" href="https://funczun.tistory.com/144" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="link-icon" viewBox="0 0 24 24"><use href="#icon-tistory"></use></svg><span>티스토리에서 복구 기록 읽기</span><span aria-hidden="true">↗</span></a></li>
+                    </ul>
+                  </div>
+                </details>
+                <details class="project-detail">
+                  <summary><span>N+1 해결</span><span class="detail-preview">미션 조회 쿼리 100회 초과 → 약 3회</span></summary>
+                  <div class="detail-copy">
+                    <p>목록에서 미션마다 팀원별 제출 상태를 반복 조회했습니다. 미션 10개와 팀원 6명으로 조회하면 SQL이 100회 넘게 실행됐습니다.</p>
+                    <p>MyBatis에서 미션 ID를 <code>IN</code> 조건으로 넘겨 제출 내역을 한 번에 읽고 Java에서 미션과 팀원별로 묶어 진행률을 계산했습니다. 같은 조건에서 쿼리가 약 3회로 줄었습니다.</p>
+                  </div>
+                </details>
+                <details class="project-detail">
+                  <summary><span>연동 오류</span><span class="detail-preview">‘채점 중’을 부분 점수로 읽은 오류 등 4건</span></summary>
+                  <div class="detail-copy">
+                    <dl class="evidence">
+                      <div id="dash-setup"><dt>연결 미확인</dt><dd>‘설치 완료’를 누르기만 해도 다음 단계로 넘어갔습니다. 확장 프로그램이 보낸 사용자명과 저장소 정보로 연결 상태를 확인합니다. 기존 사용자도 연결을 다시 확인할 수 있습니다. <a class="implementation-link" href="https://github.com/dashhub-kr/dash-platform/commit/9b7519d17b1641b60931af42aaaaef0dd3c7b797" target="_blank" rel="noopener noreferrer">설정 검사 구현 ↗</a></dd></div>
+                      <div><dt>채점 상태 오인</dt><dd>백준에서 ‘채점 중’의 ‘점’을 부분 점수로 오인했습니다. 숫자 뒤의 ‘점’만 점수로 인식하고, 제한 시간 안에 결과가 확정되지 않으면 업로드를 중단합니다.</dd></div>
+                      <div id="dash-regression"><dt>실행 기록 누락</dt><dd>SWEA 커밋 메시지를 첫 쉼표에서 나누다 보니 제목에 쉼표가 있으면 실행 시간과 메모리 사용량을 읽지 못했습니다. 시간과 메모리를 나타내는 문구를 기준으로 파싱하고 쉼표가 두 개 있는 실제 문제 제목으로 회귀 테스트를 작성했습니다.</dd></div>
+                      <div><dt>풀이 날짜 오류</dt><dd>화면은 현지 시각, 필터는 UTC를 써서 한국 시간 오전 9시 전의 풀이가 전날로 잡혔습니다. 선택일과 풀이 날짜를 모두 현지 시간으로 비교합니다.</dd></div>
+                    </dl>
+                  </div>
+                </details>
+                <h4 class="case-group">서비스 설계</h4>
+                <details class="project-detail">
+                  <summary><span>문제 추천</span><span class="detail-preview">같은 등급이라도 다른 취약 유형</span></summary>
+                  <div class="detail-copy">
+                    <p>같은 티어에서도 어떤 팀원은 그래프에, 다른 팀원은 동적 계획법에 강했습니다. solved.ac 풀이 이력을 유형별로 분석해 함께 연습할 주제를 고르고, 각자의 수준과 이미 푼 문제를 고려해 후보를 좁힙니다.</p>
+                    <p>GitHub 로그인만으로는 solved.ac 계정의 소유자를 알 수 없습니다. 사용자가 solved.ac 프로필에 GitHub ID가 담긴 문구를 넣으면 서버에서 확인한 뒤 풀이 통계를 연결합니다.</p>
+                  </div>
+                </details>
+                <details class="project-detail">
+                  <summary><span>코드 리뷰</span><span class="detail-preview">오답 수집부터 AI 반례 요청까지</span></summary>
+                  <div class="detail-copy">
+                    <p id="dash-repeat">제출 순간의 코드와 채점 결과를 연결하려고 브라우저 확장 프로그램을 만들었습니다.</p>
+                    <ol>
+                      <li>백준과 SWEA의 제출 코드와 채점 결과를 GitHub에 올립니다.</li>
+                      <li>Spring Boot가 푸시 웹훅을 받으면 이미 처리한 전송 ID를 걸러냅니다.</li>
+                      <li>백그라운드 워커가 풀이 이력과 미션 진행률을 갱신합니다.</li>
+                    </ol>
+                    <p>리뷰 화면에서는 코드 한 줄을 가리키면 변수와 함수에 대한 설명이 나옵니다. 틀린 이유를 찾기 어려울 때는 AI 튜터에게 반례를 요청할 수 있습니다.</p>
+                  </div>
+                </details>
+                <details class="project-detail">
+                  <summary><span>AI 비용</span><span class="detail-preview">팀원끼리 질문 기회를 나누는 이유</span></summary>
+                  <div class="detail-copy">
+                    <p>같은 제출물은 코드 분석 결과를 재사용할 수 있지만, AI 튜터와의 대화는 매번 달라 질문 횟수에 제한을 뒀습니다.</p>
+                    <p id="dash-acorns">정답을 낸 사람에게만 질문 기회를 주면 정작 막힌 사람이 도움을 받기 어렵습니다. 정답을 제출하면 스터디 공용 창고에 도토리가 쌓이고, 질문할 때마다 3개씩 차감됩니다. 잔액이 부족하면 모델을 호출하지 않습니다.</p>
+                  </div>
+                </details>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="career" class="dark" aria-labelledby="career-title">
+      <div class="wrap career-layout" id="coach">
+        <h2 id="career-title" class="career-heading" lang="en">Experience</h2>
+
+        <article class="career-entry">
+          <header class="coach-heading">
+            <div class="coach-employer"><img loading="lazy" src="assets/organizations/multicampus-wordmark.webp" alt="멀티캠퍼스" width="151" height="24">
+              <h3>AI 실습코치</h3>
+            </div>
+            <div class="coach-tenure">
+              <p>삼성 청년 SW·AI 아카데미</p><span><time datetime="2026-06">2026.06</time> — <time datetime="2026-12-01" title="2026년 12월 1일">2026.12</time></span>
+            </div>
           </header>
-          <ul class="coaching-studies" aria-label="프로젝트 코칭 사례">
-            <li>
-              <h5>클라이언트와 서버의 책임 분리</h5>
-              <p class="study-context">온라인 게임 서비스 <span>—</span> 전투 보상 로직</p>
-              <p>시연 중 전투 연출을 건너뛰자 30초가 지나기 전에 다음 보상을 받을 수 있었습니다. 팀이 해당 요청을 차단한 뒤에도 퍼센트 인코딩을 거친 요청은 통과하는 모습을 보여줬습니다.</p>
-              <p>연출 재생은 클라이언트에 맡기되, <strong>보상을 지급할 때마다 서버에서 직전 지급 후 30초가 지났는지 확인하도록</strong> 안내했습니다.</p>
-            </li>
-            <li id="billing">
-              <h5>사용자 행동에 따른 과금 시점 설계</h5>
-              <p class="study-context">디지털 다이어리 꾸미기 서비스 <span>—</span> 공동 이용과 구독 전환</p>
-              <p>사진 저장과 공동 편집 비용을 충당하려고 첫 이용부터 구독료를 받으면, 사용자는 다이어리를 한 번 꾸며 보기도 전에 결제해야 했습니다.</p>
-              <p>혼자 꾸민 다이어리는 기기에 무료로 저장하고, <strong>사용자가 다시 찾아오는지, 친구를 초대하면 더 오래 쓰는지</strong> 살펴보자고 제안했습니다. 더 많은 친구를 초대하거나 다른 꾸미기 아이템을 쓰고 싶을 때 구독을 제안하는 흐름입니다.</p>
-            </li>
-            <li id="pickers-coaching">
-              <h5>시장 반응을 활용한 수익 모델 탐색</h5>
-              <p class="study-context">촬영 구도 추천·포즈 공유 서비스 <span>—</span> 유료 기능 기획</p>
-              <p>추천 포즈는 미리 보기만 해도 따라 찍을 수 있고, 결제를 앞세우면 커뮤니티에 사진을 올릴 사람이 줄어들 수 있었습니다.</p>
-              <p><a href="https://www.instagram.com/reel/Dd8_gs8h8nC/" target="_blank" rel="noopener noreferrer">사진의 시점을 바꾸는 프롬프트를 소개한 릴스</a>가 21.8만 회 공유된 사례를 들어, <strong>인기 효과를 자기 사진에 바로 적용하는 필터</strong>를 제안했습니다.</p>
-              <p>이후 팀은 유행하는 프롬프트를 모아 필터 앱을 추가로 개발했습니다. 사진을 드론 시점으로 바꾸거나 배경의 계절을 바꾸는 효과를 담았습니다.</p>
-            </li>
-            <li id="team-skill">
-              <h5>게임 에셋 제작 절차 공유</h5>
-              <p class="study-context">게임 서비스 <span>—</span> 팀 공용 AI 스킬 설계</p>
-              <p>게임 의상 에셋을 만들려면 부위별로 적합한 참고 이미지를 고르고 생성 결과를 조합해야 했습니다.</p>
-              <p>팀원 누구나 필요한 에셋을 직접 만들 수 있도록 <strong>제작 절차를 팀 공용 AI 스킬로 옮기자</strong>고 제안했습니다. 제작 순서와 참고 이미지를 함께 담고, 팀원들이 쓰던 에이전트에 제작 도구를 연결하는 방식입니다.</p>
-            </li>
-          </ul>
-        </section>
-        <section class="career-feature technical-session" aria-labelledby="nl2sql-session">
-            <header class="session-heading"><div><h4 id="nl2sql-session">데이터 조회 챗봇의 응답 설계</h4><p class="feature-scope">교육생 50명 대상 기술 세션</p></div>
+          <section class="career-feature career-plugin" aria-labelledby="plugin-title">
+            <div class="plugin-overview">
+              <div>
+                <h4 id="plugin-title">Mattermost <span>정기 공지 플러그인</span></h4>
+                <p class="feature-scope">개발·기능 테스트&nbsp; <time datetime="2026-10-08">2026.10.08</time> — <time datetime="2026-11-26">2026.11.26</time></p>
+                <p>운영자는 마감이 다가올 때마다 같은 공지를 올렸습니다. 원글과 댓글 499건을 분류해 같은 사안을 다시 알린 61건을 자동화 대상으로 골랐습니다. 원문과 종료일을 등록하면 기한이 남은 공지를 매일 한 게시물로 모아 줍니다.</p>
+                <p>Go를 처음 쓰는 팀을 이끌어 개발 시작 <strong>7주 만에</strong> 운영 담당자와 기능 테스트를 마쳤습니다.</p>
+              </div>
+              <figure class="plugin-demo">
+                <video controls muted loop playsinline preload="none" width="1440" height="960" poster="assets/projects/mattermost/demo-poster.webp" src="assets/projects/mattermost/demo.mp4" aria-label="Mattermost 공지 등록과 정기 브리핑 시연"></video>
+              </figure>
+            </div>
+            <details class="career-fold" id="notice-research">
+              <summary>
+                <h5>공지 유형별 분석</h5><span>회차별 안내 166건을 자동 게시에서 제외한 이유</span></summary>
+              <figure class="career-story notice-baseline" id="notice-analysis">
+                <figcaption>
+                  <div><strong>전국 공지 채널의 게시물 유형</strong><span>한 기수 교육생 약 1,000명 · 공지 작성자 약 50명</span>
+                  </div>
+                  <div class="notice-total"><strong>499건</strong><span>원글 459건 · 댓글 40건</span>
+                  </div>
+                </figcaption>
+                <dl class="notice-types">
+                  <div class="new-notice"><dt>신규 안내</dt>
+                    <dd class="notice-value"><b>49.1%</b><span class="notice-count">245건</span><i style="--share:49.1%" aria-hidden="true"></i></dd>
+                  </div>
+                  <div class="repeat"><dt>회차별 안내</dt>
+                    <dd class="notice-value"><b>33.3%</b><span class="notice-count">166건</span><i style="--share:33.3%" aria-hidden="true"></i></dd>
+                    <dd class="notice-use"><small>확장 구상</small><strong>회차별 작성 템플릿</strong>
+                      <p>매달 서명을 요청하는 안내는 회차와 기한이 달라 지난 공지를 그대로 쓸 수 없었습니다. 회차와 기한만 바꿔 초안을 만드는 방식을 구상했습니다.</p></dd>
+                  </div>
+                  <div class="remind"><dt>동일 사안 재안내</dt>
+                    <dd class="notice-value"><b>12.2%</b><span class="notice-count">61건</span><i style="--share:12.2%" aria-hidden="true"></i></dd>
+                    <dd class="notice-use"><small>구현 완료</small><strong>마감 전까지 자동 재안내</strong>
+                      <p>운영자가 원문과 종료일을 등록하면 종료일까지 매일 정기 게시에 포함됩니다. 교육생은 한 게시물에서 원문과 첨부파일을 확인할 수 있습니다.</p></dd>
+                  </div>
+                  <div class="follow-up"><dt>결과·변경 안내</dt>
+                    <dd class="notice-value"><b>5.4%</b><span class="notice-count">27건</span><i style="--share:5.4%" aria-hidden="true"></i></dd>
+                  </div>
+                </dl>
+                <p class="notice-footnote">원글과 댓글을 각각 한 건으로 집계했습니다. 캠퍼스·트랙·반별 채널은 제외했습니다.</p>
+              </figure>
+            </details>
+            <details class="career-fold" id="notice-import">
+              <summary>
+                <h5>기존 공지 등록</h5><span>점검 중 올라온 공지를 재가동 후 등록하는 방법</span></summary>
+              <section class="career-story">
+                <div class="story-columns">
+                  <div class="story-copy">
+                    <p>설치할 때 한 번만 공지를 가져오면 점검 중에 올라온 글을 놓칩니다. 플러그인을 재가동한 뒤에도 운영자가 원문과 첨부파일을 확인하고 필요한 글을 가져올 수 있습니다.</p>
+                    <p>첨부 이미지에만 기한이 있거나 포스터 한 장에 모집 마감일과 수업 일정이 함께 적힌 사례도 있었습니다. 날짜를 추출하더라도 공지를 언제까지 보여 줄지는 운영자가 결정하도록 설계했습니다.</p>
+                  </div>
+                  <div class="story-evidence">
+                    <h6>기존 글 등록 방식</h6>
+                    <dl class="decision-list">
+                      <div><dt>현재 구현</dt><dd>
+                          <ol class="import-steps">
+                            <li>Mattermost API로 기존 게시물 조회</li>
+                            <li>운영자가 원문과 첨부 확인</li>
+                            <li>표시 종료일을 지정해 개별 등록</li>
+                        </ol></dd>
+                      </div>
+                      <div><dt>확장 구상</dt><dd>
+                          <ol class="import-steps">
+                            <li>본문은 정규식으로, 이미지는 OCR로 날짜 후보 추출</li>
+                            <li>날짜로 후보를 좁히고 운영자가 원문과 대조</li>
+                            <li>종료일을 확인한 공지만 승인해 일괄 등록</li>
+                        </ol></dd>
+                      </div>
+                    </dl>
+                  </div>
+                </div>
+              </section>
+            </details>
+            <details class="career-fold" id="plugin-team">
+              <summary>
+                <h5>AI가 작성한 코드 검증</h5><span>요구사항 12개를 검증 시나리오 22개로 나눈 과정</span></summary>
+              <section class="career-story">
+                <div class="story-columns">
+                  <div class="story-copy">
+                    <p>요구사항 12개를 검증 시나리오 22개로 나눠 <strong>사전 조건, 사용자 행동, 기대 결과</strong>를 적었습니다. AI 에이전트에 구현을 맡긴 뒤 같은 시나리오로 코드를 검토했습니다.</p>
+                    <p>운영 담당자와 논의해 게시 종료일은 날짜 단위로 지정하기로 했습니다. 이 기준을 시나리오에 반영하고 운영 환경과 같은 버전의 Mattermost로 개발 서버를 구성했습니다.</p>
+                  </div>
+                  <div class="story-evidence">
+                    <h6>검증 시나리오 예시 · 중복 등록</h6>
+                    <dl class="spec-example">
+                      <div><dt lang="en">Given</dt><dd>한 게시물이 이미 유효한 공지로 등록된 상태</dd>
+                      </div>
+                      <div><dt lang="en">When</dt><dd>운영자가 같은 게시물을 다시 등록</dd>
+                      </div>
+                      <div><dt lang="en">Then</dt><dd>중복 등록 요청 거부</dd>
+                      </div>
+                    </dl>
+                  </div>
+                </div>
+              </section>
+            </details>
+            <details class="career-fold" id="agent-check">
+              <summary>
+                <h5>문서 자동 검사</h5><span>채널당 공지 한도와 실행 기록 보존 횟수를 Go 코드와 대조</span></summary>
+              <div class="career-story">
+                <ul class="engineering-decisions">
+                  <li><b>운영 문서와 코드의 불일치 방지</b>코드에서만 한도를 변경하면 에이전트가 문서에 남은 이전 값을 참고할 수 있습니다. 문서에서 검사할 숫자 앞에 Go 파일 경로와 상수명을 Markdown 주석으로 남겼습니다. PR마다 Go 구문 트리(AST)에서 해당 정수 상수의 값을 읽어 문서와 대조합니다. 값이 다르거나 참조한 파일이 없으면 CI 검사가 실패합니다.</li>
+                  <li><b>결정 근거 공유</b>GitHub 이슈에는 선택지와 장단점을, PR에는 관련 요구사항과 검증 결과를 남기도록 템플릿을 정리했습니다.</li>
+                  <li><b>PR 자동 검사</b>GitHub Actions에서 <code>golangci-lint</code>를 실행하고 검증 시나리오가 Given–When–Then 형식을 따르는지 검사했습니다.</li>
+                </ul>
+              </div>
+            </details>
+          </section>
+          <section class="career-feature project-coaching" id="project-coaching" aria-labelledby="coaching-title">
+            <header>
+              <h4 id="coaching-title"><span id="project-reviews">프로젝트 코칭</span></h4>
+              <p class="feature-scope">5개월간 세 차례에 걸쳐 프로젝트 30개의 기획과 설계를 검토했습니다. 다음은 각 팀에 제안한 개선안입니다.</p>
+            </header>
+            <div class="coaching-list">
+              <details class="career-fold">
+                <summary>
+                  <h5>전투 연출을 건너뛰면 보상을 또 받는 문제</h5><span>서버에서 마지막 지급 후 30초가 지났는지 확인</span></summary>
+                <p>팀이 특정 요청을 차단한 뒤에도 인코딩을 바꾸자 같은 문제가 재현됐습니다. 전투 연출은 클라이언트에 맡기고, 서버가 지급 시각을 확인해 30초가 지났을 때만 보상을 주도록 제안했습니다.</p>
+              </details>
+              <details class="career-fold" id="pickers-coaching">
+                <summary>
+                  <h5>미리 보기만으로 따라 할 수 있는 포즈</h5><span>내 사진을 다른 각도에서 찍은 것처럼 바꿔 주는 필터</span></summary>
+                <p>미리 보기를 막으면 사진 공유가 줄고, 허용하면 포즈만으로 결제를 유도하기 어렵다고 봤습니다. <a href="https://www.instagram.com/reel/Dd8_gs8h8nC/" target="_blank" rel="noopener noreferrer">사진의 시점을 바꾸는 프롬프트를 소개한 영상</a>에서 아이디어를 얻어 사진을 다른 각도에서 찍은 것처럼 바꿔 주는 필터를 제안했습니다. 팀은 이후 드론 시점과 계절 변경 효과를 담은 앱을 추가로 개발했습니다.</p>
+              </details>
+              <details class="career-fold" id="billing">
+                <summary>
+                  <h5>공동 다이어리의 구독 시점</h5><span>개인 기록은 무료로 두고 초대 인원에 따라 구독 안내</span></summary>
+                <p>사진 저장과 공동 편집에 비용이 들지만, 첫 이용부터 과금하면 꾸며 보기도 전에 결제해야 합니다. 개인 기록은 기기에 무료로 저장하고 친구를 더 초대할 때 구독을 안내하자고 제안했습니다. 과금에 앞서 사용자가 다시 찾는지, 친구를 초대한 뒤 더 오래 쓰는지 확인하자고 했습니다.</p>
+              </details>
+              <details class="career-fold" id="team-skill">
+                <summary>
+                  <h5>복잡한 게임 의상 제작 과정</h5><span>부위별 참고 이미지와 조합 순서를 팀 공용 AI 스킬로 정리</span></summary>
+                <p>의상 부위마다 참고 이미지를 고르고 결과물을 조합하는 과정이 복잡했습니다. 팀원 누구나 같은 절차로 의상을 만들 수 있도록 기존 에이전트에 제작 도구를 연결하고, 부위별 예시와 조합 순서를 스킬로 공유하자고 제안했습니다.</p>
+              </details>
+            </div>
+          </section>
+          <section class="career-feature technical-session" aria-labelledby="nl2sql-session">
+            <header class="session-heading">
+              <div>
+                <h4 id="nl2sql-session">SQL이 안전해도 답은 틀릴 수 있습니다</h4>
+                <p class="feature-scope">교육생 50명 대상 NL2SQL 기술 세션 · 합성 데이터 시연</p>
+              </div>
               <a class="session-source" href="https://github.com/utact/nl2sql" target="_blank" rel="noopener noreferrer" aria-label="GitHub에서 NL2SQL 예제 코드 보기"><svg class="link-icon" aria-hidden="true"><use href="#icon-github"></use></svg>예제 코드</a>
             </header>
             <div class="session-layout">
-            <div class="session-copy">
-              <section>
-                <h5>SQL이 정상적으로 실행돼도 답은 틀릴 수 있습니다.</h5>
-                <p>L2 담당자가 “불합격이 가장 많았던 검사 항목은?”이라고 물었다고 가정합니다. L2만 집계하든 전체 라인을 집계하든 SQL은 보안 검사를 통과하고 정상적으로 실행될 수 있습니다. ‘외경 6건’이라는 답만으로는 어느 범위를 조회했는지 알기 어렵습니다.</p>
-              </section>
-              <section>
-                <h5>사용자에게 되묻기 전에 맥락을 보완합니다.</h5>
-                <p>모든 조건을 일일이 확인하면 사용자가 매번 같은 정보를 입력해야 합니다. 로그인 세션에서 소속을 가져오거나, 사용자에 맞는 예시를 고르는 동적 퓨샷을 소개했습니다. 세션에 없는 정보는 따로 확인해야 하고, 퓨샷에 쓸 예시는 미리 모아야 합니다.</p>
-              </section>
-              <section>
-                <h5>조회 조건을 결과보다 먼저 보여줍니다.</h5>
-                <p>실제 쿼리의 조회 대상과 조건을 ‘해석 가정’으로 분리했습니다. 사용자는 숫자를 검토하기 전에 자신이 의도한 라인과 집계 기준이 맞는지 확인하고 질문을 고칠 수 있습니다.</p>
+              <div class="session-copy">
+                <p>생산 라인 L2 담당자의 질문에는 라인명이 빠져 있었습니다. 시연에서는 L2만 집계한 쿼리와 전체 라인을 집계한 쿼리 모두 보안 검사를 통과했습니다.</p>
+                <p>‘외경 6건’이라는 답만으로는 어느 쪽인지 알 수 없습니다. 그래서 결과 위에 <strong>어느 라인에서 무엇을 한 건으로 셌는지</strong> 표시합니다.</p>
+                <p>담당 라인은 로그인 세션에서 가져오고, 불합격 건수는 시맨틱 레이어에 정의한 규칙에 따라 집계합니다. 사용자는 표시된 조건을 보고 질문을 고칠 수 있습니다.</p>
+                <p>로그인 정보로 확인할 수 없는 조건은 사용자에게 되묻는 방안을 제안했습니다.</p>
+              </div>
+              <figure class="semantic-flow" aria-labelledby="query-flow-title">
+                <figcaption id="query-flow-title" data-flow-step>2026년 5월, 불합격이 가장 많았던 검사 항목은?</figcaption>
+                <dl class="flow-sources">
+                  <div data-flow-step><dt>로그인 세션</dt><dd>소속 라인 <b>L2</b></dd></div>
+                  <div data-flow-step><dt>지표 카탈로그</dt><dd>규격 이탈 <b>1회 = 불합격 1건</b></dd></div>
+                  <div data-flow-step><dt>컴파일러</dt><dd>지표와 조건으로 SQL 생성</dd></div>
+                </dl>
+                <dl class="flow-answer">
+                  <div data-flow-step><dt>조회 조건</dt><dd>2026년 5월 · L2 · 검사 항목별 불합격 건수</dd></div>
+                  <div data-flow-step><dt>조회 결과</dt><dd>외경 <b>6건</b></dd></div>
+                </dl>
+              </figure>
+            </div>
+          </section>
+        </article>
+      </div>
+    </section>
+
+    <section id="solo" class="paper content" aria-labelledby="solo-title">
+      <div class="wrap">
+        <h2 id="solo-title" class="project-heading" lang="en">Solo Projects</h2>
+
+        <article class="project-case" id="consult" aria-labelledby="consult-title">
+          <p class="project-kicker">Korean Employment Ontology</p>
+          <div class="project-columns">
+            <div class="project-text-column">
+              <header class="project-intro">
+                <h3 id="consult-title">실업급여 상담 AI</h3>
+                <p class="project-lead">근무 조건은 그대로 두고 이직일만 구직급여 상한액 개정 전후로 바꿔 물었습니다. 기존 상담 AI는 두 경우 모두 같은 금액을 안내했습니다.</p>
+                <p class="project-lead">이직 당시의 법령을 찾아 답하는 챗봇을 만들었습니다. 근로시간과 적용률이 모두 틀려도 같은 금액이 나올 수 있어, 계산에 쓴 값이 질문과 근거 조문에 맞는지도 검증했습니다.</p>
+                <dl class="project-facts">
+                  <div><dt>개발</dt><dd>2026.10 — 2026.11</dd></div>
+                  <div><dt>상태</dt><dd>1인 개발 · 프로토타입 · 개발 보류</dd></div>
+                  <div><dt>근거 검색</dt><dd>SPARQL 질의 27개 모두에서 기대한 조문 확인</dd></div>
+                </dl>
+                <div class="source-links">
+                  <a href="https://github.com/utact/kr-employment-ontology" aria-label="고용보험 온톨로지 GitHub 저장소" target="_blank" rel="noopener noreferrer"><svg class="link-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-github"></use></svg>고용보험 온톨로지</a>
+                </div>
+              </header>
+              <details class="project-tech" open>
+                <summary>사용 기술<span>LinkML · RDF · SPARQL</span></summary>
+                <div>
+                  <div class="tech-group">
+                    <p class="project-stack-label" id="consult-stack">고용보험 온톨로지</p>
+                    <ul aria-labelledby="consult-stack">
+                      <li>
+                        <button type="button" class="tech-chip" aria-expanded="false" aria-controls="consult-tech-0"><svg class="tech-icon" aria-hidden="true"><use href="#icon-wiki"></use></svg>LinkML</button>
+                        <span class="tech-note" id="consult-tech-0" hidden><strong>LinkML</strong>급여·요건·증빙과 근거 조문 사이의 관계를 스키마로 정의했습니다.</span>
+                      </li>
+                      <li>
+                        <button type="button" class="tech-chip" aria-expanded="false" aria-controls="consult-tech-1"><svg class="tech-icon" aria-hidden="true"><use href="#icon-graph"></use></svg>RDF · SPARQL</button>
+                        <span class="tech-note" id="consult-tech-1" hidden><strong>RDF · SPARQL</strong>위키의 지식과 인용을 RDF로 변환하고, SPARQL 질의로 요건과 근거 조문이 연결되는지 확인합니다.</span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </details>
+            </div>
+            <div class="project-media-column">
+              <div class="project-exhibit">
+                <figure class="embedded-demo"><video controls playsinline preload="none" poster="assets/projects/employment-ai/demo-poster.webp" aria-label="이직일에 따른 실업급여 상담 결과 비교" src="assets/projects/employment-ai/demo.mp4"></video>
+                  <figcaption>별도 데모 · 이직일에 따른 상한액과 근거 조문 <a class="video-fallback" hidden href="https://github.com/utact/kr-employment-ontology/blob/f7770107549a72893b84bb36cbc844dff1e3178d/docs/architecture.md#demo" target="_blank" rel="noopener noreferrer">데모 구현 설명 ↗</a></figcaption>
+                </figure>
+              </div>
+              <div class="project-details">
+                <h4 class="case-group">법령과 지식 그래프</h4>
+                <details class="project-detail">
+                  <summary><span>법령 수집</span><span class="detail-preview">과거 시행본과 부칙까지 필요한 이유</span></summary>
+                  <div class="detail-copy">
+                    <ul class="case-list">
+                      <li id="consult-date"><b>이직일을 기준으로 조문을 고른 이유</b>고용노동부 AI 노동법 상담에서 상한액 개정 전후로 이직일을 바꿔 질문했습니다. 수급 자격과 예상 금액, 신청 절차를 설명하려면 어느 시점의 규정을 적용할지부터 구분해야 했습니다.</li>
+                      <li><b>과거 시행본과 부칙까지 수집</b>법제처 공동활용 API로 고용보험법과 시행령·시행규칙을 수집했습니다. 개정 전 규정이 계속 적용되는 경우도 구분하려고 과거 시행본과 부칙의 경과조치를 보관했습니다.</li>
+                      <li><b>요건과 근거 조문 연결</b>LinkML로 수급 요건과 증빙, 계산 규칙을 각각 근거가 되는 조·항·호에 연결했습니다.</li>
+                    </ul>
+                  </div>
+                </details>
+                <details class="project-detail">
+                  <summary><span>근거 검색</span><span class="detail-preview">법령 위키 구축과 질의 27개 검증</span></summary>
+                  <div class="detail-copy">
+                    <ul class="case-list">
+                      <li><b>Ingest · 조문과 지식 노트 작성</b>스크립트로 법령을 조문별로 나누면 LLM이 원문을 인용해 요건과 계산 규칙을 노트로 정리합니다. 작성에 참여하지 않은 에이전트가 노트를 원문과 대조합니다.</li>
+                      <li><b>Query · 질문에 맞는 근거 검색</b>모델이 고른 노트와 BM25 검색 결과를 합쳐 Personalized PageRank로 순위를 매깁니다. 노트에 연결된 조문 중 이직일이나 상담 기준일에 유효한 조문을 모델에 제공합니다.</li>
+                      <li><b>Lint · 인용과 시행 기간 검사</b>인용문과 수치를 원문과 대조하고 출처 누락, 끊어진 링크, 시행 기간 중복을 검사합니다.</li>
+                      <li><b>질문 27개에 필요한 법령 근거 확인</b>
+                        <p>위키 노트를 RDF 그래프로 변환하고 SHACL로 구조를 검사했습니다. 검증한 버전(f777010)의 그래프에는 트리플 64,824개가 있었습니다.</p>
+                        <p>SPARQL 질의 27개 모두에서 기준 답변이 인용한 조문을 찾았습니다. 그래프의 근거 검색을 검증한 결과이며 챗봇의 답변 정확도는 별도 평가가 필요합니다. <a class="implementation-link" href="https://github.com/utact/kr-employment-ontology/blob/f7770107549a72893b84bb36cbc844dff1e3178d/scripts/cq.py" target="_blank" rel="noopener noreferrer">질의 검사 코드 ↗</a></p>
+                      </li>
+                    </ul>
+                  </div>
+                </details>
+                <details class="project-detail">
+                  <summary><span>검토 기록</span><span class="detail-preview">자동 검사와 사람의 검토를 구분한 이유</span></summary>
+                  <div class="detail-copy">
+                    <ul class="case-list">
+                      <li id="consult-review-hook"><b>에이전트의 편집을 차단하는 두 가지 경우</b>법령 문서에는 자동 검사 결과와 별도로 검토자와 날짜를 기록합니다. 에이전트가 ‘검토 완료’를 표시하거나 그 표시를 유지한 채 본문을 수정하려 하면 Claude Code 훅이 편집을 차단합니다. <a class="implementation-link" href="https://github.com/utact/kr-employment-ontology/commit/e5dc65af2577cb407d98110e9a80e16433d3d86a" target="_blank" rel="noopener noreferrer">훅과 테스트 ↗</a></li>
+                      <li><b>검토 중 문서를 초안으로 되돌린 사례</b>상한과 하한이 충돌할 때 어느 쪽을 우선할지 명확하지 않았는데 계산식은 한쪽을 택했습니다. 별도 에이전트가 원문을 대조하다 이 문제를 찾았습니다. 해당 경우를 계산식에서 제외하고 관련 문서를 초안으로 돌렸습니다. <a class="implementation-link" href="https://github.com/utact/kr-employment-ontology/blob/b997137cc6e9234f4aa96c22307d3ded02a4f7e4/log.md#L438-L460" target="_blank" rel="noopener noreferrer">검토 기록 ↗</a></li>
+                    </ul>
+                  </div>
+                </details>
+                <h4 class="case-group">답변 검증과 평가</h4>
+                <details class="project-detail">
+                  <summary><span>산식 검증</span><span class="detail-preview">같은 61,920원인데 한 식만 통과한 이유</span></summary>
+                  <div class="detail-copy">
+                    <ul class="case-list">
+                      <li><b>검증기 단위 테스트에 쓴 두 식</b>
+                        <p>질문에 근로시간 7.5시간, 인용문에 시급 10,320원과 적용률 80%를 넣었습니다.</p>
+                        <figure class="formula">
+                          <figcaption>테스트 입력에 따른 판정</figcaption>
+                          <div><span>10,320 × <strong>7.5 × 80%</strong> = 61,920원</span><em>허용</em>
+                          </div>
+                          <div><span>10,320 × <strong>8 × 75%</strong> = 61,920원</span><em>거부</em>
+                          </div>
+                        </figure>
+                        <p>두 번째 식은 근로시간과 적용률이 모두 틀렸습니다. 검증기가 이 식을 거부하는 단위 테스트가 통과했습니다.</p>
+                        <p>금액만 적은 식과 허용하지 않은 연산도 거부합니다. 질문에 근로시간이 빠졌다면 근거를 확인한 안내는 유지하고 시간만 다시 묻습니다.</p>
+                        <a href="https://github.com/utact/kr-employment-ontology/blob/f7770107549a72893b84bb36cbc844dff1e3178d/tests/test_ask.py#L167-L177" target="_blank" rel="noopener noreferrer" class="implementation-link">산식 검증 테스트 ↗</a></li>
+                    </ul>
+                  </div>
+                </details>
+                <details class="project-detail">
+                  <summary><span>인용 검증</span><span class="detail-preview">인용이 틀리면 어디까지 답할 수 있을까?</span></summary>
+                  <div class="detail-copy">
+                    <ul class="case-list">
+                      <li id="citation"><b>오류가 있는 문단과 결론의 관계</b>첫 문단의 인용이 틀리면 답변 전체를 보류합니다. 뒤 문단에 오류가 있으면 그 문단을 빼고 원문을 다시 확인합니다. 결론에 필요한 조건과 예외가 모두 남아 있어야 답변합니다. <a href="https://github.com/utact/kr-employment-ontology/commit/f7770107549a72893b84bb36cbc844dff1e3178d" target="_blank" rel="noopener noreferrer" class="implementation-link">구현과 테스트 ↗</a></li>
+                      <li><b>상한액 비교 데모의 별도 검사</b>서버가 상한액을 계산한 뒤 근거 조문과 함께 모델에 전달합니다. 모델이 제시한 금액이 다르거나 허용 목록에 없는 인용 ID가 포함되면 설명을 표시하지 않습니다.</li>
+                    </ul>
+                  </div>
+                </details>
+                <details class="project-detail">
+                  <summary><span>답변 비교</span><span class="detail-preview">법령 위키를 참고하면 답변이 달라질까?</span></summary>
+                  <div class="detail-copy">
+                    <p>고용노동부 1350 공개 상담 질문 389건을 비식별화해 다시 썼습니다. 같은 내용의 질문과 후속 질문을 한 묶음으로 유지한 채 개발용과 평가용으로 나눴습니다.</p>
+                    <dl class="evidence">
+                      <div><dt>개발 272건</dt><dd>이 중 234건에서 같은 모델이 위키를 참고한 답변과 자체 지식으로 쓴 답변을 비교했습니다. 두 차례 모두 답변이 달라졌다고 판정한 질문은 207건입니다.</dd></div>
+                      <div><dt>평가 117건</dt><dd>답변의 변화만으로는 정확도를 판단할 수 없습니다. 사람이 검토한 기준 답안으로 평가할 117건은 아직 채점하지 않았습니다. <a class="implementation-link" href="https://github.com/utact/kr-employment-ontology/blob/main/docs/evaluation-protocol.md" target="_blank" rel="noopener noreferrer">평가 기준 ↗</a></dd></div>
+                    </dl>
+                  </div>
+                </details>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-case" id="nookeep" aria-labelledby="nookeep-title">
+          <p class="project-kicker">사진 다이어리</p>
+          <div class="project-columns">
+            <div class="project-text-column">
+              <header class="project-intro">
+                <h3 id="nookeep-title">누킵 Nookeep</h3>
+                <p class="project-lead">긴 글을 쓰기 부담스러운 날에도 사진 한 장으로 일기를 남기는 앱입니다. 사진 속 사물을 스티커로 만들어 ‘오늘의 상자’에 모으거나 편지를 꾸며 보낼 수 있습니다.</p>
+                <p class="project-lead">자동으로 오려 낸 스티커에 원하는 부분이 빠지기도 했습니다. Android 9 이상에서는 손가락으로 빠진 부분을 칠해 복원할 수 있습니다.</p>
+                <p class="project-lead">편지를 보내다 연결이 끊기면 같은 요청 키로 재시도합니다. 서버는 같은 편지를 한 번만 접수합니다.</p>
+                <dl class="project-facts">
+                  <div><dt>개발</dt><dd>2026.09 — 현재 · 1인 개발</dd></div>
+                  <div><dt>Android</dt><dd>2026.11 — 현재 · 1인 운영</dd></div>
+                  <div><dt>iOS</dt><dd>개발 중</dd></div>
+                </dl>
+              </header>
+              <details class="project-tech" open>
+                <summary>사용 기술<span>Kotlin · SwiftUI</span></summary>
+                <div class="project-stack-list">
+                  <div class="tech-group">
+                    <p class="project-stack-label" id="nook-platform-0">Android</p>
+                    <ul aria-labelledby="nook-platform-0">
+                      <li>
+                        <button type="button" class="tech-chip" aria-expanded="false" aria-controls="nookeep-tech-0-0"><img loading="lazy" src="assets/stack/kotlin.svg" width="16" height="16" alt="">Kotlin · Jetpack Compose</button>
+                        <span class="tech-note" id="nookeep-tech-0-0" hidden><strong>Kotlin · Jetpack Compose</strong>촬영한 피사체 선택부터 상자 편집까지 Kotlin과 Jetpack Compose로 구현했습니다.</span>
+                      </li>
+                      <li>
+                        <button type="button" class="tech-chip" aria-expanded="false" aria-controls="nookeep-tech-0-1"><img loading="lazy" src="assets/stack/google.svg" width="16" height="16" alt="">ML Kit</button>
+                        <span class="tech-note" id="nookeep-tech-0-1" hidden><strong>ML Kit</strong>사진 속 피사체를 개별 마스크로 분리합니다.</span>
+                      </li>
+                      <li>
+                        <button type="button" class="tech-chip" aria-expanded="false" aria-controls="nookeep-tech-0-2"><img loading="lazy" src="assets/stack/mediapipe.svg" width="16" height="16" alt="">MediaPipe MagicTouch</button>
+                        <span class="tech-note" id="nookeep-tech-0-2" hidden><strong>MediaPipe MagicTouch</strong>사용자가 가리킨 부분을 기준으로 선택한 피사체의 마스크를 보정합니다.</span>
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="tech-group">
+                    <p class="project-stack-label" id="nook-platform-1">iOS</p>
+                    <ul aria-labelledby="nook-platform-1">
+                      <li>
+                        <button type="button" class="tech-chip" aria-expanded="false" aria-controls="nookeep-tech-1-0"><img loading="lazy" src="assets/stack/swift.svg" width="16" height="16" alt="">Swift · SwiftUI</button>
+                        <span class="tech-note" id="nookeep-tech-1-0" hidden><strong>Swift · SwiftUI</strong>아이폰과 아이패드의 상자 편집 화면을 네이티브로 구현했습니다.</span>
+                      </li>
+                      <li>
+                        <button type="button" class="tech-chip" aria-expanded="false" aria-controls="nookeep-tech-1-1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/apple-mark-dark.svg"><img loading="lazy" src="assets/stack/apple-mark-light.svg" width="16" height="16" alt=""></picture>Vision</button>
+                        <span class="tech-note" id="nookeep-tech-1-1" hidden><strong>Vision</strong>사진에서 전경 피사체별 마스크를 생성해 사용자가 고른 사물을 오립니다.</span>
+                      </li>
+                      <li>
+                        <button type="button" class="tech-chip" aria-expanded="false" aria-controls="nookeep-tech-1-2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/apple-mark-dark.svg"><img loading="lazy" src="assets/stack/apple-mark-light.svg" width="16" height="16" alt=""></picture>Core Motion</button>
+                        <span class="tech-note" id="nookeep-tech-1-2" hidden><strong>Core Motion</strong>기기의 중력 방향을 화면 좌표로 변환해 상자 안 스티커의 움직임에 반영합니다.</span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </details>
+            </div>
+            <div class="project-media-column">
+              <div class="project-exhibit">
+                <figure class="nook-strip" aria-label="누킵 Google Play 스크린샷">
+                  <div class="nook-viewport" tabindex="0" role="group" aria-label="누킵 앱 화면 4장">
+                    <div class="nook-sequence"><img src="assets/projects/nookeep/store-camera.webp" alt="소중한 순간을 찍어요. 카메라로 컵을 촬영하는 화면" width="540" height="960" loading="lazy" decoding="async"><img src="assets/projects/nookeep/store-box.webp" alt="오늘의 상자에 담아요. 사진에서 오려 낸 사물을 모은 상자" width="540" height="960" loading="lazy" decoding="async"><img src="assets/projects/nookeep/store-library.webp" alt="좋아하는 걸 모아요. 날짜별 스티커 보관함" width="540" height="960" loading="lazy" decoding="async"><img src="assets/projects/nookeep/store-export.webp" alt="꾸민 상자를 공유해요. 완성한 상자의 이미지 내보내기" width="540" height="960" loading="lazy" decoding="async">
+                    </div>
+                  </div><button type="button" hidden aria-label="화면 자동 이동 일시정지"><svg class="gallery-pause-icon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><rect x="3" y="2" width="3.5" height="12" rx=".7"/><rect x="9.5" y="2" width="3.5" height="12" rx=".7"/></svg><svg class="gallery-play-icon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M4 2.4v11.2L13 8z"/></svg></button>
+                </figure>
+              </div>
+              <div class="project-details">
+                <details class="project-detail">
+                  <summary><span>사진 편집</span><span class="detail-preview">선택한 스티커만 보정하는 브러시</span></summary>
+                  <div class="detail-copy">
+                    <p id="nook-edit">사진에서 사물을 자동으로 오릴 때 원하는 부분이 잘리면 해당 스티커만 보정할 방법이 필요했습니다.</p>
+                    <p>Android에서는 ML Kit로 사물별 마스크를 만듭니다. Android 9 이상에서는 사용자가 그은 획을 MediaPipe MagicTouch에 전달해 선택한 마스크만 갱신합니다. 키보드 일부를 지웠다가 복원한 뒤 두 사물이 따로 저장되는지 확인했습니다.</p>
+                  </div>
+                </details>
+                <details class="project-detail">
+                  <summary><span>오늘의 상자</span><span class="detail-preview">기울이면 굴러가는 스티커와 위치 고정</span></summary>
+                  <div class="detail-copy">
+                    <p>개발 중인 iOS 버전은 SwiftUI로 화면을 구성하고 Vision으로 사물을 분리합니다. Core Motion이 감지한 중력 방향을 화면 좌표로 변환하면 기울기에 따라 스티커가 굴러갑니다.</p>
+                    <p>배치를 간직하고 싶을 때는 고정 모드에서 위치를 저장합니다. 다른 날 상자를 다시 열어도 같은 자리에 남습니다. 완성한 상자는 인스타그램 스토리로 공유할 수 있습니다.</p>
+                  </div>
+                </details>
+                <details class="project-detail">
+                  <summary><span>편지 전송</span><span class="detail-preview">연결이 끊겨 다시 보내도 한 번만 접수</span></summary>
+                  <div class="detail-copy">
+                    <p id="nook-repeat">스티커로 꾸민 편지를 종이비행기로 접어 보냅니다. 접수 응답이 오기 전에 연결이 끊기면 기기에서는 서버가 편지를 받았는지 알 수 없습니다.</p>
+                    <p>전송 직전에 편지 이미지, 수신자, 요청 키를 기기에 저장합니다. 다시 보낼 때도 같은 키를 사용해 서버에서 중복 접수를 막습니다.</p>
+                  </div>
+                </details>
+              </div>
+              <section id="nookeep-services" aria-labelledby="services-title">
+                <h4 id="services-title">연계 웹 서비스</h4>
+                <div class="web-stories">
+                  <a href="https://nookeep.com/" target="_blank" rel="noopener noreferrer"><img src="assets/projects/nookeep/kimneuk-chat.webp" alt="말해 봐. 듣고는 있어. 김늑의 얼굴과 대화 입력창" width="1007" height="530" loading="lazy">
+                    <h5>김늑과 데이트하기 <span>↗</span></h5>
+                    <p>말을 걸면 김늑이 표정과 몸짓으로 답합니다. 반응 영상이 끝날 때까지 기다렸다가 마지막 메시지만 AI로 분류해, 동작을 끊지 않고 추론 호출도 줄였습니다.</p></a>
+                  <a href="https://snow.nookeep.com/" target="_blank" rel="noopener noreferrer"><img src="assets/projects/nookeep/meet-my-snowman.webp" alt="눈밭에 세운 눈사람" loading="lazy">
+                    <h5>Meet My Snowman <span>↗</span></h5>
+                    <p>직접 만든 눈사람을 공유하면 친구들이 눈밭에 편지를 남깁니다. 크리스마스이브가 되면 모아 둔 편지를 열어 볼 수 있습니다.</p></a>
+                </div>
               </section>
             </div>
-            <figure class="semantic-flow" aria-labelledby="query-flow-title">
-              <figcaption><small>합성 데이터 예시</small><strong id="query-flow-title">시맨틱 레이어의 질의 처리</strong></figcaption>
-              <blockquote class="flow-question" data-flow-step>26년 5월, 불합격이 가장 많았던 검사 항목은?</blockquote>
-              <dl class="flow-sources">
-                <div data-flow-step><dt>질문 해석</dt><dd>26년 5월 항목별 불합격 건수 비교</dd></div>
-                <div data-flow-step><dt>로그인 세션</dt><dd>소속 라인 <b>L2</b></dd></div>
-                <div data-flow-step><dt>지표 카탈로그</dt><dd>규격 이탈 <b>1회 = 불합격 1건</b></dd></div>
-                <div data-flow-step><dt>컴파일러</dt><dd>지표와 조건으로 SQL 생성</dd></div>
-              </dl>
-              <dl class="flow-answer">
-                <div data-flow-step><dt>해석 가정</dt><dd>26년 5월 · L2 · 검사 항목별 불합격 건수</dd></div>
-                <div data-flow-step><dt>조회 결과</dt><dd>외경 <b>6건</b></dd></div>
-              </dl>
-            </figure>
           </div>
-        </section>
-      </article>
-    </div></section>
+        </article>
+      </div>
+    </section>
+
+    <section id="background" class="paper content honors" aria-labelledby="background-title">
+      <div class="wrap section-layout">
+        <h2 id="background-title" lang="en">Education &amp; Activities</h2>
+        <div>
+          <div class="record-group">
+            <h3>교육</h3>
+
+            <article class="history-row" id="ssafy">
+              <p class="history-period">2025.07 — 2026.06</p><img loading="lazy" class="history-logo" src="assets/organizations/ssafy-mark.webp" alt="" decoding="async">
+              <div class="history-copy">
+                <h4>삼성 청년 SW·AI 아카데미 14기</h4>
+                <p>대전캠퍼스 Java 트랙 · 웹 개발 및 AI 실습</p>
+                <p>입과생 1,000명 중 36명 선발 · <a href="#rf">삼성전자 연계 프로젝트</a></p>
+                <p>최우수 수료(상위 5% 이내) · <button type="button" class="certificate-open" aria-haspopup="dialog" aria-controls="certificate-dialog">수료증 보기</button></p>
+                <p><a href="#ssafy-award">대전지방고용노동청장상</a></p>
+              </div>
+            </article>
+          </div>
+          <div class="record-group">
+            <h3>학력</h3>
+
+            <article class="history-row" id="cnu">
+              <p class="history-period">2023.03 — 2025.08</p><picture class="history-logo"><source media="(prefers-color-scheme: dark)" srcset="assets/organizations/cnu-mark-dark.png"><img loading="lazy" src="assets/organizations/cnu-mark-light.png" alt="" decoding="async"></picture>
+              <div class="history-copy">
+                <h4>충남대학교 경영학과</h4>
+                <p>졸업 · 전공 평점 3.83 / 4.5</p>
+                <details>
+                  <summary>전공 과목별 학점·성적</summary>
+                  <table class="course-table" aria-label="충남대학교 주요 전공 수강과목">
+                    <thead><tr><th scope="col">과목명</th><th scope="col">이수학점</th><th scope="col">성적</th></tr></thead>
+                    <tbody><tr><th colspan="3" scope="rowgroup">2023년 1학기</th></tr>
+                      <tr><th scope="row">원가회계 1</th><td>3</td><td>A+</td></tr>
+                      <tr><th scope="row">경영과사회</th><td>3</td><td>A+</td></tr>
+                      <tr><th scope="row">경영정보시스템</th><td>3</td><td>B+</td></tr>
+                      <tr><th scope="row">마케팅조사</th><td>3</td><td>B+</td></tr>
+                      <tr><th scope="row">조직행위론</th><td>3</td><td>B+</td></tr>
+                      <tr><th scope="row">기업가정신1</th><td>3</td><td>B0</td></tr>
+                    </tbody>
+                    <tbody><tr><th colspan="3" scope="rowgroup">2023년 2학기</th></tr>
+                      <tr><th scope="row">글로벌경영론(영어강의)</th><td>3</td><td>A+</td></tr>
+                      <tr><th scope="row">운영관리</th><td>3</td><td>B+</td></tr>
+                      <tr><th scope="row">가격관리</th><td>3</td><td>B+</td></tr>
+                      <tr><th scope="row">투자론</th><td>3</td><td>B+</td></tr>
+                      <tr><th scope="row">조직구조론</th><td>3</td><td>B+</td></tr>
+                      <tr><th scope="row">금융기관론</th><td>3</td><td>B0</td></tr>
+                    </tbody>
+                    <tbody><tr><th colspan="3" scope="rowgroup">2024년 1학기</th></tr>
+                      <tr><th scope="row">서비스운영관리</th><td>3</td><td>A+</td></tr>
+                      <tr><th scope="row">원가회계2</th><td>3</td><td>A+</td></tr>
+                      <tr><th scope="row">회계이론</th><td>3</td><td>A+</td></tr>
+                      <tr><th scope="row">서비스마케팅(영어강의)</th><td>3</td><td>B+</td></tr>
+                      <tr><th scope="row">노사관계론</th><td>3</td><td>B+</td></tr>
+                    </tbody>
+                    <tbody><tr><th colspan="3" scope="rowgroup">2025년 1학기</th></tr>
+                      <tr><th scope="row">리더십</th><td>3</td><td>A+</td></tr>
+                      <tr><th scope="row">세무회계1</th><td>3</td><td>A0</td></tr>
+                      <tr><th scope="row">소비자행동론</th><td>3</td><td>B+</td></tr>
+                    </tbody>
+                  </table>
+                </details>
+              </div>
+            </article>
+
+            <article class="history-row" id="hnu">
+              <p class="history-period">2018.03 — 2023.02</p><picture class="history-logo"><source media="(prefers-color-scheme: dark)" srcset="assets/organizations/hnu-mark-dark.gif"><img loading="lazy" src="assets/organizations/hnu-mark-light.png" alt="" decoding="async"></picture>
+              <div class="history-copy">
+                <h4>한남대학교 경영학과</h4>
+                <p>중퇴 · 전공 평점 4.33 / 4.5</p>
+                <details>
+                  <summary>전공 과목별 학점·성적</summary>
+                  <table class="course-table" aria-label="한남대학교 주요 전공 수강과목">
+                    <thead><tr><th scope="col">과목명</th><th scope="col">이수학점</th><th scope="col">성적</th></tr></thead>
+                    <tbody><tr><th colspan="3" scope="rowgroup">2021년 1학기</th></tr>
+                      <tr><th scope="row">재무회계</th><td>3</td><td>A+</td></tr>
+                      <tr><th scope="row">마케팅관리</th><td>3</td><td>A+</td></tr>
+                      <tr><th scope="row">인적자원관리</th><td>3</td><td>B+</td></tr>
+                    </tbody>
+                    <tbody><tr><th colspan="3" scope="rowgroup">2021년 2학기</th></tr>
+                      <tr><th scope="row">기술경영</th><td>3</td><td>A+</td></tr>
+                      <tr><th scope="row">재무관리</th><td>3</td><td>A+</td></tr>
+                      <tr><th scope="row">비즈니스잉글리시Ⅱ</th><td>3</td><td>A+</td></tr>
+                    </tbody>
+                  </table>
+                </details>
+              </div>
+            </article>
+          </div>
+          <div class="record-group">
+            <h3>활동</h3>
+
+            <article class="history-row" id="club">
+              <p class="history-period">2025.02 — 2025.08</p><img loading="lazy" class="history-logo" src="assets/organizations/likelion.svg" alt="" decoding="async">
+              <div class="history-copy">
+                <h4>멋쟁이사자처럼 13기</h4>
+                <p>충남대학교 백엔드 트랙 · 매주 기술 세션과 실습 진행, 코드 리뷰</p>
+              </div>
+            </article>
+
+            <article class="history-row" id="cafe">
+              <p class="history-period">2022.02 — 2025.05</p><img loading="lazy" class="history-logo" src="assets/organizations/guns-up-cafe.webp" alt="" decoding="async">
+              <div class="history-copy">
+                <h4>건즈업 모바일 커뮤니티 운영</h4>
+                <p>네이버 카페 개설·운영 · 최대 회원 약 9,000명</p>
+              </div>
+            </article>
+          </div>
+          <div class="record-group">
+            <h3 id="cert-list">자격·어학</h3>
+
+            <article class="qualification" id="cert-adsp">
+              <h4>ADsP <span>데이터분석 준전문가</span></h4>
+              <div class="qualification-meta"><span>한국데이터산업진흥원</span><time datetime="2025-03-21">2025.03.21</time>
+              </div>
+            </article>
+
+            <article class="qualification" id="cert-sqld">
+              <h4>SQLD <span>SQL 개발자</span></h4>
+              <div class="qualification-meta"><span>한국데이터산업진흥원</span><time datetime="2024-12-13">2024.12.13</time>
+              </div>
+            </article>
+
+            <article class="qualification" id="cert-opic">
+              <h4>OPIc <span>영어 · IM1</span></h4>
+              <div class="qualification-meta"><span>ACTFL</span><time datetime="2026-01-18">2026.01.18</time>
+              </div>
+            </article>
+          </div>
+          <div class="record-group">
+            <h3>병역</h3>
+
+            <article class="history-row" id="service">
+              <p class="history-period">2019.05 — 2021.03</p><img loading="lazy" class="history-logo" src="assets/organizations/17th-fighter-wing.webp" alt="" decoding="async">
+              <div class="history-copy">
+                <h4>공군 제17전투비행단</h4>
+                <p>군사경찰 · 병장 만기 전역</p>
+                <p class="service-honor"><strong>공군작전사령관상</strong> · 공용화기 사격대회 K-6 부문 전국 1위</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="credentials" class="paper content honors" aria-labelledby="honors-title">
+      <div class="wrap section-layout">
+        <h2 id="honors-title" lang="en">Awards</h2>
+        <div>
+          <div class="award-year">
+            <h3>2026</h3>
+            <div>
+              <div class="award-event">
+
+                <article class="award-entry" id="ssafy-award">
+                  <h4>대전지방고용노동청장상</h4>
+                  <p>삼성 청년 SW·AI 아카데미 대전 지역 우수 수료생 선정</p>
+                </article>
+                <div class="issuer"><span>대전지방고용노동청</span><time datetime="2026-06-30">2026.06.30</time>
+                </div>
+              </div>
+              <div class="award-event">
+
+                <article class="award-entry" id="rf-award">
+                  <h4>삼성전자 VD·네트워크사업부 연계 프로젝트 우수상</h4>
+                  <p><a href="#rf">기지국 RF 시험 데이터 통합</a> · 최종 3위</p>
+                </article>
+                <div class="issuer"><span>삼성전자</span><time datetime="2026-04-03">2026.04.03</time>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="award-year">
+            <h3>2025</h3>
+            <div>
+              <div class="award-event">
+
+                <article class="award-entry" id="dash-award">
+                  <h4>삼성 청년 SW·AI 아카데미 프로젝트 최우수상</h4>
+                  <p><a href="#dash">알고리즘 학습 플랫폼 대시허브</a> · 대전 3반 1위</p>
+                </article>
+
+                <article class="award-entry">
+                  <h4>삼성 청년 SW·AI 아카데미 성적우수상</h4>
+                  <p>1학기 코딩 집중과정 종합성적 대전 3반 1위</p>
+                </article>
+                <div class="issuer"><span>삼성전자</span><time datetime="2025-12-26">2025.12.26</time>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="award-year">
+            <h3>2024</h3>
+            <div>
+              <div class="award-event">
+
+                <article class="award-entry">
+                  <h4>재정 데이터 분석 미니 프로젝트 최우수상</h4>
+                  <p>개인형 이동장치 사고 취약지역 선정과 예산 배분안 제안 · 1위</p>
+                </article>
+                <div class="issuer"><span>한국재정정보원</span><time datetime="2024-12-06">2024.12.06</time>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section class="writing content" id="writing" aria-labelledby="writing-title">
       <div class="wrap">
         <span id="post-new-tab" hidden>새 탭에서 열림</span>
         <div class="post-heading">
-          <h2 id="writing-title">포스트</h2>
-
+          <h2 id="writing-title" lang="en">Writing</h2>
+          <div class="post-footer"><a href="https://funczun.tistory.com/" target="_blank" rel="noopener noreferrer" aria-describedby="post-new-tab">전체 글 보기 <span aria-hidden="true">↗</span></a>
+          </div>
         </div>
         <div class="post-viewport">
-        <ul class="post-strip" id="post-strip" aria-label="추천 포스트">
-          <li>
-            <article><a class="post-card" href="https://funczun.tistory.com/144" target="_blank" rel="noopener noreferrer" aria-describedby="post-new-tab" aria-labelledby="post-title-144">
-              <div class="post-cover art-db" aria-hidden="true"><img class="cover-visual" src="assets/posts/database-recovery.webp" alt="" loading="lazy" decoding="async"><div class="cover-signal terminal-readout"><code>mysql&gt; SHOW TABLES;</code><samp>Empty set</samp></div></div>
-              <time datetime="2026-05-17">2026.05.17</time>
-              <h3 id="post-title-144">하루 평균 93명이 쓰던 서비스의 운영 DB가 사라졌다</h3>
-            </a></article>
-          </li>
-          <li>
-            <article><a class="post-card" href="https://funczun.tistory.com/130" target="_blank" rel="noopener noreferrer" aria-describedby="post-new-tab" aria-labelledby="post-title-130">
-              <div class="post-cover art-docker" aria-hidden="true"><img class="cover-visual" src="assets/posts/docker-whale.svg" alt="" loading="lazy" decoding="async"><div class="compose-pair"><div class="compose-file"><span>compose.yaml</span><code>image: <b>mysql:8.0</b></code></div><div class="compose-file"><span>compose.yaml</span><code>image: <b>mysql:5.7</b></code></div></div></div>
-              <time datetime="2025-07-23">2025.07.23</time>
-              <h3 id="post-title-130">개인 프로젝트에 도커를 왜 사용할까?</h3>
-            </a></article>
-          </li>
-          <li>
-            <article><a class="post-card" href="https://funczun.tistory.com/133" target="_blank" rel="noopener noreferrer" aria-describedby="post-new-tab" aria-labelledby="post-title-133">
-              <div class="post-cover art-objects" aria-hidden="true"><img class="cover-visual" src="assets/posts/object-oriented-design.webp" alt="" loading="lazy" decoding="async"><pre class="order-diff"><code class="removed">order.setStatus(
-  OrderStatus.CANCELLED);</code><code class="added">order.cancel();</code></pre></div>
-              <time datetime="2025-07-26">2025.07.26</time>
-              <h3 id="post-title-133">당신의 서비스는 <span class="post-phrase"><span class="post-quote">“</span>객체 지향<span class="post-quote">”</span>인가?</span></h3>
-            </a></article>
-          </li>
-          <li>
-            <article><a class="post-card" href="https://funczun.tistory.com/136" target="_blank" rel="noopener noreferrer" aria-describedby="post-new-tab" aria-labelledby="post-title-136">
-              <div class="post-cover art-generics" aria-hidden="true"><img class="cover-visual" src="assets/posts/type-erasure.webp" alt="" loading="lazy" decoding="async"><div class="cover-signal type-erasure"><code>List<span>&lt;String&gt;</span></code><code>List<span>&lt;Integer&gt;</span></code><strong>↳ List</strong></div></div>
-              <time datetime="2025-07-30">2025.07.30</time>
-              <h3 id="post-title-136"><code>List&lt;String&gt;</code>의 <code>String</code>은 왜 사라질까?</h3>
-            </a></article>
-          </li>
-          <li>
-            <article><a class="post-card" href="https://funczun.tistory.com/146" target="_blank" rel="noopener noreferrer" aria-describedby="post-new-tab" aria-labelledby="post-title-146">
-              <div class="post-cover art-harness" aria-hidden="true"><img class="cover-visual" src="assets/posts/agent-harness.webp" alt="" loading="lazy" decoding="async"><div class="cover-signal eval-flow"><b>반복된 수정·거절</b><span>재현 과제 + 채점 기준</span><strong>↳ 회귀 평가</strong></div></div>
-              <time datetime="2026-09-26">2026.09.26</time>
-              <h3 id="post-title-146">Human-in-the-loop는 단순한 승인 절차가 아니다</h3>
-            </a></article>
-          </li>
-          <li>
-            <article><a class="post-card" href="https://funczun.tistory.com/135" target="_blank" rel="noopener noreferrer" aria-describedby="post-new-tab" aria-labelledby="post-title-135">
-              <div class="post-cover art-array" aria-hidden="true"><img class="cover-visual" src="assets/posts/dynamic-array.webp" alt="" loading="lazy" decoding="async"><div class="cover-signal heap-trace"><code>ArrayList.grow()</code><strong>OutOfMemoryError</strong><samp>Java heap space</samp></div></div>
-              <time datetime="2025-07-29">2025.07.29</time>
-              <h3 id="post-title-135">ArrayList에 정수 21억 개를 넣어봤다</h3>
-            </a></article>
-          </li>
-        </ul>
-        <div class="post-actions" hidden>
+          <ul class="post-strip" id="post-strip" aria-label="추천 포스트">
+            <li>
+
+              <article><a class="post-card" href="https://funczun.tistory.com/144" target="_blank" rel="noopener noreferrer" aria-describedby="post-new-tab" aria-labelledby="post-title-144">
+                  <div class="post-cover art-db" aria-hidden="true"><img class="cover-visual" src="assets/posts/database-recovery.webp" alt="" loading="lazy" decoding="async">
+                    <div class="cover-signal terminal-readout"><code>mysql&gt; SHOW TABLES;</code><samp>Empty set</samp>
+                    </div>
+                  </div>
+                  <time datetime="2026-05-17">2026.05.17</time>
+                  <h3 id="post-title-144">하루 평균 93명이 쓰던 서비스의 운영 DB가 사라졌다</h3>
+                </a>
+              </article>
+            </li>
+            <li>
+
+              <article><a class="post-card" href="https://funczun.tistory.com/146" target="_blank" rel="noopener noreferrer" aria-describedby="post-new-tab" aria-labelledby="post-title-146">
+                  <div class="post-cover art-harness" aria-hidden="true"><img class="cover-visual" src="assets/posts/agent-harness.webp" alt="" loading="lazy" decoding="async">
+                    <div class="cover-signal eval-flow"><b>반복된 수정·거절</b><span>재현 과제 + 채점 기준</span><strong>↳ 회귀 평가</strong>
+                    </div>
+                  </div>
+                  <time datetime="2026-09-26">2026.09.26</time>
+                  <h3 id="post-title-146">Human-in-the-loop는 단순한 승인 절차가 아니다</h3>
+                </a>
+              </article>
+            </li>
+            <li>
+
+              <article><a class="post-card" href="https://funczun.tistory.com/136" target="_blank" rel="noopener noreferrer" aria-describedby="post-new-tab" aria-labelledby="post-title-136">
+                  <div class="post-cover art-generics" aria-hidden="true"><img class="cover-visual" src="assets/posts/type-erasure.webp" alt="" loading="lazy" decoding="async">
+                    <div class="cover-signal type-erasure"><code>List<span>&lt;String&gt;</span></code><code>List<span>&lt;Integer&gt;</span></code><strong>↳ List</strong>
+                    </div>
+                  </div>
+                  <time datetime="2025-07-30">2025.07.30</time>
+                  <h3 id="post-title-136"><code>List&lt;String&gt;</code>의 <code>String</code>은 왜 사라질까?</h3>
+                </a>
+              </article>
+            </li>
+            <li>
+
+              <article><a class="post-card" href="https://funczun.tistory.com/135" target="_blank" rel="noopener noreferrer" aria-describedby="post-new-tab" aria-labelledby="post-title-135">
+                  <div class="post-cover art-array" aria-hidden="true"><img class="cover-visual" src="assets/posts/dynamic-array.webp" alt="" loading="lazy" decoding="async">
+                    <div class="cover-signal heap-trace"><code>ArrayList.grow()</code><strong>OutOfMemoryError</strong><samp>Java heap space</samp>
+                    </div>
+                  </div>
+                  <time datetime="2025-07-29">2025.07.29</time>
+                  <h3 id="post-title-135">ArrayList에 정수 21억 개를 넣어봤다</h3>
+                </a>
+              </article>
+            </li>
+            <li>
+
+              <article><a class="post-card" href="https://funczun.tistory.com/133" target="_blank" rel="noopener noreferrer" aria-describedby="post-new-tab" aria-labelledby="post-title-133">
+                  <div class="post-cover art-objects" aria-hidden="true"><img class="cover-visual" src="assets/posts/object-oriented-design.webp" alt="" loading="lazy" decoding="async"><pre class="order-diff"><code class="removed">order.setStatus(
+  OrderStatus.CANCELLED);</code><code class="added">order.cancel();</code></pre>
+                  </div>
+                  <time datetime="2025-07-26">2025.07.26</time>
+                  <h3 id="post-title-133">당신의 서비스는 <span class="post-phrase"><span class="post-quote">“</span>객체 지향<span class="post-quote">”</span>인가?</span></h3>
+                </a>
+              </article>
+            </li>
+            <li>
+
+              <article><a class="post-card" href="https://funczun.tistory.com/130" target="_blank" rel="noopener noreferrer" aria-describedby="post-new-tab" aria-labelledby="post-title-130">
+                  <div class="post-cover art-docker" aria-hidden="true"><img class="cover-visual" src="assets/posts/docker-whale.svg" alt="" loading="lazy" decoding="async">
+                    <div class="compose-pair">
+                      <div class="compose-file"><span>compose.yaml</span><code>image: <b>mysql:8.0</b></code>
+                      </div>
+                      <div class="compose-file"><span>compose.yaml</span><code>image: <b>mysql:5.7</b></code>
+                      </div>
+                    </div>
+                  </div>
+                  <time datetime="2025-07-23">2025.07.23</time>
+                  <h3 id="post-title-130">개인 프로젝트에 도커를 왜 사용할까?</h3>
+                </a>
+              </article>
+            </li>
+          </ul>
+          <div class="post-actions" hidden>
             <button type="button" class="post-prev" aria-label="이전 포스트" aria-controls="post-strip" disabled><span aria-hidden="true">«</span></button>
             <button type="button" class="post-next" aria-label="다음 포스트" aria-controls="post-strip"><span aria-hidden="true">»</span></button>
           </div>
         </div>
-        <div class="post-footer"><a href="https://funczun.tistory.com/" target="_blank" rel="noopener noreferrer" aria-describedby="post-new-tab">블로그 전체 글 보기 <span aria-hidden="true">↗</span></a></div>
       </div>
     </section>
-    <section id="timeline" class="timeline dark" aria-labelledby="timeline-title"><div class="wrap">
-<div class="chron-head"><div><h2 id="timeline-title">타임라인</h2><p class="as-of">2026년 12월 기준</p></div>
-  <div class="range-options" hidden role="group" aria-label="타임라인 범위">
-    <button type="button" aria-controls="all-range" data-range="main" aria-pressed="true">주요 활동</button>
-    <button type="button" aria-controls="all-range" data-range="full" aria-pressed="false">전체</button>
-  </div>
-</div>
-<div class="period-panel" id="all-range" data-origin="2015-01" data-end="2026-12" data-main-origin="2022-02" data-main-split="2024-11">
-  <ol class="chron-events">
-    <li data-full-only class="tone-school secondary-event earlier-event" data-start="2015-03" data-end="2018-02">
-      <div class="row-name"><small>학력</small><strong>세광고등학교</strong></div>
-      <span class="row-date">2015.03 — 2018.02</span>
-    </li>
-    <li data-full-only class="tone-university earlier-event" data-start="2018-03" data-end="2023-02">
-      <a class="row-name" href="#hnu"><small>학력</small><strong>한남대학교 경영학과 <b aria-hidden="true">↘</b></strong></a>
-      <span class="row-date">2018.03 — 2023.02</span>
-    </li>
-    <li data-full-only class="tone-service secondary-event earlier-event" data-start="2019-05" data-end="2021-03">
-      <a class="row-name" href="#service"><small>병역</small><strong>공군 병장 전역 <b aria-hidden="true">↘</b></strong></a>
-      <span class="row-date">2019.05 — 2021.03</span>
-    </li>
-    <li class="tone-cafe" data-start="2022-02" data-end="2025-05">
-      <a href="#cafe" class="row-name"><small>활동</small><strong>건즈업 모바일 카페 개설·운영 <b aria-hidden="true">↘</b></strong></a>
-      <span class="row-date">2022.02 — 2025.05</span>
-    </li>
-    <li data-full-only class="tone-degree" data-start="2023-03" data-end="2025-08">
-      <a class="row-name" href="#cnu"><small>학력</small><strong>충남대학교 경영학과 <b aria-hidden="true">↘</b></strong></a>
-      <span class="row-date">2023.03 — 2025.08</span>
-    </li>
-    <li class="tone-activity secondary-event" data-start="2024-11" data-ongoing>
-      <a href="#writing" class="row-name"><small>활동</small><strong>기술 블로그 <b aria-hidden="true">↘</b></strong></a>
-      <span class="row-date">2024.11 — 현재</span>
-    </li>
-    <li class="tone-activity" data-start="2025-02" data-end="2025-08">
-      <a href="#club" class="row-name"><small>활동</small><strong>멋쟁이사자처럼 13기 <b aria-hidden="true">↘</b></strong></a>
-      <span class="row-date">2025.02 — 2025.08</span>
-    </li>
-    <li class="tone-training" data-start="2025-07" data-end="2026-06">
-      <a class="row-name" href="#ssafy"><small>교육</small><strong>삼성 청년 SW·AI 아카데미 14기 <b aria-hidden="true">↘</b></strong></a>
-      <span class="row-date">2025.07 — 2026.06</span>
-    </li>
-    <li class="tone-project featured-event" data-start="2025-11" data-end="2026-04">
-      <a href="#dash" class="row-name"><small>프로젝트</small><strong>대시허브 <b aria-hidden="true">↘</b></strong></a>
-      <span class="row-date">2025.11 — 2026.04</span>
-    </li>
-    <li class="tone-project featured-event" data-start="2026-02" data-end="2026-05">
-      <a href="#rf" class="row-name"><small>프로젝트</small><strong>기지국 RU의 RF 시험 데이터 중앙화 <b aria-hidden="true">↘</b></strong></a>
-      <span class="row-date">2026.02 — 2026.05</span>
-    </li>
-    <li class="tone-work featured-event" data-start="2026-06" data-end="2026-12">
-      <a href="#coach" class="row-name"><small>경력</small><strong>멀티캠퍼스 AI 실습코치 <b aria-hidden="true">↘</b></strong></a>
-      <span class="row-date">2026.06 — 2026.12</span>
-    </li>
-    <li class="tone-project featured-event" data-start="2026-09">
-      <a href="#nookeep" class="row-name"><small>프로젝트</small><strong>누킵 Nookeep <b aria-hidden="true">↘</b></strong></a>
-      <span class="row-date">2026.09 개발 시작</span>
-    </li>
-    <li class="tone-project" data-start="2026-10">
-      <a href="#consult" class="row-name"><small>프로젝트</small><strong>실업급여 상담 AI <b aria-hidden="true">↘</b></strong></a>
-      <span class="row-date">2026.10 개발 시작</span>
-    </li>
-  </ol>
-</div>
-</div></section>
-    <section id="background" class="paper content honors" aria-labelledby="background-title"><div class="wrap section-layout">
-<h2 id="background-title">이력</h2>
-<div>
-<div class="record-group"><h3>학력</h3>
-<article class="history-row" id="cnu"><p class="history-period">2023.03 — 2025.08</p><picture class="history-logo"><source media="(prefers-color-scheme: dark)" srcset="assets/organizations/cnu-mark-dark.png"><img loading="lazy" src="assets/organizations/cnu-mark-light.png" alt="" decoding="async"></picture><div class="history-copy"><h4>충남대학교 경영학과</h4><p>졸업 · 전공 평점 3.83 / 4.5</p><details><summary>전공 과목별 학점·성적</summary><table class="course-table" aria-label="충남대학교 주요 전공 수강과목"><thead><tr><th scope="col">과목명</th><th scope="col">이수학점</th><th scope="col">성적</th></tr></thead>
-<tbody><tr><th colspan="3" scope="rowgroup">2023년 1학기</th></tr>
-<tr><th scope="row">원가회계 1</th><td>3</td><td>A+</td></tr>
-<tr><th scope="row">경영과사회</th><td>3</td><td>A+</td></tr>
-<tr><th scope="row">경영정보시스템</th><td>3</td><td>B+</td></tr>
-<tr><th scope="row">마케팅조사</th><td>3</td><td>B+</td></tr>
-<tr><th scope="row">조직행위론</th><td>3</td><td>B+</td></tr>
-<tr><th scope="row">기업가정신1</th><td>3</td><td>B0</td></tr>
-</tbody>
-<tbody><tr><th colspan="3" scope="rowgroup">2023년 2학기</th></tr>
-<tr><th scope="row">글로벌경영론(영어강의)</th><td>3</td><td>A+</td></tr>
-<tr><th scope="row">운영관리</th><td>3</td><td>B+</td></tr>
-<tr><th scope="row">가격관리</th><td>3</td><td>B+</td></tr>
-<tr><th scope="row">투자론</th><td>3</td><td>B+</td></tr>
-<tr><th scope="row">조직구조론</th><td>3</td><td>B+</td></tr>
-<tr><th scope="row">금융기관론</th><td>3</td><td>B0</td></tr>
-</tbody>
-<tbody><tr><th colspan="3" scope="rowgroup">2024년 1학기</th></tr>
-<tr><th scope="row">서비스운영관리</th><td>3</td><td>A+</td></tr>
-<tr><th scope="row">원가회계2</th><td>3</td><td>A+</td></tr>
-<tr><th scope="row">회계이론</th><td>3</td><td>A+</td></tr>
-<tr><th scope="row">서비스마케팅(영어강의)</th><td>3</td><td>B+</td></tr>
-<tr><th scope="row">노사관계론</th><td>3</td><td>B+</td></tr>
-</tbody>
-<tbody><tr><th colspan="3" scope="rowgroup">2025년 1학기</th></tr>
-<tr><th scope="row">리더십</th><td>3</td><td>A+</td></tr>
-<tr><th scope="row">세무회계1</th><td>3</td><td>A0</td></tr>
-<tr><th scope="row">소비자행동론</th><td>3</td><td>B+</td></tr>
-</tbody></table></details></div></article>
-<article class="history-row" id="hnu"><p class="history-period">2018.03 — 2023.02</p><picture class="history-logo"><source media="(prefers-color-scheme: dark)" srcset="assets/organizations/hnu-mark-dark.gif"><img loading="lazy" src="assets/organizations/hnu-mark-light.png" alt="" decoding="async"></picture><div class="history-copy"><h4>한남대학교 경영학과</h4><p>중퇴 · 전공 평점 4.33 / 4.5</p><details><summary>전공 과목별 학점·성적</summary><table class="course-table" aria-label="한남대학교 주요 전공 수강과목"><thead><tr><th scope="col">과목명</th><th scope="col">이수학점</th><th scope="col">성적</th></tr></thead>
-<tbody><tr><th colspan="3" scope="rowgroup">2021년 1학기</th></tr>
-<tr><th scope="row">재무회계</th><td>3</td><td>A+</td></tr>
-<tr><th scope="row">마케팅관리</th><td>3</td><td>A+</td></tr>
-<tr><th scope="row">인적자원관리</th><td>3</td><td>B+</td></tr>
-</tbody>
-<tbody><tr><th colspan="3" scope="rowgroup">2021년 2학기</th></tr>
-<tr><th scope="row">기술경영</th><td>3</td><td>A+</td></tr>
-<tr><th scope="row">재무관리</th><td>3</td><td>A+</td></tr>
-<tr><th scope="row">비즈니스잉글리시Ⅱ</th><td>3</td><td>A+</td></tr>
-</tbody></table></details></div></article>
-</div>
-<div class="record-group"><h3>교육</h3>
-<article class="history-row" id="ssafy"><p class="history-period">2025.07 — 2026.06</p><img loading="lazy" class="history-logo" src="assets/organizations/ssafy-mark.webp" alt="" decoding="async"><div class="history-copy"><h4>삼성청년 SW·AI 아카데미 14기</h4><p>대전캠퍼스 자바 트랙 · 웹 개발 및 AI 실습</p><p>최우수 수료(상위 5% 이내) · <button type="button" class="certificate-open" aria-haspopup="dialog" aria-controls="certificate-dialog">수료증 보기</button></p></div></article>
-</div>
-<div class="record-group"><h3>활동</h3>
-<article class="history-row" id="club"><p class="history-period">2025.02 — 2025.08</p><img loading="lazy" class="history-logo" src="assets/organizations/likelion.svg" alt="" decoding="async"><div class="history-copy"><h4>멋쟁이사자처럼 13기</h4><p>충남대학교 백엔드 트랙 · 정기 세션 진행 및 코드 리뷰</p></div></article>
-<article class="history-row" id="cafe"><p class="history-period">2022.02 — 2025.05</p><img loading="lazy" class="history-logo" src="assets/organizations/guns-up-cafe.webp" alt="" decoding="async"><div class="history-copy"><h4>건즈업 모바일 커뮤니티 운영</h4><p>네이버 카페 개설·운영 · 최대 회원 약 9,000명</p></div></article>
-</div>
-<div class="record-group"><h3>병역</h3>
-<article class="history-row" id="service"><p class="history-period">2019.05 — 2021.03</p><img loading="lazy" class="history-logo" src="assets/organizations/17th-fighter-wing.webp" alt="" decoding="async"><div class="history-copy"><h4>공군 제17전투비행단</h4><p>군사경찰 · 병장 만기 전역</p><p class="service-honor"><strong>공군작전사령관상</strong> · 공용화기 사격대회 K-6 부문 전국 1위</p></div></article>
-</div>
-<div class="record-group"><h3 id="cert-list">자격·어학</h3>
-<article class="qualification" id="cert-adsp"><h4>ADsP <span>데이터분석 준전문가</span></h4><div class="qualification-meta"><span>한국데이터산업진흥원</span><time datetime="2025-03-21">2025.03.21</time></div></article>
-<article class="qualification" id="cert-sqld"><h4>SQLD <span>SQL 개발자</span></h4><div class="qualification-meta"><span>한국데이터산업진흥원</span><time datetime="2024-12-13">2024.12.13</time></div></article>
-<article class="qualification" id="cert-opic"><h4>OPIc <span>영어 · IM1</span></h4><div class="qualification-meta"><span>ACTFL</span><time datetime="2026-01-18">2026.01.18</time></div></article>
-</div>
-</div></div></section>
-    <section id="credentials" class="paper content honors" aria-labelledby="honors-title"><div class="wrap section-layout">
-<h2 id="honors-title">수상</h2>
-<div>
-<div class="award-year"><h3>2026</h3><div><div class="award-event"><article class="award-entry"><h4>대전지방고용노동청장상</h4><p>삼성청년 SW·AI 아카데미 대전 지역 우수 수료생 선정</p></article>
-<div class="issuer"><span>대전지방고용노동청</span><time datetime="2026-06-30">2026.06.30</time></div></div>
-<div class="award-event"><article class="award-entry"><h4>삼성전자 VD·네트워크사업부 연계 프로젝트 우수상</h4><p><a href="#rf">기지국 RU의 RF 시험 데이터 중앙화</a> · 최종 3위</p></article>
-<div class="issuer"><span>삼성전자</span><time datetime="2026-04-03">2026.04.03</time></div></div></div></div>
-<div class="award-year"><h3>2025</h3><div><div class="award-event"><article class="award-entry"><h4>삼성청년 SW·AI 아카데미 프로젝트 최우수상</h4><p><a href="#dash">알고리즘 학습 플랫폼 대시허브</a> · 대전 3반 1위</p></article>
-<article class="award-entry"><h4>삼성청년 SW·AI 아카데미 성적우수상</h4><p>1학기 코딩 집중과정 종합성적 대전 3반 1위</p></article>
-<div class="issuer"><span>삼성전자</span><time datetime="2025-12-26">2025.12.26</time></div></div></div></div>
-<div class="award-year"><h3>2024</h3><div><div class="award-event"><article class="award-entry"><h4>재정 데이터 분석 미니 프로젝트 최우수상</h4><p>개인형 이동장치 교통사고 취약지역 선정 및 예산 배분 방안 제안 · 1위</p></article>
-<div class="issuer"><span>한국재정정보원</span><time datetime="2024-12-06">2024.12.06</time></div></div></div></div>
-</div></div></section>
-  <dialog id="certificate-dialog" class="certificate-dialog" aria-labelledby="certificate-title"><div class="certificate-toolbar"><h2 id="certificate-title">SSAFY 14기 수료증</h2><form method="dialog"><button type="submit" autofocus>닫기</button></form></div><div class="certificate-pages" tabindex="0" role="region" aria-label="수료증과 교과목 이수내역"><img data-src="assets/credentials/ssafy-certificate.webp" width="1191" height="1684" alt="SSAFY 14기 수료증. 유승준, 1,628시간 이수, 최우수 등급(상위 5% 이내).">
-<img data-src="assets/credentials/ssafy-course-record.webp" width="1192" height="1684" alt="교과목 이수내역. 1학기 코딩 집중교육 828시간, 2학기 심화 프로젝트 800시간."></div></dialog>
+
+    <section id="timeline" class="timeline dark" aria-labelledby="timeline-title">
+      <div class="wrap">
+        <div class="chron-head">
+          <div>
+            <h2 id="timeline-title" lang="en">Timeline</h2>
+            <p class="as-of">2026년 12월 기준</p>
+          </div>
+          <div class="range-options" hidden role="group" aria-label="타임라인 범위">
+            <button type="button" aria-controls="all-range" data-range="main" aria-pressed="true">주요 활동</button>
+            <button type="button" aria-controls="all-range" data-range="full" aria-pressed="false">전체 이력</button>
+          </div>
+        </div>
+        <div class="period-panel" id="all-range" data-origin="2015-01" data-end="2026-12" data-main-origin="2022-02" data-main-split="2024-11">
+          <ol class="chron-events">
+            <li data-full-only class="tone-school secondary-event earlier-event" data-start="2015-03" data-end="2018-02">
+              <div class="row-name"><small>학력</small><strong>세광고등학교</strong>
+              </div>
+              <span class="row-date">2015.03 — 2018.02</span>
+            </li>
+            <li data-full-only class="tone-university earlier-event" data-start="2018-03" data-end="2023-02">
+              <a class="row-name" href="#hnu"><small>학력</small><strong>한남대학교 경영학과 <b aria-hidden="true">↘</b></strong></a>
+              <span class="row-date">2018.03 — 2023.02</span>
+            </li>
+            <li data-full-only class="tone-service secondary-event earlier-event" data-start="2019-05" data-end="2021-03">
+              <a class="row-name" href="#service"><small>병역</small><strong>공군 병장 전역 <b aria-hidden="true">↘</b></strong></a>
+              <span class="row-date">2019.05 — 2021.03</span>
+            </li>
+            <li class="tone-cafe" data-start="2022-02" data-end="2025-05">
+              <a href="#cafe" class="row-name"><small>활동</small><strong>건즈업 모바일 카페 개설·운영 <b aria-hidden="true">↘</b></strong></a>
+              <span class="row-date">2022.02 — 2025.05</span>
+            </li>
+            <li data-full-only class="tone-degree" data-start="2023-03" data-end="2025-08">
+              <a class="row-name" href="#cnu"><small>학력</small><strong>충남대학교 경영학과 <b aria-hidden="true">↘</b></strong></a>
+              <span class="row-date">2023.03 — 2025.08</span>
+            </li>
+            <li class="tone-activity secondary-event" data-start="2024-11" data-ongoing>
+              <a href="#writing" class="row-name"><small>활동</small><strong>기술 블로그 <b aria-hidden="true">↘</b></strong></a>
+              <span class="row-date">2024.11 — 현재</span>
+            </li>
+            <li class="tone-activity" data-start="2025-02" data-end="2025-08">
+              <a href="#club" class="row-name"><small>활동</small><strong>멋쟁이사자처럼 13기 <b aria-hidden="true">↘</b></strong></a>
+              <span class="row-date">2025.02 — 2025.08</span>
+            </li>
+            <li class="tone-training" data-start="2025-07" data-end="2026-06">
+              <a class="row-name" href="#ssafy"><small>교육</small><strong>삼성 청년 SW·AI 아카데미 14기 <b aria-hidden="true">↘</b></strong></a>
+              <span class="row-date">2025.07 — 2026.06</span>
+            </li>
+            <li class="tone-project featured-event" data-start="2025-11" data-end="2026-04">
+              <a href="#dash" class="row-name"><small>프로젝트</small><strong>대시허브 <b aria-hidden="true">↘</b></strong></a>
+              <span class="row-date">2025.11 — 2026.04</span>
+            </li>
+            <li class="tone-project featured-event" data-start="2026-02" data-end="2026-05">
+              <a href="#rf" class="row-name"><small>프로젝트</small><strong>기지국 RF 시험 데이터 통합 <b aria-hidden="true">↘</b></strong></a>
+              <span class="row-date">2026.02 — 2026.05</span>
+            </li>
+            <li class="tone-work featured-event" data-start="2026-06" data-end="2026-12">
+              <a href="#coach" class="row-name"><small>경력</small><strong>멀티캠퍼스 AI 실습코치 <b aria-hidden="true">↘</b></strong></a>
+              <span class="row-date">2026.06 — 2026.12</span>
+            </li>
+            <li class="tone-project featured-event" data-start="2026-09" data-ongoing>
+              <a href="#nookeep" class="row-name"><small>프로젝트</small><strong>누킵 Nookeep <b aria-hidden="true">↘</b></strong></a>
+              <span class="row-date">2026.09 — 현재</span>
+            </li>
+            <li class="tone-project" data-start="2026-10" data-end="2026-11">
+              <a href="#consult" class="row-name"><small>프로젝트</small><strong>실업급여 상담 AI <b aria-hidden="true">↘</b></strong></a>
+              <span class="row-date">2026.10 — 2026.11</span>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+    <dialog id="certificate-dialog" class="certificate-dialog" aria-labelledby="certificate-title">
+      <div class="certificate-toolbar">
+        <h2 id="certificate-title">SSAFY 14기 수료증</h2><form method="dialog"><button type="submit" autofocus>닫기</button></form>
+      </div>
+      <div class="certificate-pages" tabindex="0" role="region" aria-label="수료증과 교과목 이수내역"><img data-src="assets/credentials/ssafy-certificate.webp" width="1191" height="1684" alt="SSAFY 14기 수료증. 유승준, 1,628시간 이수, 최우수 등급(상위 5% 이내).">
+        <img data-src="assets/credentials/ssafy-course-record.webp" width="1192" height="1684" alt="교과목 이수내역. 1학기 코딩 집중교육 828시간, 2학기 심화 프로젝트 800시간.">
+      </div>
+    </dialog>
   </main>
   <svg class="icon-bank" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
     <defs><mask id="pixel-shore-mask" maskUnits="userSpaceOnUse" x="0" y="0" fill="#fff" mask-type="alpha">

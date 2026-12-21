@@ -1,40 +1,14 @@
-function animateIntroLead() {
-  const lead = document.querySelector('.intro-copy .lead');
-  if (!lead || !window.Splitting || !matchMedia('(prefers-reduced-motion: no-preference)').matches) return;
-
-  const visual = document.createElement('span');
-  visual.append(...Array.from(lead.childNodes, node => node.cloneNode(true)));
-  visual.setAttribute('aria-hidden', 'true');
-  const [{ chars }] = Splitting({ target: visual, by: 'chars' });
-  const original = document.createElement('span');
-  original.className = 'visually-hidden';
-  original.append(...lead.childNodes);
-  lead.append(original, visual);
-
-  chars.at(-1).addEventListener('animationend', () => {
-    lead.replaceChildren(...original.childNodes);
-  }, { once: true });
-}
-animateIntroLead();
-
 const mobileLayout = matchMedia('(max-width: 760px)');
 
 function initNavigation() {
   const menu = document.getElementById('main-menu');
   const toggle = document.querySelector('.menu-toggle');
-  const projectHeading = document.querySelector('.project-heading');
-  const projectIndex = projectHeading.querySelector('.project-index');
   function setOpen(open) {
     menu.classList.toggle('expanded', open);
     toggle.setAttribute('aria-expanded', String(open));
     toggle.querySelector('span').textContent = open ? '−' : '+';
   }
-  function placeProjectLinks() {
-    setOpen(false);
-    (mobileLayout.matches ? menu : projectHeading).append(projectIndex);
-  }
-  placeProjectLinks();
-  mobileLayout.addEventListener('change', placeProjectLinks);
+  matchMedia('(max-width: 1000px)').addEventListener('change', () => setOpen(false));
   toggle.addEventListener('click', event => {
     const open = !menu.classList.contains('expanded');
     setOpen(open);
@@ -55,71 +29,76 @@ function initNavigation() {
 }
 initNavigation();
 
-function initCaseLinks() {
-  const topics = document.querySelector('#approach .topics');
-  const links = new Map([...topics.querySelectorAll('a')].map(link => [link.hash, link]));
-  for (const hash of links.keys()) {
-    document.getElementById(hash.slice(1))?.classList.add('case-target');
-  }
-  const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
-  let arrival;
+function initCaseNavigation() {
+  const toggle = document.querySelector('.menu-toggle');
+  const inPageLinks = [...document.querySelectorAll('a[href^="#"]')];
 
-  function reveal(hash, focus = false) {
-    const target = document.getElementById(hash.slice(1));
+  function reveal(detail, target) {
+    detail.open = true;
+    const summary = detail.querySelector('summary');
+    const title = detail.closest('.project-case')?.querySelector('h3');
+    // Keep the title in view unless the link points well into a long case.
+    const offset = target.getBoundingClientRect().top - summary.getBoundingClientRect().top;
+    const start = offset > innerHeight / 2 ? target : summary;
+    if (start !== summary) start.tabIndex = -1;
+    start.focus({preventScroll:true});
+    start.scrollIntoView({block:'start', behavior:'instant'});
+    // On short two-column cases the sticky title can stop behind the menu.
+    if (title && start === summary) {
+      const gap = summary.getBoundingClientRect().top - title.getBoundingClientRect().top;
+      if (gap > 0 && gap < 100) scrollBy({top:-gap, behavior:'instant'});
+    }
+  }
+
+  function followFragment() {
+    const target = document.getElementById(location.hash.slice(1));
+    const detail = target?.closest('details');
+    if (detail) reveal(detail, target);
+  }
+
+  document.addEventListener('click', event => {
+    if (event.defaultPrevented || event.button || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    const link = event.target.closest('a[href^="#"]');
+    const target = link && document.getElementById(link.hash.slice(1));
     if (!target) return;
     const detail = target.closest('details');
-    if (detail) detail.open = true;
-    if (!links.has(hash)) return;
-
-    if (focus) {
-      const destination = target.matches('details') ? target.querySelector('summary') : target;
-      if (destination === target) destination.tabIndex = -1;
-      destination.focus({preventScroll:true});
+    if (link.hash !== location.hash) {
+      // A reader may have scrolled far beyond the current fragment.
+      const origin = link.closest('#main-menu') && toggle.offsetWidth ? toggle : link;
+      history.replaceState({readingY:scrollY, origin:inPageLinks.indexOf(origin)}, '');
     }
-    // Keep the parent heading visible when the expanded case fits on screen.
-    const room = innerHeight - document.querySelector('.mast-inner').offsetHeight - 40;
-    const start = detail && detail.offsetHeight <= room ? detail : target;
-    start.scrollIntoView({block:'start', behavior:'instant'});
-
-    if (reducedMotion.matches) return;
-    const heading = target.querySelector(':scope > b, :scope > h5, :scope > summary h5') || target;
-    const dark = target.closest('.dark') || matchMedia('(prefers-color-scheme: dark)').matches;
-    const accent = dark ? '#9ad6ac' : '#347454';
-    arrival?.cancel();
-    arrival = heading.animate([
-      {color:accent}, {color:accent, offset:.22}, {color:getComputedStyle(heading).color}
-    ], {duration:1050, easing:'ease-out'});
-  }
-
-  topics.addEventListener('click', event => {
-    const link = event.target.closest('a');
-    if (!link || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    if (!detail) return;
     event.preventDefault();
-    history.replaceState({caseLink:link.hash, readingY:scrollY}, '', '#approach');
-    history.pushState(null, '', link.hash);
-    reveal(link.hash, true);
+    if (link.hash !== location.hash) history.pushState(null, '', link.hash);
+    reveal(detail, target);
+  });
+
+  window.addEventListener('popstate', ({state}) => {
+    if (!Number.isFinite(state?.readingY)) return;
+    // Native fragment scrolling can run after popstate.
+    requestAnimationFrame(() => {
+      const link = inPageLinks[state.origin] || toggle;
+      link.focus({preventScroll:true});
+      scrollTo({top:state.readingY, behavior:'instant'});
+    });
   });
   window.addEventListener('hashchange', () => {
-    const state = history.state;
-    if (location.hash === '#approach' && Number.isFinite(state?.readingY)) {
-      links.get(state.caseLink)?.focus({preventScroll:true});
-      scrollTo({top:state.readingY, behavior:'instant'});
-    } else {
-      reveal(location.hash);
-    }
+    if (!Number.isFinite(history.state?.readingY)) followFragment();
   });
-  if (location.hash) reveal(location.hash);
+  if (location.hash) window.addEventListener('load', () => requestAnimationFrame(followFragment), {once:true});
 }
 
 function initReadingProgress() {
   const menu = [...document.querySelectorAll('#main-menu > a')];
   const sections = menu.map(link => document.getElementById(link.hash.slice(1)));
+  const darkSections = sections.filter(section => section.classList.contains('dark'));
   const ruler = document.querySelector('.section-ruler');
   const bar = document.querySelector('.reading-progress');
   const page = document.scrollingElement;
   const ticks = menu.map(link => {
     const tick = document.createElement('a');
     tick.href = link.hash;
+    tick.lang = link.lang;
     const label = document.createElement('span');
     label.textContent = link.textContent;
     tick.append(label);
@@ -138,9 +117,13 @@ function initReadingProgress() {
     bar.setAttribute('aria-valuenow', String(Math.round(fraction * 100)));
 
     const starts = sections.map(section => section.getBoundingClientRect().top + top - 110);
+    const track = ruler.getBoundingClientRect();
+    const darkAreas = track.height ? darkSections.map(section => section.getBoundingClientRect()) : [];
     starts[0] = 0;
-    const active = fraction === 1 ? sections.length - 1 : Math.max(0, starts.findLastIndex(start => start <= top));
+    const active = top >= range - 1 ? sections.length - 1 : Math.max(0, starts.findLastIndex(start => start <= top));
     for (let i = 0; i < ticks.length; i++) {
+      const y = track.top + (i + .5) * track.height / ticks.length;
+      ticks[i].classList.toggle('on-dark', darkAreas.some(rect => y >= rect.top && y < rect.bottom));
       for (const link of [menu[i], ticks[i]]) {
         if (i === active) link.setAttribute('aria-current', 'location');
         else link.removeAttribute('aria-current');
@@ -308,45 +291,6 @@ function initTimeline() {
 }
 initTimeline();
 
-function initMappingThreshold() {
-  const gauge = document.querySelector('.gauge');
-  const slider = gauge.querySelector('input');
-  const output = gauge.querySelector('output');
-  const explanation = gauge.querySelector('#explain');
-  const samples = gauge.querySelectorAll('[data-score]');
-  const presets = gauge.querySelectorAll('[data-cut]');
-  const min = Number(slider.min);
-  const span = Number(slider.max) - min;
-  const position = value => (value - min) / span * 100 + '%';
-  for (const sample of samples) sample.style.setProperty('--point', position(sample.dataset.score));
-
-  function update() {
-    const value = slider.valueAsNumber;
-    gauge.style.setProperty('--x', position(value));
-    output.value = (value / 10000).toFixed(4);
-    slider.setAttribute('aria-valuetext', output.value);
-    for (const sample of samples) sample.classList.toggle('off', value > Number(sample.dataset.score));
-    for (const preset of presets) preset.setAttribute('aria-pressed', String(preset.dataset.cut === slider.value));
-    if (!gauge.querySelector('.good.off')) {
-      explanation.textContent = '두 항목 모두 자동으로 연결됩니다. 잘못된 연결도 통과합니다.';
-    } else if (!gauge.querySelector('.bad.off')) {
-      explanation.textContent = '올바른 연결만 탈락했습니다. 잘못된 연결은 여전히 통과합니다.';
-    } else {
-      explanation.textContent = '오류를 걸렀지만 올바른 연결까지 보류됩니다.';
-    }
-  }
-  slider.addEventListener('input', update);
-  for (const preset of presets) {
-    preset.addEventListener('click', () => {
-      slider.value = preset.dataset.cut;
-      update();
-    });
-  }
-  update();
-}
-initMappingThreshold();
-initCaseLinks();
-
 function initPostCarousel() {
   const strip = document.getElementById('post-strip');
   const controls = document.querySelector('.post-actions');
@@ -468,7 +412,7 @@ function renderPixelEdge(shore) {
         }
       }
     }
-    // The mask only defines geometry. The body and footer supply the visible colors.
+    // The mask only defines geometry. The timeline and footer supply the visible colors.
     mask.setAttribute('width', width);
     mask.setAttribute('height', footerHeight);
     footerArea.setAttribute('y', height);
@@ -588,6 +532,12 @@ certificateDialog.addEventListener('click', event => {
 
 
 function initProjectStacks() {
+  const techLists = document.querySelectorAll('.project-tech');
+  function setTechLayout() {
+    for (const list of techLists) list.open = !mobileLayout.matches;
+  }
+  setTechLayout();
+  mobileLayout.addEventListener('change', setTechLayout);
   let active = null;
   let pinned = false;
 
@@ -696,12 +646,22 @@ function initProjectGallery(gallery) {
   function syncView() {
     const source = images[current];
     const viewImage = viewer.querySelector('.gallery-view-image');
+    viewImage.parentElement.scrollTo(0, 0);
     viewImage.src = source.dataset.fullSrc || source.currentSrc || source.src;
     viewImage.alt = source.alt;
     viewer.querySelector('.gallery-view-bar strong').textContent = caption.textContent;
     viewer.querySelector('.gallery-view-count').textContent = counter.textContent;
   }
   if (viewer) {
+    const frame = viewer.querySelector('.dash-view-frame');
+    const zoom = viewer.querySelector('.gallery-zoom');
+    function setZoom(enabled) {
+      frame.classList.toggle('is-zoomed', enabled);
+      zoom.setAttribute('aria-pressed', String(enabled));
+      zoom.textContent = enabled ? '전체' : '확대';
+      frame.scrollTo(0, 0);
+    }
+    zoom.addEventListener('click', () => setZoom(!frame.classList.contains('is-zoomed')));
     expand.hidden = false;
     expand.addEventListener('click', () => {
       syncView();
@@ -719,10 +679,12 @@ function initProjectGallery(gallery) {
     });
     viewer.addEventListener('keydown', event => {
       if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
+      if (event.target === frame && frame.scrollWidth > frame.clientWidth) return;
       event.preventDefault();
       advance(event.key === 'ArrowLeft' ? -1 : 1);
     });
     viewer.addEventListener('close', () => {
+      setZoom(false);
       expand.focus({preventScroll:true});
       schedule();
     });
@@ -824,4 +786,4 @@ function initStoreStrip(figure) {
 }
 document.querySelectorAll('.nook-strip').forEach(initStoreStrip);
 
-
+initCaseNavigation();
