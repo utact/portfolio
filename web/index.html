@@ -79,12 +79,12 @@
           </section>
           <section>
             <h3>AI에 맡길 일과 검증 기준을 정합니다</h3>
-            <p>기지국 시험 결과표 이미지를 축소하자 <a href="#rf-vision">AI가 측정값을 잘못 읽었습니다</a>. 숫자 한 자리로 합격 여부가 달라질 수 있어 이미지 인식을 제외하고 엑셀 셀에서 값을 직접 읽었습니다.</p>
-            <p>멀티캠퍼스 AI 실습코치로 일하며 공지 플러그인의 요구사항 12개를 <a href="#plugin-team">검증 시나리오 22개</a>로 정리했습니다. AI에 구현을 맡긴 뒤 같은 기준으로 코드를 검토했습니다.</p>
+            <p>기지국 RF 시험 결과표 이미지를 축소하자 <a href="#rf-vision">AI가 측정값을 잘못 읽었습니다</a>. 숫자 한 자리로 합격 여부가 달라질 수 있어 이미지 인식을 제외하고 엑셀 셀에서 값을 직접 읽었습니다.</p>
+            <p>멀티캠퍼스 AI 실습코치로 일하며 Mattermost 정기 공지 플러그인의 요구사항 12개를 <a href="#plugin-team">검증 시나리오 22개</a>로 정리했습니다. AI에 구현을 맡긴 뒤 같은 기준으로 코드를 검토했습니다.</p>
           </section>
           <section>
             <h3>AI 에이전트의 참고 문서를 검증하고 권한을 제한합니다</h3>
-            <p>Mattermost 공지 플러그인의 채널당 공지 한도는 에이전트가 참고하는 운영 문서에도 적혀 있습니다. <a href="#agent-check">코드와 문서의 값이 다르면</a> CI 검사가 실패하도록 했습니다.</p>
+            <p>Mattermost 정기 공지 플러그인의 채널당 공지 한도는 에이전트가 참고하는 운영 문서에도 적혀 있습니다. <a href="#agent-check">코드와 문서의 값이 다르면</a> CI 검사가 실패하도록 했습니다.</p>
             <p>실업급여 상담 AI를 개발하며 자동 검사와 사람의 검토를 구분했습니다. 에이전트가 법령 문서에 ‘검토 완료’를 표시하려 하면 <a href="#consult-review-hook">Claude Code 훅이 편집을 차단합니다</a>.</p>
           </section>
         </div>
@@ -96,7 +96,7 @@
         <h2 id="work-title" class="project-heading" lang="en">Team Projects</h2>
 
         <article class="project-case" id="rf" aria-labelledby="rf-title">
-          <p class="project-kicker">삼성전자 네트워크사업부 연계 · 교육생 6인 팀</p>
+          <p class="project-kicker">삼성전자 네트워크사업부 연계 프로젝트</p>
           <div class="project-columns">
             <div class="project-text-column">
               <header class="project-intro">
@@ -105,8 +105,8 @@
                 <p class="project-lead">엔지니어의 입력 부담을 줄이기 위해 기존 엑셀 양식에 맞춰 파서를 개발하고 사내 시스템의 기록은 API로 수집했습니다. 이미지 인식 모델이 숫자를 잘못 읽어 시험 조건과 측정값을 셀에서 읽을 수 있는 양식만 지원했습니다.</p>
                 <p class="project-lead">기록을 제공한 엔지니어도 데이터를 바로 활용할 수 있도록 부서별 비교 화면을 제안했습니다. 시연 후 한 제품의 전체 이력을 보고 싶다는 요청에 따라 세 부서의 기록을 제품 ID로 연결했습니다.</p>
                 <dl class="project-facts">
-                  <div><dt>기간</dt><dd>2026.02 — 2026.05</dd></div>
-                  <div><dt>참여</dt><dd>3개월 현장 상주</dd></div>
+                  <div><dt>개발</dt><dd>2026.02 — 2026.05</dd></div>
+                  <div><dt>참여</dt><dd>교육생 6인 팀 · 3개월 현장 상주</dd></div>
                   <div><dt>역할</dt><dd>팀장 · 백엔드 · AI</dd></div>
                   <div><dt>수상</dt><dd><a href="#rf-award">삼성전자 연계 프로젝트 우수상 · 3위</a></dd></div>
                 </dl>
@@ -274,7 +274,7 @@
         </article>
 
         <article class="project-case" id="dash" aria-labelledby="dash-title">
-          <p class="project-kicker">알고리즘 스터디 플랫폼</p>
+          <p class="project-kicker">알고리즘 스터디 서비스</p>
           <div class="project-columns">
             <div class="project-text-column">
               <header class="project-intro">
@@ -562,7 +562,7 @@
           <section class="career-feature project-coaching" id="project-coaching" aria-labelledby="coaching-title">
             <header>
               <h4 id="coaching-title"><span id="project-reviews">프로젝트 코칭</span></h4>
-              <p class="feature-scope">5개월간 세 차례에 걸쳐 프로젝트 30개의 기획과 설계를 검토했습니다. 다음은 각 팀에 제안한 개선안입니다.</p>
+              <p class="feature-scope">프로젝트 30개 기획·설계 검토 및 개선안 제안</p>
             </header>
             <div class="coaching-list">
               <details class="career-fold">
@@ -590,14 +590,14 @@
           <section class="career-feature technical-session" aria-labelledby="nl2sql-session">
             <header class="session-heading">
               <div>
-                <h4 id="nl2sql-session">SQL이 안전해도 답은 틀릴 수 있습니다</h4>
-                <p class="feature-scope">교육생 50명 대상 NL2SQL 기술 세션 · 합성 데이터 시연</p>
+                <h4 id="nl2sql-session">NL2SQL 기술 세션</h4>
+                <p class="feature-scope">교육생 50명 대상 · 합성 데이터 시연</p>
               </div>
               <a class="session-source" href="https://github.com/utact/nl2sql" target="_blank" rel="noopener noreferrer" aria-label="GitHub에서 NL2SQL 예제 코드 보기"><svg class="link-icon" aria-hidden="true"><use href="#icon-github"></use></svg>예제 코드</a>
             </header>
             <div class="session-layout">
               <div class="session-copy">
-                <p>생산 라인 L2 담당자의 질문에는 라인명이 빠져 있었습니다. 시연에서는 L2만 집계한 쿼리와 전체 라인을 집계한 쿼리 모두 보안 검사를 통과했습니다.</p>
+                <p><strong>SQL이 안전해도 답은 틀릴 수 있습니다.</strong> 생산 라인 L2 담당자의 질문에는 라인명이 빠져 있었습니다. 시연에서는 L2만 집계한 쿼리와 전체 라인을 집계한 쿼리 모두 보안 검사를 통과했습니다.</p>
                 <p>‘외경 6건’이라는 답만으로는 어느 쪽인지 알 수 없습니다. 그래서 결과 위에 <strong>어느 라인에서 무엇을 한 건으로 셌는지</strong> 표시합니다.</p>
                 <p>담당 라인은 로그인 세션에서 가져오고, 불합격 건수는 시맨틱 레이어에 정의한 규칙에 따라 집계합니다. 사용자는 표시된 조건을 보고 질문을 고칠 수 있습니다.</p>
                 <p>로그인 정보로 확인할 수 없는 조건은 사용자에게 되묻는 방안을 제안했습니다.</p>
@@ -625,7 +625,7 @@
         <h2 id="solo-title" class="project-heading" lang="en">Solo Projects</h2>
 
         <article class="project-case" id="consult" aria-labelledby="consult-title">
-          <p class="project-kicker">Korean Employment Ontology</p>
+          <p class="project-kicker">고용보험 법령 기반 챗봇</p>
           <div class="project-columns">
             <div class="project-text-column">
               <header class="project-intro">
@@ -633,8 +633,8 @@
                 <p class="project-lead">근무 조건은 그대로 두고 이직일만 구직급여 상한액 개정 전후로 바꿔 물었습니다. 기존 상담 AI는 두 경우 모두 같은 금액을 안내했습니다.</p>
                 <p class="project-lead">이직 당시의 법령을 찾아 답하는 챗봇을 만들었습니다. 근로시간과 적용률이 모두 틀려도 같은 금액이 나올 수 있어, 계산에 쓴 값이 질문과 근거 조문에 맞는지도 검증했습니다.</p>
                 <dl class="project-facts">
-                  <div><dt>개발</dt><dd>2026.10 — 2026.11</dd></div>
-                  <div><dt>상태</dt><dd>1인 개발 · 프로토타입 · 개발 보류</dd></div>
+                  <div><dt>개발</dt><dd>2026.10 — 2026.11 · 1인 개발</dd></div>
+                  <div><dt>상태</dt><dd>프로토타입 · 개발 보류</dd></div>
                   <div><dt>근거 검색</dt><dd>SPARQL 질의 27개 모두에서 기대한 조문 확인</dd></div>
                 </dl>
                 <div class="source-links">
@@ -722,7 +722,7 @@
                   </div>
                 </details>
                 <details class="project-detail">
-                  <summary><span>인용 검증</span><span class="detail-preview">인용이 틀리면 어디까지 답할 수 있을까?</span></summary>
+                  <summary><span>인용 검증</span><span class="detail-preview">인용 오류가 있을 때 답변을 보류하는 기준</span></summary>
                   <div class="detail-copy">
                     <ul class="case-list">
                       <li id="citation"><b>오류가 있는 문단과 결론의 관계</b>첫 문단의 인용이 틀리면 답변 전체를 보류합니다. 뒤 문단에 오류가 있으면 그 문단을 빼고 원문을 다시 확인합니다. 결론에 필요한 조건과 예외가 모두 남아 있어야 답변합니다. <a href="https://github.com/utact/kr-employment-ontology/commit/f7770107549a72893b84bb36cbc844dff1e3178d" target="_blank" rel="noopener noreferrer" class="implementation-link">구현과 테스트 ↗</a></li>
@@ -731,7 +731,7 @@
                   </div>
                 </details>
                 <details class="project-detail">
-                  <summary><span>답변 비교</span><span class="detail-preview">법령 위키를 참고하면 답변이 달라질까?</span></summary>
+                  <summary><span>답변 비교</span><span class="detail-preview">법령 위키 사용 여부에 따른 답변 차이</span></summary>
                   <div class="detail-copy">
                     <p>고용노동부 1350 공개 상담 질문 389건을 비식별화해 다시 썼습니다. 같은 내용의 질문과 후속 질문을 한 묶음으로 유지한 채 개발용과 평가용으로 나눴습니다.</p>
                     <dl class="evidence">
@@ -746,11 +746,11 @@
         </article>
 
         <article class="project-case" id="nookeep" aria-labelledby="nookeep-title">
-          <p class="project-kicker">사진 다이어리</p>
+          <p class="project-kicker">사진 다이어리 앱</p>
           <div class="project-columns">
             <div class="project-text-column">
               <header class="project-intro">
-                <h3 id="nookeep-title">누킵 Nookeep</h3>
+                <h3 id="nookeep-title">누킵</h3>
                 <p class="project-lead">긴 글을 쓰기 부담스러운 날에도 사진 한 장으로 일기를 남기는 앱입니다. 사진 속 사물을 스티커로 만들어 ‘오늘의 상자’에 모으거나 편지를 꾸며 보낼 수 있습니다.</p>
                 <p class="project-lead">자동으로 오려 낸 스티커에 원하는 부분이 빠지기도 했습니다. Android 9 이상에서는 손가락으로 빠진 부분을 칠해 복원할 수 있습니다.</p>
                 <p class="project-lead">편지를 보내다 연결이 끊기면 같은 요청 키로 재시도합니다. 서버는 같은 편지를 한 번만 접수합니다.</p>
@@ -861,7 +861,7 @@
               <div class="history-copy">
                 <h4>삼성 청년 SW·AI 아카데미 14기</h4>
                 <p>대전캠퍼스 Java 트랙 · 웹 개발 및 AI 실습</p>
-                <p>입과생 1,000명 중 36명 선발 · <a href="#rf">삼성전자 연계 프로젝트</a></p>
+                <p>삼성전자 연계 프로젝트 선발(입과생 1,000명 중 36명) · <a href="#rf">기지국 RF 시험 데이터 통합</a></p>
                 <p>최우수 수료(상위 5% 이내) · <button type="button" class="certificate-open" aria-haspopup="dialog" aria-controls="certificate-dialog">수료증 보기</button></p>
                 <p><a href="#ssafy-award">대전지방고용노동청장상</a></p>
               </div>
@@ -950,8 +950,8 @@
             <article class="history-row" id="cafe">
               <p class="history-period">2022.02 — 2025.05</p><img loading="lazy" class="history-logo" src="assets/organizations/guns-up-cafe.webp" alt="" decoding="async">
               <div class="history-copy">
-                <h4>건즈업 모바일 커뮤니티 운영</h4>
-                <p>네이버 카페 개설·운영 · 최대 회원 약 9,000명</p>
+                <h4>건즈업 모바일 카페 개설·운영</h4>
+                <p>네이버 카페 · 최대 회원 약 9,000명</p>
               </div>
             </article>
           </div>
@@ -1026,7 +1026,7 @@
 
                 <article class="award-entry" id="dash-award">
                   <h4>삼성 청년 SW·AI 아카데미 프로젝트 최우수상</h4>
-                  <p><a href="#dash">알고리즘 학습 플랫폼 대시허브</a> · 대전 3반 1위</p>
+                  <p><a href="#dash">알고리즘 스터디 서비스 대시허브</a> · 대전 3반 1위</p>
                 </article>
 
                 <article class="award-entry">
@@ -1210,7 +1210,7 @@
               <span class="row-date">2026.06 — 2026.12</span>
             </li>
             <li class="tone-project featured-event" data-start="2026-09" data-ongoing>
-              <a href="#nookeep" class="row-name"><small>프로젝트</small><strong>누킵 Nookeep <b aria-hidden="true">↘</b></strong></a>
+              <a href="#nookeep" class="row-name"><small>프로젝트</small><strong>누킵 <b aria-hidden="true">↘</b></strong></a>
               <span class="row-date">2026.09 — 현재</span>
             </li>
             <li class="tone-project" data-start="2026-10" data-end="2026-11">
