@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#191919" media="(prefers-color-scheme: dark)">
+  <title>실업급여 상담 AI — 유승준</title>
+  <meta name="description" content="이직일에 맞는 법령을 찾아 수급 요건과 예상 금액을 안내하는 챗봇입니다.">
+  <link rel="canonical" href="https://utact.github.io/portfolio/web/consult.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:url" content="https://utact.github.io/portfolio/web/consult.html">
+  <meta property="og:title" content="실업급여 상담 AI — 유승준">
+  <meta property="og:image" content="https://utact.github.io/portfolio/web/assets/profile/utact-share.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="흰 배경에 나란히 놓인 u. 아이콘과 검은색 utact. 로고">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="실업급여 상담 AI — 유승준">
+  <meta name="twitter:image" content="https://utact.github.io/portfolio/web/assets/profile/utact-share.png">
+  <meta name="twitter:image:alt" content="흰 배경에 나란히 놓인 u. 아이콘과 검은색 utact. 로고">
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/project.css">
+  <script defer src="scripts/project.js"></script>
+</head>
+<body>
+  <span id="new-tab" hidden>새 탭에서 열림</span>
+  <a class="skip" href="#story">본문으로 건너뛰기</a>
+  <header class="mast">
+    <div class="mast-inner">
+      <a class="signature" href="index.html" aria-label="유승준 소개">utact<span>.</span></a>
+      <a class="back" href="index.html#consult">← 프로젝트 목록</a>
+      <a class="resume" href="assets/profile/resume.pdf" target="_blank" rel="noopener noreferrer" aria-label="이력서 PDF 새 탭에서 열기">이력서 PDF<svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+    </div>
+  </header>
+  <main class="wrap" id="story">
+    <header class="overview">
+      <div>
+        <p class="category">개인 프로젝트</p>
+        <h1>실업급여 상담 AI</h1>
+        <ul class="facts" aria-label="프로젝트 정보">
+          <li><svg role="img" aria-label="기간" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4m8-4v4"/></svg>2026.10 — 2026.11</li>
+          <li><svg role="img" aria-label="개발 인원" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2 20v-1a6 5 0 0 1 6-5h2a6 5 0 0 1 6 5v1m0-15a3.5 3.5 0 0 1 0 7m2 2q4 1 4 6"/></svg>1인 개발</li>
+          <li><svg role="img" aria-label="담당 역할" viewBox="0 0 24 24"><path d="m7 7-5 5 5 5M17 7l5 5-5 5M14 4l-4 16"/></svg>법령 검색 및 계산식 검증</li>
+          <li><svg role="img" aria-label="결과 및 상태" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg>프로토타입 개발</li>
+        </ul>
+        <p class="lead">구직급여 수급 요건과 예상 금액을 안내하는 챗봇입니다. LLM Wiki 방식으로 고용보험 법령과 계산 규칙을 정리하고, 질문자의 이직일에 맞는 조문과 부칙을 함께 검색하도록 설계했습니다. 현재는 프로토타입 단계에서 개발을 보류한 상태입니다.</p>
+        <div class="sources"><a href="https://github.com/utact/kr-employment-ontology" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab">고용보험 온톨로지 GitHub ↗</a></div>
+        <ul class="stack" aria-label="사용 기술과 적용 방식">
+          <li data-language><button type="button" aria-expanded="false" aria-controls="stack-python">Python</button><span id="stack-python" hidden><code>ast</code>로 AI가 제시한 계산식을 분석합니다. 질문이나 인용문에 있는 숫자와 사칙연산만 허용하고, 각 숫자는 <code>Fraction</code>으로 변환해 계산합니다.</span></li>
+          <li><button type="button" aria-expanded="false" aria-controls="stack-obsidian">Obsidian</button><span id="stack-obsidian" hidden>기본 그래프에서는 노트 사이의 관계를 구분하기 어려워 질문별로 Canvas를 생성했습니다. 급여와 수급 요건, 근거 조문 사이의 연결선에 관계명을 표시했습니다.</span></li>
+          <li><button type="button" aria-expanded="false" aria-controls="stack-linkml">LinkML</button><span id="stack-linkml" hidden>급여와 수급 요건, 증빙의 관계를 <code>schema.yaml</code> 한 곳에 정의했습니다. 같은 스키마로 위키 데이터를 검증하고 문서와 SHACL 검증 규칙을 생성합니다.</span></li>
+          <li><button type="button" aria-expanded="false" aria-controls="stack-rdf">RDF</button><span id="stack-rdf" hidden>같은 조문도 시행일에 따라 내용이 달라집니다. 조문과 시행일별 버전을 별도 노드로 구분해 위키 노트가 어느 버전을 인용했는지 추적할 수 있습니다.</span></li>
+          <li><button type="button" aria-expanded="false" aria-controls="stack-sparql">SPARQL</button><span id="stack-sparql" hidden>질문 27개에 대해 필요한 근거가 위키에 연결돼 있는지 검사했습니다. 예를 들어 구직급여 수급 요건을 조회할 때는 각 요건과 근거 조문을 한 쌍으로 반환합니다.</span></li>
+        </ul>
+      </div>
+      <div class="exhibit">
+        <figure>
+          <video class="media-frame" controls playsinline preload="metadata" width="1920" height="1080" poster="assets/projects/employment-ai/demo-poster.webp" src="assets/projects/employment-ai/demo.mp4" aria-label="이직일에 따른 실업급여 상담 결과 비교"></video>
+          <figcaption>이직일에 따른 구직급여 상한액 비교</figcaption>
+        </figure>
+      </div>
+    </header>
+
+    <section id="consult-date" class="chapter">
+      <h2>이직일에 따라 달라지는 구직급여 상한액</h2>
+      <div class="copy">
+        <p>구직급여 상한액은 2026년 1월 1일에 인상됐습니다. 시행 전에 이직한 사람에게는 이전 상한액을 적용한다는 조건이 부칙에 있었습니다. <strong>상한액과 적용 시점을 함께 찾을 수 있도록</strong> 계산 규칙에 이직일 조건과 근거 조문을 연결했습니다.</p>
+        <p>고용노동부 AI 노동법 상담에 하루 8시간 일한 일용근로자의 구직급여 상한액을 두 번 물었습니다. 이직일만 인상 전후로 바꿨는데 두 답변 모두 인상 전 금액이었습니다.</p>
+        <table class="mapping-comparison" aria-label="이직일별 구직급여 하루 상한액 비교">
+          <thead><tr><th scope="col">이직일</th><th scope="col">AI 노동법 상담</th><th scope="col">법령상 상한액</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">2025.12.31</th><td>66,000원</td><td>66,000원</td></tr>
+            <tr><th scope="row">2026.09.30</th><td>66,000원</td><td>68,100원</td></tr>
+          </tbody>
+        </table>
+        <p>비교 데모에서는 서버가 상한액을 계산하고 모델이 근거를 설명합니다. 모델이 서버 계산값과 다른 금액을 제시하거나 서버가 제공하지 않은 출처를 인용하면 설명을 표시하지 않습니다. 자유 질문에서는 모델이 검색한 근거를 바탕으로 적용할 규정을 판단합니다.</p>
+        <a href="https://github.com/utact/kr-employment-ontology/blob/f7770107549a72893b84bb36cbc844dff1e3178d/view/README.md#baseline-responses" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab">질문과 응답 기록 ↗</a> <a href="https://1350.moel.go.kr/rtmview.do?id=1000324861" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab">고용노동부 상한액 안내 ↗</a> <a href="https://github.com/utact/kr-employment-ontology/blob/f7770107549a72893b84bb36cbc844dff1e3178d/docs/architecture.md#demo" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab">데모 구현 설명 ↗</a>
+      </div>
+    </section>
+
+    <section id="consult-retrieval" class="chapter">
+      <h2>LLM Wiki로 법령을 정리하고 검증하는 과정</h2>
+      <div class="copy">
+        <dl class="terms">
+          <div><dt>Ingest</dt><dd>법제처 API로 수집한 조문을 시행일별로 보관합니다. LLM이 근거 조문을 인용해 수급 요건과 계산 규칙을 Obsidian 노트에 정리하면 별도 에이전트가 원문과 대조합니다.</dd></div>
+          <div><dt>Query</dt><dd>모델이 고른 노트와 BM25 검색 결과를 합친 뒤 Personalized PageRank로 관련 노트의 순위를 매깁니다. 상위 노트가 인용한 조문에서 이직일에 맞는 시행본을 찾습니다.</dd></div>
+          <div><dt>Lint</dt><dd>인용문과 수치를 원문과 대조하고, 출처 누락과 끊어진 링크, 시행 기간이 겹치는 조문을 검사합니다.</dd></div>
+        </dl>
+        <p>위키를 RDF 그래프로 변환한 뒤 SPARQL 질의 27개로 각 질문에 필요한 근거 조문이 연결됐는지 확인했습니다. 답변 정확도를 평가하기 위해 따로 준비한 질문 117건은 아직 채점하지 않았습니다.</p>
+        <a href="https://github.com/utact/kr-employment-ontology/blob/f7770107549a72893b84bb36cbc844dff1e3178d/scripts/cq.py" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab">근거 조문 검증 코드 ↗</a> <a href="https://github.com/utact/kr-employment-ontology/blob/main/docs/evaluation-protocol.md" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab">답변 평가 기준 ↗</a>
+      </div>
+    </section>
+
+    <section id="consult-formula" class="chapter">
+      <h2>같은 61,920원, 다른 계산식</h2>
+      <div class="copy">
+        <p>질문에 명시한 근로시간은 7.5시간, 인용문에 나온 시급과 적용률은 각각 10,320원과 80%입니다. 최종 금액만 비교하면 아래 두 식이 모두 테스트를 통과합니다.</p>
+        <figure class="formula">
+          <figcaption>검증기 단위 테스트</figcaption>
+          <div><span>10,320 × <strong>7.5 × 80%</strong> = 61,920원</span><em>허용</em>
+          </div>
+          <div><span>10,320 × <strong>8 × 75%</strong> = 61,920원</span><em>거부</em>
+          </div>
+        </figure>
+        <p>두 번째 식은 근로시간을 8시간으로 늘리고 적용률을 75%로 낮춘 반례입니다. 검증기는 질문과 인용문에 있는 값을 그대로 사용한 첫 번째 식만 허용했습니다.</p>
+        <a href="https://github.com/utact/kr-employment-ontology/blob/f7770107549a72893b84bb36cbc844dff1e3178d/tests/test_ask.py#L167-L177" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab">산식 검증 테스트 ↗</a>
+      </div>
+    </section>
+
+    <section id="consult-review-hook" class="chapter">
+      <h2>에이전트가 수정한 문서의 검토 상태 관리</h2>
+      <div class="copy">
+        <p>상한과 하한을 동시에 적용할 수 없을 때 계산식이 임의로 한쪽을 택하는 문제가 있었습니다. 작성에 참여하지 않은 에이전트가 원문과 대조하는 과정에서 발견한 오류로, 해당 조건을 계산식의 적용 범위에서 제외하고 문서를 초안으로 되돌렸습니다.</p>
+        <p>자동 검사 결과와 사람의 검토 기록은 따로 관리합니다. 에이전트가 직접 ‘검토 완료’를 표시하거나 그 표시를 유지한 채 본문을 바꾸려 하면 Claude Code 훅이 편집을 차단합니다.</p>
+        <a href="https://github.com/utact/kr-employment-ontology/commit/e5dc65af2577cb407d98110e9a80e16433d3d86a" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab">훅과 테스트 ↗</a> <a href="https://github.com/utact/kr-employment-ontology/blob/b997137cc6e9234f4aa96c22307d3ded02a4f7e4/log.md#L438-L460" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab">검토 기록 ↗</a>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <a href="index.html#consult">← 프로젝트 목록</a>
+    <a href="nookeep.html">누킵&nbsp;→</a>
+  </footer>
+</body>
+</html>

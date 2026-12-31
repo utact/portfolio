@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#191919" media="(prefers-color-scheme: dark)">
+  <title>누킵 — 유승준</title>
+  <meta name="description" content="사진 속 사물을 스티커로 만들어 하루를 기록하고 편지를 보내는 사진 다이어리 앱입니다.">
+  <link rel="canonical" href="https://utact.github.io/portfolio/web/nookeep.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:url" content="https://utact.github.io/portfolio/web/nookeep.html">
+  <meta property="og:title" content="누킵 — 유승준">
+  <meta property="og:image" content="https://utact.github.io/portfolio/web/assets/profile/utact-share.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="흰 배경에 나란히 놓인 u. 아이콘과 검은색 utact. 로고">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="누킵 — 유승준">
+  <meta name="twitter:image" content="https://utact.github.io/portfolio/web/assets/profile/utact-share.png">
+  <meta name="twitter:image:alt" content="흰 배경에 나란히 놓인 u. 아이콘과 검은색 utact. 로고">
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/project.css">
+  <script defer src="scripts/strip.js"></script>
+  <script defer src="scripts/project.js"></script>
+</head>
+<body>
+  <a class="skip" href="#story">본문으로 건너뛰기</a>
+  <header class="mast">
+    <div class="mast-inner">
+      <a class="signature" href="index.html" aria-label="유승준 소개">utact<span>.</span></a>
+      <a class="back" href="index.html#nookeep">← 프로젝트 목록</a>
+      <a class="resume" href="assets/profile/resume.pdf" target="_blank" rel="noopener noreferrer" aria-label="이력서 PDF 새 탭에서 열기">이력서 PDF<svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+    </div>
+  </header>
+  <main class="wrap" id="story">
+    <header class="overview">
+      <div>
+        <p class="category">개인 프로젝트</p>
+        <h1>사진 일기 앱 <span>‘누킵’</span></h1>
+        <ul class="facts" aria-label="프로젝트 정보">
+          <li><svg role="img" aria-label="기간" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4m8-4v4"/></svg>2026.09 — 현재</li>
+          <li><svg role="img" aria-label="개발 인원" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2 20v-1a6 5 0 0 1 6-5h2a6 5 0 0 1 6 5v1m0-15a3.5 3.5 0 0 1 0 7m2 2q4 1 4 6"/></svg>1인 개발</li>
+          <li><svg role="img" aria-label="담당 역할" viewBox="0 0 24 24"><path d="m7 7-5 5 5 5M17 7l5 5-5 5M14 4l-4 16"/></svg>Android 앱 개발</li>
+          <li><svg role="img" aria-label="결과 및 상태" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg>Android 앱 출시</li>
+        </ul>
+        <p class="lead">긴 글을 쓰지 않고도 사진 한 장으로 하루를 기록할 수 있는 앱입니다. 앱이 사진 속 사물을 분리해 스티커로 만들면 날짜별로 모아 보거나 편지를 꾸밀 수 있습니다. 완성한 편지는 종이비행기로 접어 친구에게 보냅니다. 2026년 11월에 Android 앱을 출시했습니다.</p>
+        <ul class="stack" aria-label="사용 기술과 적용 방식">
+          <li data-language class="stack-name">Kotlin</li>
+          <li class="stack-name">Jetpack Compose</li>
+          <li><button type="button" aria-expanded="false" aria-controls="stack-ml-kit">ML Kit</button><span id="stack-ml-kit" hidden>사진 한 장에서 여러 사물을 각각 스티커로 저장하기 위해 ML Kit로 피사체마다 별도의 마스크를 만들었습니다.</span></li>
+          <li><button type="button" aria-expanded="false" aria-controls="stack-mediapipe-magictouch">MediaPipe MagicTouch</button><span id="stack-mediapipe-magictouch" hidden>자동 분리로 잘려 나간 부분을 사용자가 손가락으로 표시하면 선택한 스티커의 마스크만 다시 계산합니다. 이 보정 기능은 Android 9 이상에서 지원합니다.</span></li>
+        </ul>
+      </div>
+      <div class="exhibit">
+        <figure class="nook-strip">
+          <div class="screens media-frame" id="nook-screens" tabindex="0" role="group" aria-label="누킵 Android 앱 화면 4장">
+            <img src="assets/projects/nookeep/store-camera.webp" alt="소중한 순간을 찍어요. 카메라로 컵을 촬영하는 화면" width="540" height="960">
+            <img src="assets/projects/nookeep/store-box.webp" alt="오늘의 상자에 담아요. 사진에서 오려 낸 사물을 모은 상자" width="540" height="960">
+            <img src="assets/projects/nookeep/store-library.webp" alt="좋아하는 걸 모아요. 날짜별 스티커 보관함" width="540" height="960">
+            <img src="assets/projects/nookeep/store-export.webp" alt="꾸민 상자를 공유해요. 완성한 상자의 이미지 내보내기" width="540" height="960">
+          </div>
+          <figcaption>
+            <span>스티커 보관과 상자 공유</span>
+            <div class="strip-controls" hidden>
+              <span class="gallery-index"></span>
+              <button type="button" aria-label="이전 앱 화면" aria-controls="nook-screens"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 5l-5 5 5 5"/></svg></button>
+              <button type="button" aria-label="다음 앱 화면" aria-controls="nook-screens"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 5l5 5-5 5"/></svg></button>
+            </div>
+          </figcaption>
+        </figure>
+      </div>
+    </header>
+
+    <section id="nook-edit" class="chapter">
+      <h2>잘려 나간 부분만 복원하는 브러시</h2>
+      <div class="copy">
+        <p>스티커에 남기고 싶은 부분까지 잘린다는 의견을 받아 복원 브러시를 추가했습니다. 사진에 사물이 여러 개 있어도 사용자가 손가락으로 복원할 부분을 지정하면 선택한 스티커만 바뀝니다.</p>
+        <p>ML Kit로 사진 속 사물마다 별도의 마스크를 만듭니다. Android 9 이상에서는 사용자가 그은 획을 MediaPipe MagicTouch에 전달해 선택한 마스크만 갱신합니다.</p>
+        <p>사물 두 개가 찍힌 사진에서 키보드 일부를 지웠다가 복원한 뒤 두 스티커가 각각 저장되는지 확인했습니다. 스티커가 겹칠 때는 마지막으로 누른 스티커가 맨 앞으로 와서 바로 편집할 수 있습니다.</p>
+      </div>
+    </section>
+
+    <section id="nook-repeat" class="chapter">
+      <h2>편지를 다시 보내도 한&nbsp;번만 접수하는 방법</h2>
+      <div class="copy">
+        <p>편지를 보낸 뒤 서버 응답을 받기 전에 연결이 끊기면 앱에서는 편지가 접수됐는지 알 수 없습니다.</p>
+        <p>편지마다 멱등성 키를 발급해 이미지, 수신자 정보와 함께 기기에 저장합니다. 재전송할 때도 같은 키를 보내므로 서버는 같은 편지를 한&nbsp;번만 접수합니다.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <a href="index.html#nookeep">← 프로젝트 목록</a>
+    <a href="index.html#career">경력 보기&nbsp;→</a>
+  </footer>
+</body>
+</html>
