@@ -221,8 +221,10 @@ a.chart-label:hover strong { text-decoration:underline; text-underline-offset:3p
 .history-period { padding-top:4px }
 .history-logo { width:50px; height:42px; padding:2px; box-sizing:border-box; object-fit:contain; align-self:start; justify-self:center }
 .history-logo img { display:block; width:auto; max-width:100%; height:100%; margin-inline:auto; object-fit:contain }
+:is(#ssafy,#club) .history-logo { width:44px; height:44px }
+#club .history-logo { padding:5px }
 @media (prefers-color-scheme:dark) {
-  :is(#ssafy,#club) .history-logo { padding:4px; border-radius:6px; background:#e9edf3 }
+  #ssafy .history-logo { filter:brightness(0) invert(.95) }
   .course-table :is(th,td) { border-bottom-color:var(--border-muted) }
   .course-table th[scope=rowgroup] { background:var(--surface-raised); color:var(--ink) }
   /* Follow the outline of Hannam's shield to trim its white outer corners. */
