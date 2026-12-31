@@ -42,7 +42,7 @@
     <header class="overview">
       <div>
         <p class="category">팀 프로젝트</p>
-        <h1>알고리즘 스터디 <span>‘대시허브’</span></h1>
+        <h1>알고리즘 스터디 <span>'대시허브'</span></h1>
         <ul class="facts" aria-label="프로젝트 정보">
           <li><svg role="img" aria-label="기간" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4m8-4v4"/></svg>2025.11 — 2026.04</li>
           <li><svg role="img" aria-label="개발 인원" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2 20v-1a6 5 0 0 1 6-5h2a6 5 0 0 1 6 5v1m0-15a3.5 3.5 0 0 1 0 7m2 2q4 1 4 6"/></svg>2인 개발</li>
@@ -110,7 +110,7 @@
       <div class="copy">
         <p>SWEA에서 통과한 풀이가 대시허브에서는 실패로 표시된다는 메일을 받았습니다. 대시허브는 채점 결과가 명시되지 않은 경우 실행 시간과 메모리 사용량으로 통과 여부를 판단합니다. 제보받은 기록에는 두 값이 모두 빠져 있었습니다.</p>
         <p>Chrome 확장 프로그램이 남긴 GitHub 커밋 메시지에는 두 값이 모두 있었습니다. 파서가 문제 제목에 포함된 쉼표를 항목 구분자로 처리해 실행 시간과 메모리 사용량을 읽지 못했습니다.</p>
-        <p><code>Time:</code>과 <code>Memory:</code>를 기준으로 항목을 구분하도록 정규식을 수정했습니다. 회귀 테스트에는 실제 문제 제목인 ‘큰 놈, 작은 놈, 같은 놈’을 넣어 제목과 두 수치를 모두 읽는지 확인했습니다.</p>
+        <p><code>Time:</code>과 <code>Memory:</code>를 기준으로 항목을 구분하도록 정규식을 수정했습니다. 회귀 테스트에는 실제 문제 제목인 '큰 놈, 작은 놈, 같은 놈'을 넣어 제목과 두 수치를 모두 읽는지 확인했습니다.</p>
         <a href="https://github.com/dashhub-kr/dash-platform/commit/28ecec29a011f30bdd42e6cbfbf9de0813aecdff" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab">파서 수정과 회귀 테스트 ↗</a>
       </div>
     </section>
@@ -133,13 +133,15 @@
       <h2 id="dash-acorns">AI 튜터 포인트를 스터디별로 지급한 이유</h2>
       <div class="copy">
         <p>AI 호출 비용을 관리하기 위해 질문할 때마다 포인트를 차감하기로 했습니다. 정답을 맞힌 사람에게만 포인트를 주면 정작 도움이 필요한 초보자가 질문하기 어려워집니다.</p>
-        <p>팀원이 문제를 맞히면 스터디에 ‘도토리’ 10개가 쌓입니다. 스터디원이라면 누구나 도토리 3개로 자신의 풀이에 대해 질문할 수 있습니다. 개인에게는 프로필을 꾸미는 데 쓸 수 있는 포인트를 별도로 지급했습니다.</p>
-        <a href="https://github.com/dashhub-kr/dash-platform/blob/00d3a22dffd410120e23533e3c3518ec8f08289d/backend/src/main/java/com/ssafy/dash/github/application/GitHubPushEventWorker.java#L281" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab">정답 보상 코드 ↗</a> <a href="https://github.com/dashhub-kr/dash-platform/blob/00d3a22dffd410120e23533e3c3518ec8f08289d/backend/src/main/java/com/ssafy/dash/ai/application/TutorChatService.java#L107" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab">튜터 이용 시 차감 코드 ↗</a>
+        <p>팀원이 문제를 맞히면 스터디에 '도토리' 10개가 쌓입니다. 스터디원이라면 누구나 도토리 3개로 자신의 풀이에 대해 질문할 수 있습니다. 개인에게는 프로필을 꾸미는 데 쓸 수 있는 포인트를 별도로 지급했습니다.</p>
+        <div class="sources">
+          <a href="https://github.com/dashhub-kr/dash-platform/blob/00d3a22dffd410120e23533e3c3518ec8f08289d/backend/src/main/java/com/ssafy/dash/github/application/GitHubPushEventWorker.java#L281" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab">정답 보상 코드 ↗</a>
+          <a href="https://github.com/dashhub-kr/dash-platform/blob/00d3a22dffd410120e23533e3c3518ec8f08289d/backend/src/main/java/com/ssafy/dash/ai/application/TutorChatService.java#L107" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab">튜터 이용 시 차감 코드 ↗</a>
+        </div>
       </div>
     </section>
   </main>
   <footer class="wrap">
-    <a href="index.html#dash">← 프로젝트 목록</a>
     <a href="rf.html">기지국 RF 시험 데이터 통합&nbsp;→</a>
   </footer>
 </body>

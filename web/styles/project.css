@@ -30,10 +30,9 @@ h1 span { white-space:nowrap }
   .stack .stack-name,.stack button { min-height:44px }
   .stack button { -webkit-tap-highlight-color:transparent }
 }
-.sources { display:flex; flex-wrap:wrap; gap:4px 15px; margin:-6px 0 12px }
+.sources { display:flex; flex-wrap:wrap; gap:4px 15px }
+.overview .sources { margin:-6px 0 12px }
 main a { display:inline-block; color:var(--blue); font-size:14px; font-weight:600; padding-block:4px }
-main a+a { margin-left:10px }
-.sources a { margin:0 }
 main a:hover { text-decoration:underline; text-underline-offset:4px }
 .exhibit { min-width:0; container-type:inline-size }
 .exhibit figure { border:1px solid var(--line); border-radius:10px; overflow:hidden; background:var(--surface-muted) }
@@ -100,13 +99,12 @@ main a:hover { text-decoration:underline; text-underline-offset:4px }
 .notice { padding:20px; background:var(--surface-muted); border-radius:9px; font-size:14px }
 .notice figcaption { font-weight:680; margin-bottom:10px }
 .notice div { display:grid; grid-template-columns:7.5em 1fr 3.4em; align-items:center; gap:8px; padding:5px 0 }
-.notice i { display:block; width:calc(100% * var(--count) / 245); background:var(--control-line); height:10px; border-radius:2px }
+.notice i { display:block; width:calc(100% * var(--count) / var(--max-count)); background:var(--control-line); height:10px; border-radius:2px }
 .notice b { text-align:right; font-variant-numeric:tabular-nums }
 .notice .selected { color:var(--blue); font-weight:700 }
 .notice .selected i { background:var(--blue) }
-footer { display:flex; justify-content:space-between; align-items:baseline; gap:20px; padding:28px 0 50px; border-top:2px solid var(--ink); font-size:15px; font-weight:610 }
-footer a:first-child { flex:none }
-footer a:last-child { text-align:right; text-wrap:balance }
+footer { padding:18px 0 40px; border-top:2px solid var(--ink); text-align:right; font-size:15px; font-weight:610 }
+footer a { display:inline-flex; min-height:44px; align-items:center; text-wrap:balance }
 @media(max-width:1120px) {
   .facts { font-size:13px; gap:5px 12px }
 }
@@ -244,6 +242,7 @@ html:has(.gallery-dialog[open]) { overflow:hidden }
 .gallery-tools [data-toggle] .gallery-play-icon,.gallery-tools [data-toggle][data-paused] .gallery-pause-icon { display:none }
 .gallery-tools [data-toggle][data-paused] .gallery-play-icon { display:block }
 @media(max-width:420px) {
-  .rf-latency .rf-area { display:none }
+  .rf-latency .rf-area { padding-right:6px }
+  .rf-area span { padding-inline:4px }
   .rf-latency th.rf-time { padding-left:6px }
 }

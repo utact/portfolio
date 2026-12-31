@@ -117,31 +117,30 @@
         </div>
         <p class="note">서로 다른 두 매핑 사례의 코사인 유사도</p>
         <p id="cut-value">코사인 유사도는 두 임베딩 벡터가 얼마나 비슷한지를 나타냅니다. 이 점수를 매핑이 맞을 확률로 해석할 수는 없습니다. 예를 들어 임계값을 0.89로 두면 오매핑만 통과합니다. <strong>오매핑을 걸러낼 수 있는 임계값에서는 정상 매핑까지 제외됩니다.</strong></p>
-        <p>상위 두 후보의 점수 차가 작을 때 자동 매핑을 보류하는 방안도 검토했습니다. 잘못된 후보가 큰 차이로 앞서면 이 방법으로도 오류를 걸러내기 어렵습니다. 검증 엔지니어가 직접 대조할 수 있도록 원래 시험명과 표준명을 함께 저장해 나란히 표시했습니다.</p>
+        <p>상위 두 후보의 점수 차가 작을 때 자동 매핑을 보류하는 방안도 검토했습니다. 잘못된 후보가 큰 차이로 앞서면 이 방법으로도 오류를 걸러내기 어렵습니다. 검증 엔지니어가 매핑 결과를 확인할 수 있도록 원본 시험명과 표준 시험명을 함께 저장하고 화면에 나란히 표시했습니다.</p>
       </div>
     </section>
 
     <section id="rf-speed" class="chapter">
       <h2>전송은 100건씩, 저장은 500건씩</h2>
       <div class="copy">
-        <p>FastAPI에서 측정값을 한 건씩 보내면 파일 하나에 NDJSON 메시지가 약 3만 개 생겼습니다. DB 저장 단위에 맞춰 500건씩 묶으면 Spring WebClient의 버퍼 한도(256&nbsp;KB)를 넘었습니다. 그래서 측정값을 100건씩 전송하고 DB에는 500건씩 저장했습니다.</p>
+        <p>DB 저장 단위에 맞춰 측정값을 500건씩 전송하면 Spring WebClient의 버퍼 한도(256&nbsp;KB)를 넘었습니다. 그래서 FastAPI에서 100건씩 보내고 Spring Boot에서 500건씩 모아 저장했습니다.</p>
         <figure class="rf-latency" aria-labelledby="rf-latency-caption">
           <figcaption id="rf-latency-caption">서버 처리 시간 <strong>25.7초 → 7.0초</strong></figcaption>
           <table aria-label="변경 단계별 서버 처리 시간">
-            <thead><tr><th scope="col" class="rf-area">영역</th><th scope="col">누적 적용한 변경</th><th scope="col" class="rf-time">전체 시간</th><th scope="col" class="rf-time">직전 대비</th></tr></thead>
-            <tbody><tr><td class="rf-area"></td><th scope="row">변경 전</th><td class="rf-time">25.7초</td><td class="rf-time"></td></tr><tr><td class="rf-step-note" colspan="4"><i aria-hidden="true" style="--length:100.00%"></i></td></tr></tbody>
-            <tbody><tr><td class="rf-area"><span>결과 전송</span></td><th scope="row">1건 → 100건씩</th><td class="rf-time">14.3초</td><td class="rf-time">−11.4초</td></tr><tr><td class="rf-step-note" colspan="4"><small>FastAPI → Spring Boot 전송 시 NDJSON 메시지 약 3만 개 → 약 300개.</small><i aria-hidden="true" style="--length:55.64%"></i></td></tr></tbody>
-            <tbody><tr><td class="rf-area"><span>DB 저장</span></td><th scope="row">개별 → 500건씩</th><td class="rf-time">12.8초</td><td class="rf-time">−1.5초</td></tr><tr><td class="rf-step-note" colspan="4"><small>JDBC 배치로 INSERT 일괄 전송. DB 커밋 시간은 별도 미측정.</small><i aria-hidden="true" style="--length:49.81%"></i></td></tr></tbody>
-            <tbody><tr><td class="rf-area"><span>임베딩</span></td><th scope="row">항목별 → 세션별 일괄 처리</th><td class="rf-time">8.8초</td><td class="rf-time">−4.0초</td></tr><tr><td class="rf-step-note" colspan="4"><small>세션별 고유 항목명 일괄 인코딩. 사전과의 유사도는 행렬 곱 한&nbsp;번으로 계산.</small><i aria-hidden="true" style="--length:34.24%"></i></td></tr></tbody>
-            <tbody><tr><td class="rf-area"><span>엑셀 읽기</span></td><th scope="row">openpyxl → calamine</th><td class="rf-time">7.0초</td><td class="rf-time">−1.8초</td></tr><tr><td class="rf-step-note" colspan="4"><small>pandas 읽기 엔진 교체로 통합문서 열기 0.87초 → 0.12초.</small><i aria-hidden="true" style="--length:27.24%"></i></td></tr></tbody>
+            <thead><tr><th scope="col" class="rf-area">영역</th><th scope="col">누적 변경 사항</th><th scope="col" class="rf-time">전체 시간</th><th scope="col" class="rf-time">직전 대비</th></tr></thead>
+            <tbody><tr><td class="rf-area"><span>전체</span></td><th scope="row">변경 전</th><td class="rf-time">25.7초</td><td class="rf-time">—</td></tr><tr><td class="rf-step-note" colspan="4"><small>엑셀 파일 1개(327.5&nbsp;KiB), 측정값 30,368건</small><i aria-hidden="true" style="--length:100.00%"></i></td></tr></tbody>
+            <tbody><tr><td class="rf-area"><span>결과 전송</span></td><th scope="row">1건씩 → 100건씩</th><td class="rf-time">14.3초</td><td class="rf-time">−11.4초</td></tr><tr><td class="rf-step-note" colspan="4"><small>파일당 NDJSON 메시지 약 3만&nbsp;개 → 약 300개</small><i aria-hidden="true" style="--length:55.64%"></i></td></tr></tbody>
+            <tbody><tr><td class="rf-area"><span>DB 저장</span></td><th scope="row">1건씩 → 500건씩</th><td class="rf-time">12.8초</td><td class="rf-time">−1.5초</td></tr><tr><td class="rf-step-note" colspan="4"><small>JDBC 배치로 INSERT 일괄 전송</small><i aria-hidden="true" style="--length:49.81%"></i></td></tr></tbody>
+            <tbody><tr><td class="rf-area"><span>임베딩</span></td><th scope="row">항목별 → 세션별</th><td class="rf-time">8.8초</td><td class="rf-time">−4.0초</td></tr><tr><td class="rf-step-note" colspan="4"><small>중복 시험명 제거 후 행렬 곱으로 유사도 일괄 계산</small><i aria-hidden="true" style="--length:34.24%"></i></td></tr></tbody>
+            <tbody><tr><td class="rf-area"><span>엑셀 읽기</span></td><th scope="row">openpyxl → calamine</th><td class="rf-time">7.0초</td><td class="rf-time">−1.8초</td></tr><tr><td class="rf-step-note" colspan="4"><small>파일 열기 시간(별도 측정) 0.87초 → 0.12초</small><i aria-hidden="true" style="--length:27.24%"></i></td></tr></tbody>
           </table>
-          <p>동일한 PoC 환경에서 엑셀 파일 1개(327.5&nbsp;KiB, 측정값 30,368건)로 단계별 1회 측정</p>
+          <p>동일한 PoC 환경에서 같은 파일로 단계별 1회 측정</p>
         </figure>
       </div>
     </section>
   </main>
   <footer class="wrap">
-    <a href="index.html#rf">← 프로젝트 목록</a>
     <a href="mattermost.html">Mattermost 정기 공지 플러그인&nbsp;→</a>
   </footer>
 </body>

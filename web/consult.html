@@ -80,7 +80,11 @@
         </table>
         <p>구직급여 상한액은 2026년 1월 1일에 인상됐습니다. 시행 전에 이직한 사람에게는 이전 상한액을 적용한다는 조건이 부칙에 있었습니다. <strong>상한액과 적용 시점을 함께 찾을 수 있도록</strong> 계산 규칙에 이직일 조건과 근거 조문을 연결했습니다.</p>
         <p>비교 데모에서는 서버가 상한액을 계산하고 모델이 근거를 설명합니다. 모델이 서버 계산값과 다른 금액을 제시하거나 서버가 제공하지 않은 출처를 인용하면 설명을 표시하지 않습니다. 자유 질문에서는 모델이 검색한 근거를 바탕으로 적용할 규정을 판단합니다.</p>
-        <a href="https://github.com/utact/kr-employment-ontology/blob/f7770107549a72893b84bb36cbc844dff1e3178d/view/README.md#baseline-responses" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab">질문과 응답 기록 ↗</a> <a href="https://1350.moel.go.kr/rtmview.do?id=1000324861" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab">고용노동부 상한액 안내 ↗</a> <a href="https://github.com/utact/kr-employment-ontology/blob/f7770107549a72893b84bb36cbc844dff1e3178d/docs/architecture.md#demo" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab">데모 구현 설명 ↗</a>
+        <div class="sources">
+          <a href="https://github.com/utact/kr-employment-ontology/blob/f7770107549a72893b84bb36cbc844dff1e3178d/view/README.md#baseline-responses" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab">질문과 응답 기록 ↗</a>
+          <a href="https://1350.moel.go.kr/rtmview.do?id=1000324861" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab">고용노동부 상한액 안내 ↗</a>
+          <a href="https://github.com/utact/kr-employment-ontology/blob/f7770107549a72893b84bb36cbc844dff1e3178d/docs/architecture.md#demo" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab">데모 구현 설명 ↗</a>
+        </div>
       </div>
     </section>
 
@@ -93,7 +97,10 @@
           <div><dt>Lint</dt><dd>인용문과 수치를 원문과 대조하고, 출처 누락과 끊어진 링크, 시행 기간이 겹치는 조문을 검사합니다.</dd></div>
         </dl>
         <p>위키를 RDF 그래프로 변환한 뒤 SPARQL 질의 27개로 각 질문에 필요한 근거 조문이 연결됐는지 확인했습니다. 답변 정확도를 평가하기 위해 따로 준비한 질문 117건은 아직 채점하지 않았습니다.</p>
-        <a href="https://github.com/utact/kr-employment-ontology/blob/f7770107549a72893b84bb36cbc844dff1e3178d/scripts/cq.py" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab">근거 조문 검증 코드 ↗</a> <a href="https://github.com/utact/kr-employment-ontology/blob/main/docs/evaluation-protocol.md" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab">답변 평가 기준 ↗</a>
+        <div class="sources">
+          <a href="https://github.com/utact/kr-employment-ontology/blob/f7770107549a72893b84bb36cbc844dff1e3178d/scripts/cq.py" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab">근거 조문 검증 코드 ↗</a>
+          <a href="https://github.com/utact/kr-employment-ontology/blob/main/docs/evaluation-protocol.md" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab">답변 평가 기준 ↗</a>
+        </div>
       </div>
     </section>
 
@@ -117,13 +124,15 @@
       <h2>에이전트가 수정한 문서의 검토 상태 관리</h2>
       <div class="copy">
         <p>상한과 하한을 동시에 적용할 수 없을 때 계산식이 임의로 한쪽을 택하는 문제가 있었습니다. 작성에 참여하지 않은 에이전트가 원문과 대조하는 과정에서 발견한 오류로, 해당 조건을 계산식의 적용 범위에서 제외하고 문서를 초안으로 되돌렸습니다.</p>
-        <p>자동 검사 결과와 사람의 검토 기록은 따로 관리합니다. 에이전트가 직접 ‘검토 완료’를 표시하거나 그 표시를 유지한 채 본문을 바꾸려 하면 Claude Code 훅이 편집을 차단합니다.</p>
-        <a href="https://github.com/utact/kr-employment-ontology/commit/e5dc65af2577cb407d98110e9a80e16433d3d86a" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab">훅과 테스트 ↗</a> <a href="https://github.com/utact/kr-employment-ontology/blob/b997137cc6e9234f4aa96c22307d3ded02a4f7e4/log.md#L438-L460" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab">검토 기록 ↗</a>
+        <p>자동 검사 결과와 사람의 검토 기록은 따로 관리합니다. 에이전트가 직접 '검토 완료'를 표시하거나 그 표시를 유지한 채 본문을 바꾸려 하면 Claude Code 훅이 편집을 차단합니다.</p>
+        <div class="sources">
+          <a href="https://github.com/utact/kr-employment-ontology/commit/e5dc65af2577cb407d98110e9a80e16433d3d86a" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab">훅과 테스트 ↗</a>
+          <a href="https://github.com/utact/kr-employment-ontology/blob/b997137cc6e9234f4aa96c22307d3ded02a4f7e4/log.md#L438-L460" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab">검토 기록 ↗</a>
+        </div>
       </div>
     </section>
   </main>
   <footer class="wrap">
-    <a href="index.html#consult">← 프로젝트 목록</a>
     <a href="nookeep.html">누킵&nbsp;→</a>
   </footer>
 </body>
