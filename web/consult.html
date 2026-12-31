@@ -25,6 +25,7 @@
   <meta name="twitter:image:alt" content="흰 배경에 나란히 놓인 u. 아이콘과 검은색 utact. 로고">
   <link rel="stylesheet" href="styles/base.css">
   <link rel="stylesheet" href="styles/project.css">
+  <script defer src="scripts/resume.js"></script>
   <script defer src="scripts/project.js"></script>
 </head>
 <body>
@@ -34,7 +35,7 @@
     <div class="mast-inner">
       <a class="signature" href="index.html" aria-label="유승준 소개">utact<span>.</span></a>
       <a class="back" href="index.html#consult">← 프로젝트 목록</a>
-      <a class="resume" href="assets/profile/resume.pdf" target="_blank" rel="noopener noreferrer" aria-label="이력서 PDF 새 탭에서 열기">이력서 PDF<svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+      <a class="resume" href="assets/profile/resume.pdf" data-src="assets/profile/resume-preview.png" target="_blank" rel="noopener noreferrer" aria-label="이력서 PDF 새 탭에서 열기"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" aria-hidden="true"><path d="M3 1h6l4 4v10H3zM9 1v4h4M5 8h6M5 11h4"/></svg>이력서 PDF</a>
     </div>
   </header>
   <main class="wrap" id="story">
@@ -69,8 +70,7 @@
     <section id="consult-date" class="chapter">
       <h2>이직일에 따라 달라지는 구직급여 상한액</h2>
       <div class="copy">
-        <p>구직급여 상한액은 2026년 1월 1일에 인상됐습니다. 시행 전에 이직한 사람에게는 이전 상한액을 적용한다는 조건이 부칙에 있었습니다. <strong>상한액과 적용 시점을 함께 찾을 수 있도록</strong> 계산 규칙에 이직일 조건과 근거 조문을 연결했습니다.</p>
-        <p>고용노동부 AI 노동법 상담에 하루 8시간 일한 일용근로자의 구직급여 상한액을 두 번 물었습니다. 이직일만 인상 전후로 바꿨는데 두 답변 모두 인상 전 금액이었습니다.</p>
+        <p>고용노동부 AI 노동법 상담에 하루 8시간 일한 일용근로자의 구직급여 상한액을 두 번 물었습니다. 이직일만 2025년 말에서 2026년 9월로 바꿨는데 두 답변 모두 하루 66,000원이었습니다.</p>
         <table class="mapping-comparison" aria-label="이직일별 구직급여 하루 상한액 비교">
           <thead><tr><th scope="col">이직일</th><th scope="col">AI 노동법 상담</th><th scope="col">법령상 상한액</th></tr></thead>
           <tbody>
@@ -78,6 +78,7 @@
             <tr><th scope="row">2026.09.30</th><td>66,000원</td><td>68,100원</td></tr>
           </tbody>
         </table>
+        <p>구직급여 상한액은 2026년 1월 1일에 인상됐습니다. 시행 전에 이직한 사람에게는 이전 상한액을 적용한다는 조건이 부칙에 있었습니다. <strong>상한액과 적용 시점을 함께 찾을 수 있도록</strong> 계산 규칙에 이직일 조건과 근거 조문을 연결했습니다.</p>
         <p>비교 데모에서는 서버가 상한액을 계산하고 모델이 근거를 설명합니다. 모델이 서버 계산값과 다른 금액을 제시하거나 서버가 제공하지 않은 출처를 인용하면 설명을 표시하지 않습니다. 자유 질문에서는 모델이 검색한 근거를 바탕으로 적용할 규정을 판단합니다.</p>
         <a href="https://github.com/utact/kr-employment-ontology/blob/f7770107549a72893b84bb36cbc844dff1e3178d/view/README.md#baseline-responses" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab">질문과 응답 기록 ↗</a> <a href="https://1350.moel.go.kr/rtmview.do?id=1000324861" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab">고용노동부 상한액 안내 ↗</a> <a href="https://github.com/utact/kr-employment-ontology/blob/f7770107549a72893b84bb36cbc844dff1e3178d/docs/architecture.md#demo" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab">데모 구현 설명 ↗</a>
       </div>

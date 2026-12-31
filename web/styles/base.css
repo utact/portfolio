@@ -41,22 +41,22 @@
     --paper:#191919;
     --ink:#f2f3f4;
     --blue:#a5bcff;
-    --tint:#252f49;
-    --line:#494949;
+    --tint:#293b60;
+    --line:#51555d;
     --section-bg:#101010;
     --footer-bg:#383838;
     --heading:var(--ink);
     --text-secondary:#d2d2d2;
     --text-muted:#bbb;
-    --surface-muted:#222;
-    --surface-raised:#282828;
-    --surface-hover:#333;
-    --border-muted:var(--line);
-    --control-line:#777;
+    --surface-muted:#2b2f36;
+    --surface-raised:#31363e;
+    --surface-hover:#3b4049;
+    --border-muted:#646b76;
+    --control-line:#878f9d;
     --accent:#f1f1f1;
-    --accent-surface:#2b2b2b;
+    --accent-surface:#393f49;
     --gallery-overlay:rgb(27 34 30 / .96);
-    --formula-error:#d99a8b;
+    --formula-error:#ffb2a0;
   }
 }
 * { box-sizing:border-box }
@@ -81,6 +81,35 @@ h1,h2,h3,p { margin:0 }
 .resume:focus-visible { outline-color:var(--ink) }
 .resume svg { width:1em; height:1em }
 .resume:hover { border-color:var(--ink); background:var(--surface-hover) }
+html:has(.resume-dialog[open]) { overflow:hidden }
+.resume-dialog {
+  width:min(900px,96vw); max-width:none; max-height:94vh; max-height:94dvh;
+  margin:auto; padding:0; border:1px solid var(--line); border-radius:10px;
+  background:var(--paper); color:var(--ink);
+}
+.resume-dialog[open] { display:flex; flex-direction:column }
+.resume-dialog::backdrop { background:rgb(0 0 0 / .68) }
+.resume-dialog header { display:flex; align-items:center; padding:4px 6px 4px 16px; border-bottom:1px solid var(--line) }
+.resume-dialog h2 { margin-right:auto; font-size:16px }
+.resume-dialog :is(a,button) {
+  display:inline-flex; align-items:center; justify-content:center; min-height:44px; min-width:44px; padding:0 10px;
+  cursor:pointer; font:600 14px/1 var(--font); color:var(--ink); border:none; border-radius:6px; background:transparent;
+}
+.resume-dialog :is(a,button):hover { background:var(--surface-hover) }
+.resume-page { min-height:0; overflow:auto; overscroll-behavior:contain; overflow-anchor:none }
+.resume-page:focus-visible { outline:2px solid var(--blue); outline-offset:-2px }
+.resume-page img:not([hidden]) {
+  display:block; width:100%; height:auto; cursor:zoom-in;
+  touch-action:pan-x pan-y; user-select:none; -webkit-user-select:none; -webkit-touch-callout:none;
+}
+.resume-page.is-zoomed img { cursor:zoom-out }
+.resume-page.is-dragging img { cursor:grabbing }
+.resume-page p { padding:20px }
+@media(max-width:480px) {
+  .resume-dialog { width:100%; max-height:100dvh; border:0; border-radius:0 }
+  .resume-dialog header { padding-inline:12px 2px }
+  .resume-dialog :is(a,button) { font-size:13px; padding-inline:6px }
+}
 .signature span { color:var(--blue) }
 h2[lang="en"] { font:700 clamp(24px,2.25vw,32px)/1.2 Arial,sans-serif; letter-spacing:-.045em; text-wrap:balance }
 .icon-bank { position:absolute; width:0; height:0; overflow:hidden }
@@ -105,6 +134,9 @@ h2[lang="en"] { font:700 clamp(24px,2.25vw,32px)/1.2 Arial,sans-serif; letter-sp
 }
 .strip-controls button:hover:enabled { color:var(--blue); border-color:currentColor }
 .strip-controls button:disabled { color:var(--text-muted); opacity:.4; cursor:default }
+@media(prefers-color-scheme:dark) {
+  .strip-controls button { border-color:var(--control-line) }
+}
 @media(pointer:coarse) {
   .resume { min-height:44px }
   .strip-controls button { width:44px; height:44px }

@@ -25,6 +25,7 @@
   <meta name="twitter:image:alt" content="흰 배경에 나란히 놓인 u. 아이콘과 검은색 utact. 로고">
   <link rel="stylesheet" href="styles/base.css">
   <link rel="stylesheet" href="styles/project.css">
+  <script defer src="scripts/resume.js"></script>
   <script defer src="scripts/project.js"></script>
 </head>
 <body>
@@ -34,7 +35,7 @@
     <div class="mast-inner">
       <a class="signature" href="index.html" aria-label="유승준 소개">utact<span>.</span></a>
       <a class="back" href="index.html#dash">← 프로젝트 목록</a>
-      <a class="resume" href="assets/profile/resume.pdf" target="_blank" rel="noopener noreferrer" aria-label="이력서 PDF 새 탭에서 열기">이력서 PDF<svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+      <a class="resume" href="assets/profile/resume.pdf" data-src="assets/profile/resume-preview.png" target="_blank" rel="noopener noreferrer" aria-label="이력서 PDF 새 탭에서 열기"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" aria-hidden="true"><path d="M3 1h6l4 4v10H3zM9 1v4h4M5 8h6M5 11h4"/></svg>이력서 PDF</a>
     </div>
   </header>
   <main class="wrap" id="story">
@@ -90,6 +91,20 @@
       </div>
     </header>
 
+    <section id="dash-repeat" class="chapter">
+      <h2>오답까지 자동으로 공유하는 스터디</h2>
+      <div class="copy">
+        <p>정답 코드만 올리면 그전에 어떤 시도를 했고 어디서 막혔는지 알기 어렵습니다. 팀원이 매번 직접 커밋하지 않아도 오답까지 공유되도록 Chrome 확장 프로그램과 GitHub 웹훅을 연동했습니다.</p>
+        <ol class="steps">
+          <li><b>Chrome 확장 프로그램</b>BOJ와 SWEA에 제출한 코드와 채점 결과를 GitHub에 자동 커밋</li>
+          <li><b>Spring Boot</b>GitHub 웹훅의 전송 ID로 중복 요청을 걸러낸 뒤 처리 대기열에 등록</li>
+          <li><b>백그라운드 워커</b>풀이를 제출한 문제가 진행 중인 미션에 속하는지 확인하고 풀이 이력 저장</li>
+        </ol>
+        <p>리뷰 화면에서 다른 팀원의 코드에 마우스를 올리면 AI가 변수와 함수의 역할을 설명합니다. 오답을 제출한 사람은 AI 튜터에게 반례를 요청할 수 있습니다.</p>
+        <p>특정 팀원의 풀이만 보고 싶다는 요청을 받아 스터디원 필터를 추가했습니다. 한 사람이 정답을 맞히기까지 코드를 어떻게 고쳤는지 순서대로 볼 수 있습니다.</p>
+      </div>
+    </section>
+
     <section id="dash-feedback" class="chapter">
       <h2 id="dash-regression">SWEA에선 통과, 대시허브에선 실패</h2>
       <div class="copy">
@@ -111,20 +126,6 @@
         </ol>
         <p>초기 로그가 만료됐다면 같은 방식으로는 복구할 수 없었습니다. 삭제 명령을 실행한 계정도 끝내 특정하지 못했습니다. 정기적으로 백업하고 쿼리별로 실행 계정과 접속지를 기록해야 한다는 점을 배웠습니다.</p>
         <a href="https://funczun.tistory.com/144" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab">DB 복구 과정과 회고 ↗</a>
-      </div>
-    </section>
-
-    <section id="dash-repeat" class="chapter">
-      <h2>오답까지 자동으로 공유하는 스터디</h2>
-      <div class="copy">
-        <p>정답 코드만 올리면 그전에 어떤 시도를 했고 어디서 막혔는지 알기 어렵습니다. 팀원이 매번 직접 커밋하지 않아도 오답까지 공유되도록 Chrome 확장 프로그램과 GitHub 웹훅을 연동했습니다.</p>
-        <ol class="steps">
-          <li><b>Chrome 확장 프로그램</b>BOJ와 SWEA에 제출한 코드와 채점 결과를 GitHub에 자동 커밋</li>
-          <li><b>Spring Boot</b>GitHub 웹훅의 전송 ID로 중복 요청을 걸러낸 뒤 처리 대기열에 등록</li>
-          <li><b>백그라운드 워커</b>풀이를 제출한 문제가 진행 중인 미션에 속하는지 확인하고 풀이 이력 저장</li>
-        </ol>
-        <p>리뷰 화면에서 다른 팀원의 코드에 마우스를 올리면 AI가 변수와 함수의 역할을 설명합니다. 오답을 제출한 사람은 AI 튜터에게 반례를 요청할 수 있습니다.</p>
-        <p>특정 팀원의 풀이만 보고 싶다는 요청을 받아 스터디원 필터를 추가했습니다. 한 사람이 정답을 맞히기까지 코드를 어떻게 고쳤는지 순서대로 볼 수 있습니다.</p>
       </div>
     </section>
 

@@ -17,16 +17,18 @@ h1 span { white-space:nowrap }
 }
 .stack .stack-name { background:var(--surface-muted) }
 .stack button { background:var(--paper); border:1px solid var(--line); cursor:pointer }
-.stack button::after { content:""; width:5px; height:5px; border:solid currentColor; border-width:0 1px 1px 0; transform:translateY(-1px) rotate(45deg) }
+.stack button::after { content:""; flex:none; width:8px; height:8px; border:solid currentColor; border-width:0 2px 2px 0; transform:translateY(-2px) rotate(45deg) }
+.stack button:hover { color:var(--blue); border-color:currentColor }
 .stack button[aria-expanded=true] { color:var(--blue); background:var(--tint); border-color:currentColor }
-.stack button[aria-expanded=true]::after { transform:translateY(1px) rotate(225deg) }
+.stack button[aria-expanded=true]::after { transform:translateY(2px) rotate(225deg) }
 .stack span {
   order:1; flex-basis:100%; border-radius:8px; padding:12px 14px;
   background:var(--surface-muted); color:var(--ink); font-size:14px; font-weight:400;
   line-height:1.6; letter-spacing:-.015em; text-wrap:pretty;
 }
 @media (pointer:coarse) {
-  .stack button { min-height:44px; -webkit-tap-highlight-color:transparent }
+  .stack .stack-name,.stack button { min-height:44px }
+  .stack button { -webkit-tap-highlight-color:transparent }
 }
 .sources { display:flex; flex-wrap:wrap; gap:4px 15px; margin:-6px 0 12px }
 main a { display:inline-block; color:var(--blue); font-size:14px; font-weight:600; padding-block:4px }
@@ -193,6 +195,22 @@ footer a:last-child { text-align:right; text-wrap:balance }
 .formula em { font-style:normal; font-weight:650 }
 .formula div:first-of-type :is(em,strong) { color:var(--blue) }
 .formula div:last-child :is(em,strong) { color:var(--formula-error) }
+@media (prefers-color-scheme:dark) {
+  .stack .stack-name { background:var(--accent-surface); color:var(--ink); box-shadow:inset 0 0 0 1px var(--line) }
+  .stack button:where(:not(:hover)[aria-expanded=false]) { border-color:var(--control-line); color:var(--ink) }
+  .stack span,.metric,.notice,.formula { box-shadow:inset 0 0 0 1px var(--border-muted) }
+  .formula { border-radius:9px }
+  .formula div+div,.exhibit figure { border-color:var(--border-muted) }
+  .copy code { background:var(--accent-surface) }
+  .stack code { background:#494f5a; color:white }
+  .notice i { background:#959eac }
+  .mapping-comparison tr > :nth-child(3) { background:var(--tint); color:#dce6ff }
+  .vision-comparison thead th,.mapping-comparison thead th { background:var(--surface-raised); color:var(--ink) }
+  .vision-comparison thead th { padding-block:8px }
+  .vision-comparison th:first-child,.mapping-comparison tr > :first-child { padding-left:8px }
+  .vision-comparison td:last-child,.mapping-comparison tr > :last-child { padding-right:8px }
+  .vision-comparison tr,.mapping-comparison tr,.terms,.terms div { border-color:var(--border-muted) }
+}
 .gallery-stage { position:relative; aspect-ratio:1040 / 528; isolation:isolate; overflow:hidden }
 .gallery-slide { position:absolute; inset:0 }
 .gallery-slide[aria-hidden=true] { z-index:1; pointer-events:none }
